@@ -501,6 +501,13 @@ function Chicken() {
   rowel.castShadow = true;
   rowel.receiveShadow = false;
   chicken.add(rowel);
+  const beak = new THREE.Mesh(
+    new THREE.BoxBufferGeometry(6 * zoom, 9 * zoom, 8 * zoom),
+    new THREE.MeshLambertMaterial({ color: 0xf5a623, flatShading: true })
+  );
+  beak.position.set(0, (chickenSize / 2 + 4) * zoom, 9 * zoom);
+  beak.castShadow = true;
+  chicken.add(beak);
   return chicken;
 }
 
@@ -516,10 +523,10 @@ function Pig() {
   pig.add(body);
 
   const snout = new THREE.Mesh(
-    new THREE.BoxBufferGeometry(6 * zoom, 5 * zoom, 4 * zoom),
+    new THREE.BoxBufferGeometry(10 * zoom, 12 * zoom, 6 * zoom),
     new THREE.MeshPhongMaterial({ color: 0xe07ba0, flatShading: true })
   );
-  snout.position.set(0, -(chickenSize / 2 + 1) * zoom, 10 * zoom);
+  snout.position.set(0, (chickenSize / 2 + 1) * zoom, 10 * zoom);
   snout.castShadow = true;
   pig.add(snout);
 
@@ -528,14 +535,14 @@ function Pig() {
     new THREE.BoxBufferGeometry(2 * zoom, 2 * zoom, 2 * zoom),
     new THREE.MeshLambertMaterial({ color: 0xe07ba0, flatShading: true })
   );
-  tail1.position.set(0, (chickenSize / 2 + 1) * zoom, 16 * zoom);
+  tail1.position.set(0, -(chickenSize / 2 + 1) * zoom, 16 * zoom);
   pig.add(tail1);
 
   const tail2 = new THREE.Mesh(
     new THREE.BoxBufferGeometry(2 * zoom, 2 * zoom, 2 * zoom),
     new THREE.MeshLambertMaterial({ color: 0xe07ba0, flatShading: true })
   );
-  tail2.position.set(2 * zoom, (chickenSize / 2 + 2) * zoom, 18 * zoom);
+  tail2.position.set(2 * zoom, -(chickenSize / 2 + 2) * zoom, 18 * zoom);
   pig.add(tail2);
 
   return pig;
@@ -595,14 +602,22 @@ function BabyDuck() {
   duck.add(body);
 
   const beak = new THREE.Mesh(
-    new THREE.BoxBufferGeometry(5 * zoom, 4 * zoom, 3 * zoom),
+    new THREE.BoxBufferGeometry(7 * zoom, 12 * zoom, 4 * zoom),
     new THREE.MeshLambertMaterial({ color: 0xf5a623, flatShading: true })
   );
-  beak.position.set(0, -(chickenSize / 2 + 1) * zoom, 9 * zoom);
+  beak.position.set(0, (chickenSize / 2 + 1) * zoom, 9 * zoom);
   duck.add(beak);
 
+  const tail = new THREE.Mesh(
+    new THREE.BoxBufferGeometry(4 * zoom, 3 * zoom, 7 * zoom),
+    new THREE.MeshLambertMaterial({ color: 0xe6c64f, flatShading: true })
+  );
+  tail.position.set(0, -(chickenSize / 2 + 2) * zoom, 13 * zoom);
+  tail.rotation.x = 0.5;
+  duck.add(tail);
+
   const wing = new THREE.Mesh(
-    new THREE.BoxBufferGeometry(5 * zoom, 7 * zoom, 8 * zoom),
+    new THREE.BoxBufferGeometry(5 * zoom, 8 * zoom, 4 * zoom),
     new THREE.MeshLambertMaterial({ color: 0xe6c64f, flatShading: true })
   );
   wing.position.set((chickenSize / 2 - 1) * zoom, 0, 9 * zoom);
@@ -630,11 +645,19 @@ function PoopyPigeon() {
   pigeon.add(chest);
 
   const beak = new THREE.Mesh(
-    new THREE.BoxBufferGeometry(4 * zoom, 4 * zoom, 3 * zoom),
+    new THREE.BoxBufferGeometry(6 * zoom, 12 * zoom, 4 * zoom),
     new THREE.MeshLambertMaterial({ color: 0xe8732a, flatShading: true })
   );
-  beak.position.set(0, -(chickenSize / 2 + 1) * zoom, 11 * zoom);
+  beak.position.set(0, (chickenSize / 2 + 1) * zoom, 11 * zoom);
   pigeon.add(beak);
+
+  const tail = new THREE.Mesh(
+    new THREE.BoxBufferGeometry(10 * zoom, 8 * zoom, 4 * zoom),
+    new THREE.MeshLambertMaterial({ color: 0x7d8085, flatShading: true })
+  );
+  tail.position.set(0, -(chickenSize / 2 + 2) * zoom, 8 * zoom);
+  tail.rotation.x = 0.3;
+  pigeon.add(tail);
 
   return pigeon;
 }

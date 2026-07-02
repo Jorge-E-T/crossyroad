@@ -392,7 +392,7 @@ button {
   content: "";
   position: absolute;
   top: 14px;
-  left: 50%;
+  left: 100%;
   transform: translateX(-50%);
   width: 12px;
   height: 9px;
@@ -404,13 +404,13 @@ button {
   content: "";
   position: absolute;
   top: 2px;
-  right: -7px;
+  left: -7px;
   width: 8px;
   height: 8px;
   border: 2px solid #e07ba0;
   border-radius: 50%;
   border-bottom-color: transparent;
-  border-left-color: transparent;
+  border-right-color: transparent;
 }
 
 /* Gifty preview */
