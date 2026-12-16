@@ -49,8 +49,10 @@
     </div>
     <div class="row">
       <button id="charBtn" class="btn purple sm"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="11" rx="2"/><rect x="10" y="4" width="4" height="4" rx="1" fill="#ff6b8a"/><rect x="18" y="11" width="3" height="3" fill="#ffb02e"/></svg>Characters</button>
+      <button id="worldBtn" class="btn teal sm"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#5ad7ff"/><path d="M6 9c3-1 4 2 7 1s3-3 5-1v5c-2 2-5 0-7 2s-3 3-5 1z" fill="#3ccf6e"/></svg>World</button>
       <button id="giftBtn" class="btn orange sm"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><rect x="3" y="7" width="18" height="4" rx="1.5"/><rect x="11" y="7" width="2" height="13" fill="#ffe066"/></svg>Gift<b class="badge" id="giftBadge">!</b></button>
     </div>
+    <div id="worldName"></div>
     <div id="bests"></div>
   </div>
 </section>
@@ -88,13 +90,18 @@
 </div></div>
 
 <!-- Gift -->
-<div class="ov" id="giftOv"><div class="card">
-  <h2 id="giftTitle">Daily gift</h2>
-  <div id="giftBox" class="giftbox" role="button" tabindex="0" aria-label="Open the gift"><i class="lid"></i><i class="boxb"></i></div>
-  <img id="giftImg" alt="" hidden>
+<div class="ov" id="giftOv"><div class="card gift">
+  <h2 id="giftTitle">Daily prize</h2>
+  <div class="stage" id="stage"><canvas id="machineCv" tabindex="0" role="button" aria-label="Prize machine: pull the lever"></canvas></div>
   <div id="giftAmt"></div>
-  <p id="giftMsg">Tap the gift to open it</p>
+  <p id="giftMsg">Pull the lever!</p>
   <button class="btn green" id="giftOk">Collect</button>
+</div></div>
+
+<!-- Worlds -->
+<div class="ov" id="worldOv"><div class="card wide">
+  <div class="c-head"><h2>Worlds</h2><div class="pill"><i class="coin"></i><span id="wCoins">0</span></div><button class="icon-btn x" id="worldClose" aria-label="Close">&times;</button></div>
+  <div id="worldGrid"></div>
 </div></div>
 
 <!-- Settings -->
