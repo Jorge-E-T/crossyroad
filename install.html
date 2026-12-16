@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install on rabbit r1</title>
+<meta name="claude:search" content="An install page for a hopping game: it shows a QR code that a rabbit r1 scans to add the game as a creation, plus steps for adding it to a phone home screen.">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;background:linear-gradient(#3aa6e6,#1d6fae);display:flex;justify-content:center;padding:24px 16px}
+main{width:min(560px,100%)}
+h1{margin:0;font-size:30px;line-height:1.1}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:14px}.top img{width:64px;height:64px;border-radius:16px}
+#qr{background:#fff;border-radius:20px;padding:18px;display:grid;place-items:center;margin:14px 0}
+#qr svg{width:min(360px,80vw);height:auto;display:block}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:8px 14px;background:rgba(255,255,255,.2);color:#fff;min-height:44px}
+button[aria-pressed=true]{background:#ffd23f;color:#4a3000;font-weight:700}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:0;background:rgba(0,0,0,.25);color:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.note{opacity:.85;font-size:14px}
+a{color:#ffe066}
+</style>
+</head>
+<body>
+<main>
+ <div class="top"><img src="icons/icon-192.png" alt=""><div><h1 id="name">Game</h1><div>Install on your rabbit r1</div></div></div>
+ <div id="qr" aria-label="QR code"></div>
+ <div class="row"><button data-m="creation">Creation QR</button><button data-m="link">Plain link QR</button></div>
+ <p class="note" id="modeNote"></p>
+ <ol>
+  <li>Make sure your r1 has the latest software update.</li>
+  <li>On the r1, open the scanner (rabbitOS 2: swipe left from the main screen, then tap <b>click to scan</b>).</li>
+  <li>Point the r1 at the QR code above and confirm the install.</li>
+  <li>The game appears with your creations. The scroll wheel, side button and touch screen all work.</li>
+ </ol>
+ <label for="url">Game address (filled in automatically)</label><input id="url" spellcheck="false">
+ <label for="ver">Version</label><input id="ver" type="number" min="1" value="1" style="max-width:120px">
+ <p class="note">When you upload an update, raise the version by 1 and scan again, so the r1 loads the new game.</p>
+ <p><a id="open" href="./">Open the game in this browser</a></p>
+</main>
+<script src="config.js"></script>
+<script src="lib/qrcode.js"></script>
+<script>
+{
+const CFG=Object.assign({name:'YOUR GAME NAME'},window.GAME_CONFIG||{});
+const $=id=>document.getElementById(id);
+document.title='Install '+CFG.name+' on rabbit r1';$('name').textContent=CFG.name;
+let mode='creation';
+const base=location.href.replace(/[?#].*$/,'').replace(/[^/]*$/,'');
+$('url').value=base;
+try{const v=localStorage.getItem('hopper-install-v');if(v)$('ver').value=v}catch(e){}
+function draw(){
+ $('modeNote').textContent=mode==='creation'?'The creation QR holds the game\'s name, address, icon and colour, the format r1 creations use.':'The plain link QR holds only the web address. Try it if your r1 doesn\'t accept the creation QR.';
+ document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
+ const u=$('url').value.trim()||base,v=Math.max(1,parseInt($('ver').value,10)||1);
+ try{localStorage.setItem('hopper-install-v',v)}catch(e){}
+ const full=u+(u.includes('?')?'&':'?')+'v='+v;$('open').href=full;
+ const root=u.replace(/[?#].*$/,'').replace(/[^/]*$/,'');
+ const text=mode==='creation'?JSON.stringify({title:CFG.name,url:full,description:'3D hopping game: cross roads, tracks and rivers',iconUrl:root+'icons/icon-192.png',themeColor:'#4fb6ea'}):full;
+ qrcode.stringToBytes=qrcode.stringToBytesFuncs['UTF-8'];const q=qrcode(0,'M');q.addData(text,'Byte');q.make();$('qr').innerHTML=q.createSvgTag({cellSize:6,margin:2,scalable:true});
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;draw()});
+$('url').oninput=draw;$('ver').oninput=draw;draw();
+}
+</script>
+</body>
+</html>

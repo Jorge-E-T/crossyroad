@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Hopping game</title>
+<meta name="claude:search" content="A 3D blocky arcade hopping game: guide a chicken or another animal across busy roads, train tracks and rivers with lily pads, collecting coins and unlocking characters. Swipe or tap on a phone, or use the rabbit r1 scroll wheel and side button. Bright voxel look with animated water, trains with carriages and a daily gift. A lane-crossing game in the spirit of Frogger.">
+<meta name="theme-color" content="#4fb6ea">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="touch"></div>
+
+<!-- In-game heads-up display -->
+<div id="hud" hidden>
+  <div class="hud-l"><div id="score">0</div><div id="best">Best 0</div></div>
+  <div class="hud-r">
+    <div class="pill"><i class="coin"></i><span id="coins">0</span></div>
+    <button id="pauseBtn" class="icon-btn" aria-label="Pause"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg></button>
+  </div>
+</div>
+<div id="trainBanner">Train coming!</div>
+<div id="danger"></div>
+<div id="hint"></div>
+<div id="toast"></div>
+
+<!-- Title screen -->
+<section id="title">
+  <div class="sky"><i class="sun"></i><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i></div>
+  <div class="hills"><i class="h1"></i><i class="h2"></i></div>
+  <div class="t-top">
+    <div class="pill"><i class="coin"></i><span id="tCoins">0</span></div>
+    <button id="setBtn" class="icon-btn" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="3.4" stroke-dasharray="3.2 2.2"/><circle cx="12" cy="12" r="5.6" fill="none" stroke="currentColor" stroke-width="3"/></svg></button>
+  </div>
+  <img id="logo" alt="" hidden>
+  <h1 id="gameName"></h1>
+  <canvas id="hero"></canvas>
+  <div class="t-menu">
+    <div class="row">
+      <button id="classicBtn" class="btn green big">Classic<small>Hop &amp; dodge</small></button>
+      <button id="arcadeBtn" class="btn blue big">Arcade<small>Forward only</small></button>
+    </div>
+    <div class="row">
+      <button id="charBtn" class="btn purple sm"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="11" rx="2"/><rect x="10" y="4" width="4" height="4" rx="1" fill="#ff6b8a"/><rect x="18" y="11" width="3" height="3" fill="#ffb02e"/></svg>Characters</button>
+      <button id="giftBtn" class="btn orange sm"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><rect x="3" y="7" width="18" height="4" rx="1.5"/><rect x="11" y="7" width="2" height="13" fill="#ffe066"/></svg>Gift<b class="badge" id="giftBadge">!</b></button>
+    </div>
+    <div id="bests"></div>
+  </div>
+</section>
+
+<!-- Pause -->
+<div class="ov" id="pauseOv"><div class="card">
+  <h2>Paused</h2>
+  <button class="btn green big" id="resumeBtn">Resume</button>
+  <div class="toggles"></div>
+  <button class="btn blue sm" id="pMenuBtn">Main menu</button>
+</div></div>
+
+<!-- Game over -->
+<div class="ov" id="overOv"><div class="card over">
+  <div id="overTitle">SPLAT!</div>
+  <div id="overWhy"></div>
+  <div id="newBest">New best!</div>
+  <div class="stats">
+    <div><small>Score</small><b id="oScore">0</b></div>
+    <div><small>Best</small><b id="oBest">0</b></div>
+    <div><small>Coins</small><b id="oCoins">+0</b></div>
+  </div>
+  <button class="btn orange" id="bonusBtn">Free gift!</button>
+  <button class="btn green big" id="retryBtn">Play again</button>
+  <div class="row"><button class="btn blue sm" id="menuBtn">Menu</button><button class="btn purple sm" id="overChars">Characters</button></div>
+</div></div>
+
+<!-- Characters -->
+<div class="ov" id="charOv"><div class="card wide">
+  <div class="c-head"><h2>Characters</h2><div class="pill"><i class="coin"></i><span id="cCoins">0</span></div><button class="icon-btn x" id="charClose" aria-label="Close">&times;</button></div>
+  <div class="tabs"><button class="tab on" data-tab="chars">Characters</button><button class="tab" data-tab="gear">Gear</button></div>
+  <button class="btn purple egg" id="eggBtn"><span>Mystery egg<small>Random character or gear</small></span><span class="cost"><i class="coin"></i>100</span></button>
+  <div id="gearPrev" hidden><img id="gearPrevImg" alt=""><span id="gearPrevTxt"></span></div>
+  <div id="charGrid"></div>
+</div></div>
+
+<!-- Gift -->
+<div class="ov" id="giftOv"><div class="card">
+  <h2 id="giftTitle">Daily gift</h2>
+  <div id="giftBox" class="giftbox" role="button" tabindex="0" aria-label="Open the gift"><i class="lid"></i><i class="boxb"></i></div>
+  <img id="giftImg" alt="" hidden>
+  <div id="giftAmt"></div>
+  <p id="giftMsg">Tap the gift to open it</p>
+  <button class="btn green" id="giftOk">Collect</button>
+</div></div>
+
+<!-- Settings -->
+<div class="ov" id="setOv"><div class="card">
+  <h2>Settings</h2>
+  <div class="toggles"></div>
+  <button class="btn blue sm" id="helpBtn">How to play</button>
+  <button class="btn red sm" id="resetBtn">Reset best scores</button>
+  <button class="btn green" id="setDone">Done</button>
+</div></div>
+
+<!-- Help -->
+<div class="ov" id="helpOv"><div class="card">
+  <h2>How to play</h2>
+  <ul id="helpList"></ul>
+  <button class="btn green" id="helpDone">Got it</button>
+</div></div>
+
+<script src="config.js"></script>
+<script src="lib/three.min.js"></script>
+<script src="lib/midiplayer.js"></script>
+<script src="music-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
