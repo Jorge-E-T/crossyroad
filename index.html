@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Hopping game</title>
 <meta name="claude:search" content="A 3D blocky arcade hopping game: guide a chicken or another animal across busy roads, train tracks and rivers with lily pads, collecting coins and unlocking characters. Swipe or tap on a phone, or use the rabbit r1 scroll wheel and side button. Bright voxel look with animated water, trains with carriages and a daily gift. A lane-crossing game in the spirit of Frogger.">
@@ -20,16 +21,18 @@
 
 <!-- In-game heads-up display -->
 <div id="hud" hidden>
-  <div class="hud-l"><div id="score">0</div><div id="best">Best 0</div></div>
+  <div class="hud-l"><div id="score">0</div><div id="best"></div></div>
   <div class="hud-r">
     <div class="pill"><i class="coin"></i><span id="coins">0</span></div>
-    <button id="pauseBtn" class="icon-btn" aria-label="Pause"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg></button>
+    <button id="pauseBtn" class="icon-btn" aria-label="Pause" data-ta="pause"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg></button>
   </div>
 </div>
-<div id="trainBanner">Train coming!</div>
+<div id="trainBanner"></div>
 <div id="danger"></div>
 <div id="hint"></div>
 <div id="toast"></div>
+<div id="tutUI" hidden><p id="tutT"></p><span id="tutStep"></span><button id="tutSkip" data-t="skip">Skip</button></div>
+<div id="tutHand" hidden><i class="ring"></i><svg class="hand" viewBox="0 0 64 80"><path d="M24 6c4 0 7 3 7 7v22l3-1c4-1 7 2 7 2l3-1c4-1 7 2 7 2l2 0c4 0 7 3 7 7v12c0 12-9 22-21 22h-2c-9 0-16-5-19-13L10 44c-2-4 0-8 4-9 3-1 6 1 7 3l-4-25c0-4 3-7 7-7z" fill="#fff" stroke="#21324d" stroke-width="4" stroke-linejoin="round"/></svg><b class="key"></b></div>
 
 <!-- Title screen -->
 <section id="title">
@@ -37,20 +40,20 @@
   <div class="hills"><i class="h1"></i><i class="h2"></i></div>
   <div class="t-top">
     <div class="pill"><i class="coin"></i><span id="tCoins">0</span></div>
-    <button id="setBtn" class="icon-btn" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="3.4" stroke-dasharray="3.2 2.2"/><circle cx="12" cy="12" r="5.6" fill="none" stroke="currentColor" stroke-width="3"/></svg></button>
+    <button id="setBtn" class="icon-btn" aria-label="Settings" data-ta="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="3.4" stroke-dasharray="3.2 2.2"/><circle cx="12" cy="12" r="5.6" fill="none" stroke="currentColor" stroke-width="3"/></svg></button>
   </div>
   <img id="logo" alt="" hidden>
   <h1 id="gameName"></h1>
   <canvas id="hero"></canvas>
   <div class="t-menu">
     <div class="row">
-      <button id="classicBtn" class="btn green big">Classic<small>Hop &amp; dodge</small></button>
-      <button id="arcadeBtn" class="btn blue big">Arcade<small>Forward only</small></button>
+      <button id="classicBtn" class="btn green big"><span data-t="classic">Classic</span><small data-t="classicSub">Hop &amp; dodge</small></button>
+      <button id="arcadeBtn" class="btn blue big"><span data-t="arcade">Arcade</span><small data-t="arcadeSub">Forward only</small></button>
     </div>
     <div class="row">
-      <button id="charBtn" class="btn purple sm"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="11" rx="2"/><rect x="10" y="4" width="4" height="4" rx="1" fill="#ff6b8a"/><rect x="18" y="11" width="3" height="3" fill="#ffb02e"/></svg>Characters</button>
-      <button id="worldBtn" class="btn teal sm"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#5ad7ff"/><path d="M6 9c3-1 4 2 7 1s3-3 5-1v5c-2 2-5 0-7 2s-3 3-5 1z" fill="#3ccf6e"/></svg>World</button>
-      <button id="giftBtn" class="btn orange sm"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><rect x="3" y="7" width="18" height="4" rx="1.5"/><rect x="11" y="7" width="2" height="13" fill="#ffe066"/></svg>Gift<b class="badge" id="giftBadge">!</b></button>
+      <button id="charBtn" class="btn purple sm"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="11" rx="2"/><rect x="10" y="4" width="4" height="4" rx="1" fill="#ff6b8a"/><rect x="18" y="11" width="3" height="3" fill="#ffb02e"/></svg><span data-t="characters">Characters</span></button>
+      <button id="worldBtn" class="btn teal sm"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#5ad7ff"/><path d="M6 9c3-1 4 2 7 1s3-3 5-1v5c-2 2-5 0-7 2s-3 3-5 1z" fill="#3ccf6e"/></svg><span data-t="world">World</span></button>
+      <button id="giftBtn" class="btn orange sm"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><rect x="3" y="7" width="18" height="4" rx="1.5"/><rect x="11" y="7" width="2" height="13" fill="#ffe066"/></svg><span data-t="gift">Gift</span><b class="badge" id="giftBadge">!</b></button>
     </div>
     <div id="worldName"></div>
     <div id="bests"></div>
@@ -59,65 +62,67 @@
 
 <!-- Pause -->
 <div class="ov" id="pauseOv"><div class="card">
-  <h2>Paused</h2>
-  <button class="btn green big" id="resumeBtn">Resume</button>
+  <h2 data-t="paused">Paused</h2>
+  <button class="btn green big" id="resumeBtn" data-t="resume">Resume</button>
   <div class="toggles"></div>
-  <button class="btn blue sm" id="pMenuBtn">Main menu</button>
+  <button class="btn blue sm" id="pMenuBtn" data-t="mainMenu">Main menu</button>
 </div></div>
 
 <!-- Game over -->
 <div class="ov" id="overOv"><div class="card over">
   <div id="overTitle">SPLAT!</div>
   <div id="overWhy"></div>
-  <div id="newBest">New best!</div>
+  <div id="newBest" data-t="newBest">New best!</div>
   <div class="stats">
-    <div><small>Score</small><b id="oScore">0</b></div>
-    <div><small>Best</small><b id="oBest">0</b></div>
-    <div><small>Coins</small><b id="oCoins">+0</b></div>
+    <div><small data-t="score">Score</small><b id="oScore">0</b></div>
+    <div><small data-t="best">Best</small><b id="oBest">0</b></div>
+    <div><small data-t="coins">Coins</small><b id="oCoins">+0</b></div>
   </div>
-  <button class="btn orange" id="bonusBtn">Free gift!</button>
-  <button class="btn green big" id="retryBtn">Play again</button>
-  <div class="row"><button class="btn blue sm" id="menuBtn">Menu</button><button class="btn purple sm" id="overChars">Characters</button></div>
+  <button class="btn orange" id="bonusBtn" data-t="freeGift">Free gift!</button>
+  <button class="btn green big" id="retryBtn" data-t="playAgain">Play again</button>
+  <div class="row"><button class="btn blue sm" id="menuBtn" data-t="menu">Menu</button><button class="btn purple sm" id="overChars" data-t="characters">Characters</button></div>
 </div></div>
 
 <!-- Characters -->
 <div class="ov" id="charOv"><div class="card wide">
-  <div class="c-head"><h2>Characters</h2><div class="pill"><i class="coin"></i><span id="cCoins">0</span></div><button class="icon-btn x" id="charClose" aria-label="Close">&times;</button></div>
-  <div class="tabs"><button class="tab on" data-tab="chars">Characters</button><button class="tab" data-tab="gear">Gear</button></div>
-  <button class="btn purple egg" id="eggBtn"><span>Mystery egg<small>Random character or gear</small></span><span class="cost"><i class="coin"></i>100</span></button>
+  <div class="c-head"><h2 data-t="characters">Characters</h2><div class="pill"><i class="coin"></i><span id="cCoins">0</span></div><button class="icon-btn x" id="charClose" aria-label="Close" data-ta="close">&times;</button></div>
+  <div class="tabs"><button class="tab on" data-tab="chars" data-t="characters">Characters</button><button class="tab" data-tab="gear" data-t="gear">Gear</button></div>
+  <button class="btn purple egg" id="eggBtn"><span><span data-t="egg">Mystery egg</span><small data-t="eggSub">Random character or gear</small></span><span class="cost"><i class="coin"></i>100</span></button>
   <div id="gearPrev" hidden><img id="gearPrevImg" alt=""><span id="gearPrevTxt"></span></div>
   <div id="charGrid"></div>
 </div></div>
 
 <!-- Gift -->
 <div class="ov" id="giftOv"><div class="card gift">
-  <h2 id="giftTitle">Daily prize</h2>
-  <div class="stage" id="stage"><canvas id="machineCv" tabindex="0" role="button" aria-label="Prize machine: pull the lever"></canvas></div>
+  <h2 id="giftTitle"></h2>
+  <div class="stage" id="stage"><canvas id="machineCv" tabindex="0" role="button" aria-label="Prize machine: pull the lever" data-ta="machine"></canvas></div>
   <div id="giftAmt"></div>
-  <p id="giftMsg">Pull the lever!</p>
-  <button class="btn green" id="giftOk">Collect</button>
+  <p id="giftMsg"></p>
+  <button class="btn green" id="giftOk" data-t="collect">Collect</button>
 </div></div>
 
 <!-- Worlds -->
 <div class="ov" id="worldOv"><div class="card wide">
-  <div class="c-head"><h2>Worlds</h2><div class="pill"><i class="coin"></i><span id="wCoins">0</span></div><button class="icon-btn x" id="worldClose" aria-label="Close">&times;</button></div>
+  <div class="c-head"><h2 data-t="worlds">Worlds</h2><div class="pill"><i class="coin"></i><span id="wCoins">0</span></div><button class="icon-btn x" id="worldClose" aria-label="Close" data-ta="close">&times;</button></div>
   <div id="worldGrid"></div>
 </div></div>
 
 <!-- Settings -->
 <div class="ov" id="setOv"><div class="card">
-  <h2>Settings</h2>
+  <h2 data-t="settings">Settings</h2>
+  <div class="langrow"><span data-t="language">Language</span><div class="langs"><button class="lang" data-l="en" lang="en">English</button><button class="lang" data-l="es" lang="es">Español</button></div></div>
   <div class="toggles"></div>
-  <button class="btn blue sm" id="helpBtn">How to play</button>
-  <button class="btn red sm" id="resetBtn">Reset best scores</button>
-  <button class="btn green" id="setDone">Done</button>
+  <button class="btn blue sm" id="helpBtn" data-t="howTo">How to play</button>
+  <button class="btn red sm" id="resetBtn" data-t="resetBest">Reset best scores</button>
+  <button class="btn green" id="setDone" data-t="done">Done</button>
 </div></div>
 
 <!-- Help -->
 <div class="ov" id="helpOv"><div class="card">
-  <h2>How to play</h2>
+  <h2 data-t="howTo">How to play</h2>
   <ul id="helpList"></ul>
-  <button class="btn green" id="helpDone">Got it</button>
+  <button class="btn orange sm" id="tutBtn" data-t="tutorial">Play the tutorial</button>
+  <button class="btn green" id="helpDone" data-t="gotIt">Got it</button>
 </div></div>
 
 <script src="config.js"></script>

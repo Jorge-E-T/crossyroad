@@ -13,7 +13,7 @@ const TEST = !!CFG.testMode || /[?&]test\b/.test(location.search);
 
 /* ================= device ================= */
 let R1 = false;
-const TOUCH = matchMedia('(pointer:coarse)').matches || 'ontouchstart' in window;
+const TOUCH = matchMedia('(pointer:coarse)').matches || 'ontouchstart' in window || /[?&]touch\b/.test(location.search);
 function detect() {
   R1 = Math.min(innerWidth, innerHeight) <= 320 || /[?&]r1\b/.test(location.search) || /rabbit/i.test(navigator.userAgent);
   document.documentElement.classList.toggle('r1', R1);
@@ -34,8 +34,10 @@ function fixSave(s) {
   s.runs |= 0; s.sv |= 0; s.gift = s.gift || ''; s.hints |= 0;
   if (!Array.isArray(s.gearOwned)) s.gearOwned = [];
   if (!Array.isArray(s.worlds)) s.worlds = ['meadow'];
+  s.tutDone = !!s.tutDone || (s.runs > 0 && s.tutDone === undefined);
   if (!s.worlds.includes(s.world)) s.world = 'meadow';
   s.god = !!s.god;
+  if (s.lang !== 'en' && s.lang !== 'es') s.lang = /^es\b/i.test(navigator.language || '') ? 'es' : 'en';
   s.gear = Object.assign({ head: null, face: null, neck: null, body: null, back: null }, s.gear || {});
   for (const k in s.gear) if (s.gear[k] && !s.gearOwned.includes(s.gear[k])) s.gear[k] = null;
   return s;
@@ -71,6 +73,87 @@ try {
   }).catch(() => {});
 } catch (e) {}
 const today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+
+/* ================= language (English / Español) ================= */
+const STR = {
+  en: {
+    skip: 'Skip', tutorial: 'Play the tutorial', tutStep: 'Lesson {0} of {1}', tutGood: 'Great!', tutDone: "You're ready. Go!",
+    tut0T: 'Tap the screen to hop forward. Hop 3 times!', tut1T: 'Swipe left, then right, to move sideways.', tut2T: 'Swipe down to step back.',
+    tut0R1: 'Scroll up, tap or press the side button to hop forward. Hop 3 times!', tut1R1: 'Swipe left, then right, to move sideways.', tut2R1: 'Scroll down or swipe down to step back.',
+    tut0K: 'Press ↑ (or W) to hop forward. Hop 3 times!', tut1K: 'Press ← and → to move sideways.', tut2K: 'Press ↓ to step back.',
+    best: 'Best', classic: 'Classic', classicSub: 'Hop & dodge', arcade: 'Arcade', arcadeSub: 'Forward only', characters: 'Characters', world: 'World', gift: 'Gift',
+    paused: 'Paused', resume: 'Resume', mainMenu: 'Main menu', newBest: 'New best!', score: 'Score', coins: 'Coins', freeGift: 'Free gift!', playAgain: 'Play again', menu: 'Menu',
+    gear: 'Gear', egg: 'Mystery egg', eggSub: 'Random character or gear', dailyPrize: 'Daily prize', freePrize: 'Free prize', collect: 'Collect', worlds: 'Worlds',
+    settings: 'Settings', howTo: 'How to play', resetBest: 'Reset best scores', done: 'Done', gotIt: 'Got it', language: 'Language',
+    trainComing: 'Train coming!', shuttleComing: 'Shuttle coming!', rocketLaunch: 'Rocket launch!', plus5: '+5 coins', bestLine: 'Best: Classic {0}  ·  Arcade {1}',
+    secret: 'Secret prize', selected: 'Selected', select: 'Select', takeOff: 'Take off', wear: 'Wear', wears: '{0} wears this in the game', youGot: 'You got {0}!',
+    unlocked: '{0} unlocked!', playingHere: 'Playing here', playHere: 'Play here', pullPhone: 'Tap the machine to pull the lever!', pullR1: 'Press the side button to pull the lever',
+    comes: 'Here it comes...', openPhone: 'Tap the gift to open it', openR1: 'Press the side button to open it', secretChar: 'A secret character! It is selected for your next game.',
+    newChar: 'New character! It is selected for your next game.', newGear: 'New gear! Your character is wearing it now.', tomorrow: 'Come back tomorrow for another prize',
+    nice: 'Nice!', nextGift: 'Next gift tomorrow', tapAgain: 'Tap again to reset', scoresReset: 'Scores reset!', testMode: 'TEST MODE',
+    music: 'Music', sfx: 'Sounds', vib: 'Vibration', fancy: 'Fancy graphics', god: "Test: can't get hit", pause: 'Pause', close: 'Close', machine: 'Prize machine: pull the lever',
+    slot_head: 'Hat', slot_face: 'Face', slot_neck: 'Neck', slot_body: 'Outfit', slot_back: 'Back',
+    hintR1A: 'Scroll, swipe up or press the side button to hop', hintR1: 'Scroll or swipe up to hop · Swipe sideways to dodge',
+    hintTA: 'Tap or swipe up to hop', hintT: 'Tap or swipe up to hop · Swipe left or right to dodge', hintKA: 'Press ↑ or Space to hop', hintK: 'Arrow keys or WASD to hop · Esc to pause',
+    helpR1: ['<b>Scroll wheel</b> up hops forward, down hops back.', '<b>Side button</b> hops forward. <b>Hold it</b> to pause.', '<b>Swipe</b> the screen up, left or right too.'],
+    helpT: ['<b>Tap</b> or <b>swipe up</b> to hop forward.', '<b>Swipe left or right</b> to step sideways, <b>down</b> to step back.'],
+    helpK: ['<b>Arrow keys</b> or <b>WASD</b> to hop. <b>Space</b> hops forward. <b>Esc</b> pauses.'],
+    help: ['<b>Classic</b>: move any way. <b>Arcade</b>: forward only, and you step around trees by yourself.', 'Watch for the <b>flashing lights</b>: a train is coming.',
+      'Land on the <b>lily pads</b> to cross rivers. Don\'t ride them off the edge!', 'Wait too long and the <b>eagle</b> swoops in.',
+      'Grab <b>coins</b> to unlock characters, gear and <b>worlds</b>. Every 25 rows gives +5 coins.', 'Tap <b>Gift</b> once a day to pull the <b>prize machine</b> lever for coins, a character or gear.',
+      'Gear you wear (hats, glasses, capes...) shows on your character in the game.', 'Unlock <b>worlds</b> like Winter, Desert, Space and the Rainforest. In the rainforest you can ride the <b>canoes</b>.'],
+  },
+  es: {
+    skip: 'Saltar', tutorial: 'Jugar el tutorial', tutStep: 'Lección {0} de {1}', tutGood: '¡Muy bien!', tutDone: '¡Ya estás listo! ¡Vamos!',
+    tut0T: 'Toca la pantalla para saltar hacia adelante. ¡Salta 3 veces!', tut1T: 'Desliza a la izquierda y luego a la derecha para moverte de lado.', tut2T: 'Desliza hacia abajo para retroceder.',
+    tut0R1: 'Gira la rueda hacia arriba, toca o presiona el botón lateral para saltar. ¡Salta 3 veces!', tut1R1: 'Desliza a la izquierda y luego a la derecha para moverte de lado.', tut2R1: 'Gira la rueda hacia abajo o desliza hacia abajo para retroceder.',
+    tut0K: 'Presiona ↑ (o W) para saltar hacia adelante. ¡Salta 3 veces!', tut1K: 'Presiona ← y → para moverte de lado.', tut2K: 'Presiona ↓ para retroceder.',
+    best: 'Récord', classic: 'Clásico', classicSub: 'Salta y esquiva', arcade: 'Arcade', arcadeSub: 'Solo adelante', characters: 'Personajes', world: 'Mundo', gift: 'Regalo',
+    paused: 'Pausa', resume: 'Continuar', mainMenu: 'Menú principal', newBest: '¡Nuevo récord!', score: 'Puntos', coins: 'Monedas', freeGift: '¡Regalo gratis!', playAgain: 'Jugar otra vez', menu: 'Menú',
+    gear: 'Accesorios', egg: 'Huevo sorpresa', eggSub: 'Personaje o accesorio', dailyPrize: 'Premio diario', freePrize: 'Premio gratis', collect: 'Recoger', worlds: 'Mundos',
+    settings: 'Ajustes', howTo: 'Cómo jugar', resetBest: 'Borrar récords', done: 'Listo', gotIt: 'Entendido', language: 'Idioma',
+    trainComing: '¡Viene el tren!', shuttleComing: '¡Viene el transbordador!', rocketLaunch: '¡Despega un cohete!', plus5: '+5 monedas', bestLine: 'Récord: Clásico {0}  ·  Arcade {1}',
+    secret: 'Premio secreto', selected: 'Elegido', select: 'Elegir', takeOff: 'Quitar', wear: 'Poner', wears: '{0} lo lleva puesto en el juego', youGot: '¡Ganaste {0}!',
+    unlocked: '¡{0} desbloqueado!', playingHere: 'Jugando aquí', playHere: 'Jugar aquí', pullPhone: '¡Toca la máquina para jalar la palanca!', pullR1: 'Presiona el botón lateral para jalar la palanca',
+    comes: '¡Ahí viene!', openPhone: 'Toca el regalo para abrirlo', openR1: 'Presiona el botón lateral para abrirlo', secretChar: '¡Un personaje secreto! Ya está elegido para tu próxima partida.',
+    newChar: '¡Nuevo personaje! Ya está elegido para tu próxima partida.', newGear: '¡Nuevo accesorio! Tu personaje ya lo lleva puesto.', tomorrow: 'Vuelve mañana por otro premio',
+    nice: '¡Genial!', nextGift: 'El próximo regalo, mañana', tapAgain: 'Toca otra vez para borrar', scoresReset: '¡Récords borrados!', testMode: 'MODO PRUEBA',
+    music: 'Música', sfx: 'Sonidos', vib: 'Vibración', fancy: 'Gráficos detallados', god: 'Prueba: invencible', pause: 'Pausa', close: 'Cerrar', machine: 'Máquina de premios: jala la palanca',
+    slot_head: 'Cabeza', slot_face: 'Cara', slot_neck: 'Cuello', slot_body: 'Traje', slot_back: 'Espalda',
+    hintR1A: 'Gira la rueda, desliza hacia arriba o presiona el botón lateral para saltar', hintR1: 'Gira la rueda o desliza hacia arriba para saltar · Desliza a los lados para esquivar',
+    hintTA: 'Toca o desliza hacia arriba para saltar', hintT: 'Toca o desliza hacia arriba para saltar · Desliza a los lados para esquivar', hintKA: 'Presiona ↑ o Espacio para saltar', hintK: 'Flechas o WASD para saltar · Esc para pausar',
+    helpR1: ['<b>Rueda</b> hacia arriba: saltas adelante; hacia abajo: saltas atrás.', '<b>Botón lateral</b>: saltas adelante. <b>Mantenlo presionado</b> para pausar.', 'También puedes <b>deslizar</b> la pantalla arriba, a la izquierda o a la derecha.'],
+    helpT: ['<b>Toca</b> o <b>desliza hacia arriba</b> para saltar adelante.', '<b>Desliza a la izquierda o derecha</b> para moverte de lado, <b>hacia abajo</b> para retroceder.'],
+    helpK: ['<b>Flechas</b> o <b>WASD</b> para saltar. <b>Espacio</b> salta adelante. <b>Esc</b> pausa.'],
+    help: ['<b>Clásico</b>: muévete en cualquier dirección. <b>Arcade</b>: solo adelante, y esquivas los árboles solo.', 'Atento a las <b>luces que parpadean</b>: viene un tren.',
+      'Salta sobre los <b>nenúfares</b> para cruzar los ríos. ¡No dejes que te saquen de la pantalla!', 'Si tardas mucho, llega el <b>águila</b>.',
+      'Junta <b>monedas</b> para desbloquear personajes, accesorios y <b>mundos</b>. Cada 25 filas ganas +5 monedas.', 'Toca <b>Regalo</b> una vez al día para jalar la palanca de la <b>máquina de premios</b> y ganar monedas, un personaje o un accesorio.',
+      'Los accesorios que usas (sombreros, lentes, capas...) se ven en tu personaje durante el juego.', 'Desbloquea <b>mundos</b> como Invierno, Desierto, Espacio y la Selva. En la selva puedes subirte a las <b>canoas</b>.'],
+  },
+};
+// Spanish names. You can change these in config.js (namesEs).
+const ES_NAMES = {
+  chicken: 'Pollo', pig: 'Cerdito', gifty: 'Caja de Regalo', duck: 'Patito', pigeon: 'Paloma', bunny: 'Conejito', penguin: 'Pingüino', goat: 'Cabra', sheep: 'Oveja', cow: 'Vaca',
+  bull: 'Toro', robot: 'Robot', llama: 'Llama', capybara: 'Capibara', beaver: 'Castor', frog: 'Rana', snail: 'Caracol', kangaroo: 'Canguro', crab: 'Cangrejo', monkey: 'Mono',
+  squirrel: 'Ardilla', santa: 'Santa Claus', ghost: 'Fantasma', car: 'Carrito', snowman: 'Muñeco de Nieve', leprechaun: 'Duende', turkey: 'Pavo', fox: 'Zorro', panda: 'Panda',
+  cat: 'Gato', dog: 'Perro', owl: 'Búho', koala: 'Koala', unicorn: 'Unicornio', dragon: 'Dragón', alien: 'Extraterrestre', dino: 'Dino', piggybank: 'Alcancía',
+  frankenstein: 'Frankenstein', mallard: 'Pato Real', goose: 'Ganso', racehorse: 'Caballo de Carreras', fish: 'Pez', giraffe: 'Jirafa', clown: 'Payaso', polarbear: 'Oso Polar',
+  flea: 'Pulga', wizard: 'Mago Malvado', gingerbread: 'Hombre de Jengibre',
+  tophat: 'Sombrero de Copa', partyhat: 'Gorro de Fiesta', crown: 'Corona', cowboy: 'Sombrero Vaquero', cap: 'Gorra', beanie: 'Gorro de Invierno', viking: 'Casco Vikingo',
+  propeller: 'Gorra de Hélice', bow: 'Moño', sunglasses: 'Lentes de Sol', nerd: 'Lentes de Nerd', hearts: 'Lentes de Corazón', mustache: 'Bigote', bowtie: 'Corbata de Moño',
+  scarf: 'Bufanda', tux: 'Esmoquin', backpack: 'Mochila', cape: 'Capa de Héroe', jetpack: 'Mochila Cohete', wings: 'Alas de Ángel', astronaut: 'Casco de Astronauta',
+  chef: 'Gorro de Chef', gradcap: 'Birrete', santahat: 'Gorro de Santa', halo: 'Aureola', sombrero: 'Sombrero Mexicano', pilgrim: 'Sombrero de Peregrino',
+  liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
+  meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
+  rainforest: 'Selva Tropical', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
+  clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
+};
+const ES_DESC = { meadow: 'Carreteras, vías de tren y ríos con nenúfares', winter: 'Nieve, trenes árticos, quitanieves y bloques de hielo', desert: 'Cactus, camiones cisterna y largos trenes de carga', space: 'Buggies lunares, transbordadores, cráteres y cohetes', rainforest: 'Palmeras, jeeps, trenes de troncos, canoas y un volcán' };
+const isEs = () => save.lang === 'es';
+function t(k, ...a) { let s = (STR[save.lang] || STR.en)[k]; if (s === undefined) s = STR.en[k]; if (typeof s === 'string') a.forEach((v, i) => { s = s.replace('{' + i + '}', v); }); return s; }
+function label(id, en) { return isEs() ? ((CFG.namesEs && CFG.namesEs[id]) || ES_NAMES[id] || en) : ((CFG.names && CFG.names[id]) || en); }
+function gameName() { return (isEs() && CFG.nameEs) || CFG.name; }
 
 /* ================= sound ================= */
 let AC = null, master, sfxBus, musBus, NB = null;
@@ -124,6 +207,9 @@ const SFX = {
   clunk() { tone(140, 0.22, { type: 'square', to: 55, v: 0.12 }); noise(0.18, { v: 0.22, f0: 900, f1: 200 }); },
   beep() { tone(1250, 0.12, { type: 'square', v: 0.04 }); },
   zoom() { noise(1.1, { v: 0.25, type: 'bandpass', f0: 300, f1: 2500, q: 0.8 }); tone(120, 1, { type: 'sawtooth', to: 600, v: 0.04 }); },
+  ufoArrive() { tone(110, 1.6, { type: 'sawtooth', to: 160, v: 0.035 }); for (let i = 0; i < 8; i++) tone(700 + (i % 2) * 250, 0.18, { type: 'sine', v: 0.045, when: i * 0.19, to: 950 - (i % 2) * 250 }); },
+  beam() { for (let i = 0; i < 10; i++) tone(300 + i * 90, 0.24, { type: 'sine', v: 0.06, when: i * 0.18, to: 420 + i * 90 }); noise(1.9, { v: 0.05, type: 'highpass', f0: 4000, f1: 9000 }); tone(220, 1.9, { type: 'triangle', to: 880, v: 0.04 }); },
+  ufoAway() { for (let i = 0; i < 6; i++) tone(500 + (i % 2) * 300, 0.13, { v: 0.06, when: i * 0.13, to: 800 - (i % 2) * 300 }); tone(300, 1.2, { to: 2400, v: 0.05, when: 0.2 }); },
   warble() { for (let i = 0; i < 6; i++) tone(500 + (i % 2) * 300, 0.12, { type: 'sine', v: 0.06, when: i * 0.12, to: 800 - (i % 2) * 300 }); },
   start() { [392, 523, 659].forEach((f, i) => tone(f, 0.14, { type: 'triangle', v: 0.09, when: i * 0.06 })); },
 };
@@ -216,7 +302,7 @@ function startMidi() {
 
 /* ================= three.js setup ================= */
 const Z = 2, U = 42, LW = U * Z, COLS = 17, MID = 8, HALF_U = U * COLS / 2, HALF = HALF_U * Z;
-const TOP = { grass: 3, road: 0, rail: 1, river: -3, crater: 3, rocket: 1 };
+const TOP = { grass: 3, road: 0, rail: 1, river: -3, crater: 3, rocket: 1, lava: -3 };
 const HOP_MS = 165, JUMP = 20, EAGLE_MS = 10000, WARN_MS = 1700, AHEAD = 22, BEHIND = 13;
 const colX = c => (c - MID) * LW;
 const colOf = x => clamp(Math.round(x / LW) + MID, 0, COLS - 1);
@@ -914,6 +1000,92 @@ function PolarBear() {
   return A(r, [0, 13, 20, 11, 10], [18, 17.4, 11], [13, 12, 11.4, 10.4], [-1, 11.5, 16, 22, 13], [-2, 18, 12, 1]);
 }
 
+function Alligator() {
+  const r = rigged(), g = r.userData.rig, c = 0x3f7a3a, c2 = 0x2f6a2c;
+  legs4(r, c2, 3, 6, 5, -6);
+  box(g, 13, 22, 7, c, 0, -1, 6.5);
+  for (const y of [-8, -3, 2, 7]) for (const k of [-1, 1]) box(g, 2.4, 2.4, 1.6, c2, k * 2.8, y, 10.8);
+  box(g, 10, 14, 6, c, 0, 15, 7);
+  box(g, 10.4, 6, 1, 0xf5f5e8, 0, 19, 4.6, { ns: 1 });
+  for (const x of [-4, -1.5, 1.5, 4]) box(g, 1, 1, 1.6, 0xffffff, x, 21.6, 4.4, { ns: 1 });
+  for (const k of [-1, 1]) { box(g, 3, 3, 3, c, k * 3, 10, 11); box(g, 0.5, 1.8, 1.8, 0xffe066, k * 4.6, 10.4, 11.4, { ns: 1 }); box(g, 0.6, 0.8, 1.4, 0x111111, k * 4.7, 10.6, 11.4, { ns: 1 }); box(g, 1.2, 0.6, 0.8, 0x1d3a1a, k * 2, 22, 9.6, { ns: 1 }); }
+  box(g, 8, 10, 5, c, 0, -16, 5.5); box(g, 5, 8, 4, c, 0, -24, 5); box(g, 3, 6, 3, c, 0, -30, 4.5);
+  return A(r, [0, 10, 12.5, 6, 6], [22, 11.4, 9], [8, 8, 10.4, 6.4], [-1, 6.5, 13, 22, 7], [-2, 10, 11, 1]);
+}
+function Yeti() {
+  const r = rigged(), g = r.userData.rig, w = 0xf2f6fa, sh = 0xdde8f0, sk = 0x8ab0c8;
+  leg(r, -4, 0, 6, w, 0x8ab0c8, 5, 6); leg(r, 4, 0, 6, w, 0x8ab0c8, 5, 6);
+  box(g, 18, 14, 16, w, 0, 0, 14);
+  for (const [x, z] of [[-6, 9], [5, 12], [-2, 18], [7, 20]]) box(g, 3, 14.4, 3, sh, x, 0, z);
+  for (const k of [-1, 1]) { wing(r, g, 5, 6, 14, w, k * 11.5, 1, 14); box(g, 5.4, 6.4, 3, sk, k * 11.5, 1, 6.5); }
+  box(g, 14, 12, 11, w, 0, 0, 27.5);
+  box(g, 10, 0.6, 8, sk, 0, 6.2, 26.5, { ns: 1 });
+  whiteEyes(g, 2.4, 6.3, 28, 0.85);
+  box(g, 5, 0.6, 1.2, 0x2a4a5f, 0, 6.6, 23.6, { ns: 1 }); for (const k of [-1, 1]) box(g, 1, 0.6, 1.4, 0xffffff, k * 1.6, 6.7, 23, { ns: 1 });
+  box(g, 15, 13, 3, sh, 0, 0, 34);
+  return A(r, [0, 0, 35.5, 14, 12], [6.3, 28, 14], [0, 22, 18.4, 14.4], [0, 14, 18, 14, 16], [-7, 15, 13]);
+}
+function Tiger() {
+  const r = rigged(), g = r.userData.rig, o = 0xf08a24, k = 0x1d1d26;
+  legs4(r, o, 5, 4.5, 5, -5, 0xfff3e0);
+  box(g, 13, 20, 10, o, 0, -1, 10);
+  for (const y of [-8, -4, 0, 4]) box(g, 13.4, 1.6, 10.4, k, 0, y, 10.2, { ns: 1 });
+  box(g, 12, 10, 10, o, 0, 12, 15);
+  box(g, 7, 3, 4, 0xfff3e0, 0, 17.6, 12.5); box(g, 2.4, 1, 1.4, 0xf06292, 0, 19.2, 14, { ns: 1 });
+  for (const x of [-3, 0, 3]) box(g, 1, 0.6, 3, k, x, 17.1, 19, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 3, 2, 3, o, s * 4, 10, 21.5); box(g, 1.6, 0.4, 1.6, 0xfff3e0, s * 4, 11.1, 21.5, { ns: 1 }); box(g, 0.4, 3, 1.2, k, s * 6.1, 12, 15, { ns: 1 }); }
+  frontEyes(g, 2.8, 17, 17.4, 0.8);
+  const tl = box(g, 2.4, 2.4, 12, o, 0, -11.5, 15); tl.rotation.x = -0.4; box(g, 2.6, 2.6, 3, k, 0, -14, 20.5);
+  return A(r, [0, 12, 20, 12, 10], [17, 17.4, 12], [12, 11, 12.4, 10.4], [-1, 10, 13, 20, 10], [-2, 15, 11, 1]);
+}
+function Elephant() {
+  const r = rigged(), g = r.userData.rig, c = 0x9aa3ae;
+  legs4(r, c, 7, 5.5, 5, -6, 0xdde2e8);
+  box(g, 17, 22, 14, c, 0, -1, 14);
+  box(g, 14, 10, 12, c, 0, 13, 18);
+  for (const k of [-1, 1]) { const e = box(g, 2, 9, 12, 0x8a93a0, k * 9, 11, 18); e.rotation.z = -k * 0.35; box(g, 1.6, 4, 1.6, 0xfffbe8, k * 4, 19, 11.5); }
+  box(g, 5, 4, 6, c, 0, 19.5, 14); box(g, 4, 4, 6, c, 0, 21.5, 9); box(g, 3.4, 4, 3, c, 0, 23, 5);
+  frontEyes(g, 4, 17.9, 20.5, 0.75);
+  box(g, 1.4, 1.4, 7, c, 0, -12.5, 14); box(g, 2.4, 2, 2, 0x5a5f6a, 0, -12.5, 10);
+  return A(r, [0, 13, 24, 14, 10], [18, 20.5, 14], [13, 12.5, 14.4, 10.4], [-1, 14, 17, 22, 14], [-3, 21, 13, 1]);
+}
+function Axolotl() {
+  const r = rigged(), g = r.userData.rig, p = 0xffb3c8, p2 = 0xff7aa2;
+  legs4(r, p, 2, 5, 4, -4);
+  box(g, 11, 16, 7, p, 0, -2, 5.5);
+  box(g, 13, 10, 8, p, 0, 9, 7);
+  for (const s of [-1, 1]) for (const [y, z, a] of [[8, 13, 0.6], [10, 9.5, 0.2], [12, 6.5, -0.2]]) { const f = box(g, 6, 1.6, 2, p2, s * 8.5, y, z); f.rotation.y = -s * a; }
+  frontEyes(g, 3.2, 14, 8.5, 0.7);
+  box(g, 5, 0.5, 0.8, 0xc2507a, 0, 14.1, 5.6, { ns: 1 }); for (const k of [-1, 1]) box(g, 0.8, 0.5, 1, 0xc2507a, k * 2.8, 14.1, 6.2, { ns: 1 });
+  box(g, 2, 6, 4, p2, 0, -1, 10.5);
+  box(g, 6, 10, 5, p, 0, -14, 5); box(g, 1.6, 12, 7, p2, 0, -15, 6);
+  return A(r, [0, 9, 11, 13, 10], [14, 8.5, 13], [4, 7, 11.4, 6], [-2, 5.5, 11, 16, 7], [-3, 9, 9, 1]);
+}
+function Whale() {
+  const r = rigged(), g = r.userData.rig, b = 0x3a7bd5;
+  box(g, 16, 24, 13, b, 0, 0, 8.5);
+  box(g, 16.4, 16, 5, 0xdfefff, 0, 3, 4);
+  for (const x of [-4, 0, 4]) box(g, 0.8, 12, 0.6, 0xa8c8f0, x, 4, 1.6, { ns: 1 });
+  box(g, 14, 6, 9, b, 0, 14, 9);
+  for (const k of [-1, 1]) { box(g, 0.5, 2.4, 2.4, 0xffffff, k * 7.3, 13, 11.5, { ns: 1 }); box(g, 0.6, 1.4, 1.4, 0x111111, k * 7.4, 13.4, 11.4, { ns: 1 }); wing(r, g, 6, 5, 1.6, b, k * 10, 6, 4); }
+  box(g, 6, 0.6, 1, 0x1d3a6b, 0, 17.1, 6.5, { ns: 1 });
+  box(g, 8, 8, 6, b, 0, -15, 9); for (const k of [-1, 1]) { const f = box(g, 9, 5, 1.8, b, k * 5, -20, 12); f.rotation.y = k * 0.3; }
+  for (const [x, z, s] of [[0, 17, 2], [-1.6, 20, 2.4], [1.6, 20, 2.4], [-3, 22.5, 2], [3, 22.5, 2]]) box(g, s, s, s, 0xbfe7ff, x, 2, z, { ns: 1, m: { transparent: true, opacity: 0.85 } });
+  return A(r, [0, 3, 15, 14, 12], [17.1, 11.5, 14], [6, 9, 16.4, 20], [0, 8.5, 16, 24, 13], [-2, 15, 12, 1]);
+}
+function Moose() {
+  const r = rigged(), g = r.userData.rig, c = 0x6b4226, d = 0x4a2e1a;
+  legs4(r, d, 10, 4.5, 5, -6, 0x2a1a10);
+  box(g, 14, 22, 12, c, 0, -1, 16);
+  box(g, 14.4, 8, 6, d, 0, 6, 20);
+  const nk = box(g, 7, 7, 10, c, 0, 10, 21); nk.rotation.x = -0.4;
+  box(g, 8, 14, 8, c, 0, 15, 24); box(g, 7, 5, 6, 0x5a3820, 0, 21, 22.5);
+  box(g, 2.6, 3, 6, d, 0, 13, 17.5);
+  for (const k of [-1, 1]) { box(g, 2.6, 1.6, 2, c, k * 5, 12, 27.5); const a = hatBox(r, 12, 3, 1.6, 0xd9c49a, k * 9, 12, 31); a.rotation.y = -k * 0.35; for (const x of [5, 9, 13]) hatBox(r, 1.6, 1.6, 4, 0xd9c49a, k * x, 12, 33.5); }
+  sideEyes(g, 8, 18, 26.5, 0.8);
+  return A(r, [0, 15, 28, 8, 14], [22, 26.5, 8], [10, 21, 7.4, 7.4], [-1, 16, 14, 22, 12], [-4, 22, 12, 1]);
+}
+
 // id, default name, price, builder, colour used for the feathers when you get hit.
 // Rename them in config.js (names section) — no need to touch this list.
 const SKINS = [
@@ -933,9 +1105,11 @@ const SKINS = [
   ['mallard', 'Mallard', 50, Mallard, 0x1f7a4a], ['goose', 'Goose', 60, Goose, 0xf5f5f0], ['racehorse', 'Race Horse', 120, RaceHorse, 0x8b4a22],
   ['fish', 'Fish', 70, Fish, 0xff8c1a], ['giraffe', 'Giraffe', 110, Giraffe, 0xf0c060], ['clown', 'Clown', 90, Clown, 0x3a86ff],
   ['polarbear', 'Polar Bear', 100, PolarBear, 0xf7f7f2],
+  ['alligator', 'Alligator', 90, Alligator, 0x3f7a3a], ['yeti', 'Yeti', 140, Yeti, 0xf2f6fa], ['tiger', 'Tiger', 110, Tiger, 0xf08a24],
+  ['elephant', 'Elephant', 120, Elephant, 0x9aa3ae], ['axolotl', 'Axolotl', 80, Axolotl, 0xffb3c8], ['whale', 'Whale', 130, Whale, 0x3a7bd5], ['moose', 'Moose', 110, Moose, 0x6b4226],
   // secret characters: you can only win these from the prize machine or the mystery egg
   ['flea', 'Flea', 0, Flea, 0x6b4528, 1], ['wizard', 'Evil Wizard', 0, EvilWizard, 0x3b1f5c, 1], ['gingerbread', 'Gingerbread Man', 0, Gingerbread, 0xc07a3a, 1],
-].map(([id, name, cost, build, col, secret]) => ({ id, name: (CFG.names && CFG.names[id]) || name, cost, build, col, secret: !!secret }));
+].map(([id, name, cost, build, col, secret]) => ({ id, en: name, get name() { return label(this.id, this.en); }, cost, build, col, secret: !!secret }));
 const skinById = id => SKINS.find(s => s.id === id) || SKINS[0];
 
 /* ================= gear (worn by whichever character is selected) ================= */
@@ -972,9 +1146,20 @@ const GEAR = [
   ['gradrobe', 'Graduation Gown', 'body', 50, (g, [y, z, w, d, h]) => { box(g, w + 1, d + 1, h * 1.02, 0x1d2a6b, 0, y, z - h * 0.02); for (const k of [-1, 1]) box(g, 2, 0.6, h * 0.9, 0xffd23f, k * w * 0.22, y + d / 2 + 0.7, z, { ns: 1 }); box(g, w + 1.4, d + 1.4, 1.6, 0x2a3a8a, 0, y, z + h * 0.48); }],
   ['santasuit', 'Santa Suit', 'body', 60, (g, [y, z, w, d, h]) => { box(g, w + 0.8, d + 0.8, h * 0.9, 0xd62828, 0, y, z - h * 0.05); box(g, w + 1.2, d + 1.2, 1.8, 0xffffff, 0, y, z - h * 0.45); box(g, 2.4, 0.6, h * 0.8, 0xffffff, 0, y + d / 2 + 0.6, z, { ns: 1 }); box(g, w + 1.1, d + 1.1, 2, 0x1d1d26, 0, y, z - h * 0.15); box(g, 3, 0.8, 2.4, 0xffd23f, 0, y + d / 2 + 0.8, z - h * 0.15, { ns: 1 }); }],
   ['lederhosen', 'Lederhosen', 'body', 55, (g, [y, z, w, d, h]) => { box(g, w + 0.5, d + 0.5, h * 0.55, 0xffffff, 0, y, z + h * 0.18); box(g, w + 0.8, d + 0.8, h * 0.45, 0x7a4a22, 0, y, z - h * 0.25); box(g, w + 1, d + 1, 1, 0x3c8f33, 0, y, z - h * 0.03); for (const k of [-1, 1]) { box(g, 1.6, 0.6, h * 0.5, 0x7a4a22, k * w * 0.25, y + d / 2 + 0.6, z + h * 0.2, { ns: 1 }); box(g, 1.6, 0.6, h * 0.5, 0x7a4a22, k * w * 0.25, y - d / 2 - 0.6, z + h * 0.2, { ns: 1 }); } box(g, w * 0.5 + 1.6, 0.6, 1.6, 0x7a4a22, 0, y + d / 2 + 0.7, z + h * 0.28, { ns: 1 }); box(g, 1.6, 0.7, 1.6, 0x3c8f33, 0, y + d / 2 + 0.8, z + h * 0.28, { ns: 1 }); }],
-].map(([id, name, slot, cost, make]) => ({ id, name: (CFG.names && CFG.names[id]) || name, slot, cost, make }));
+  ['mouseears', 'Mouse Ears', 'head', 40, (g, [x, y, t, w]) => { box(g, w + 1, 2, 1.4, 0x1d1d26, x, y, t + 0.6); for (const k of [-1, 1]) { box(g, 1.4, 2, 4, 0x1d1d26, x + k * (w / 2 + 0.2), y, t - 1.4); const e = new THREE.Mesh(cyl(4.6, 1.4, 16), mat(0x1d1d26)); e.position.set((x + k * (w / 2 - 1)) * Z, y * Z, (t + 5) * Z); e.castShadow = true; g.add(e); } }],
+  ['safari', 'Safari Hat', 'head', 45, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s + 7, s + 7, 1, 0xd9c08a, x, y, t + 0.6); box(g, s + 0.6, s + 0.6, 4, 0xe0cc95, x, y, t + 2.6); box(g, s - 2.5, s - 2.5, 3, 0xe0cc95, x, y, t + 6); box(g, s - 6, s - 6, 1.6, 0xe0cc95, x, y, t + 8.2); box(g, s + 1, s + 1, 1.4, 0x6b4a2a, x, y, t + 1.8); }],
+  ['fez', 'Fez', 'head', 35, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s * 0.8, s * 0.8, 6, 0xc0392b, x, y, t + 3); box(g, s * 0.68, s * 0.68, 1.4, 0xa82a1e, x, y, t + 6.6); box(g, 1, 1, 1, 0x1d1d26, x, y, t + 7.6); box(g, 1, 1, 6, 0x1d1d26, x + s * 0.4, y, t + 5.5); box(g, 1.6, 1.6, 1.6, 0x1d1d26, x + s * 0.4, y, t + 2.4); }],
+  ['turban', 'Turban', 'head', 50, (g, [x, y, t, w, d]) => { const s = sq(w, d); [[s + 2, 0xffffff, 1.6, 0.15], [s + 1.4, 0xf1e3c6, 4.2, -0.2], [s + 0.6, 0xffffff, 6.6, 0.25], [s - 2, 0xf1e3c6, 8.8, 0]].forEach(([sz, c, z, r]) => { box(g, sz, sz, 2.8, c, x, y, t + z).rotation.z = r; }); box(g, 2.6, 0.8, 2.6, 0xe63946, x, y + s / 2 + 1, t + 4.4, { m: { emissive: 0x550000 }, ns: 1 }); box(g, 1, 0.6, 6, 0xffffff, x, y + s / 2 + 0.8, t + 8.6, { ns: 1 }); }],
+  ['steampunk', 'Steampunk Goggles', 'face', 55, (g, [yf, z, w]) => { for (const k of [-1, 1]) { box(g, w * 0.4, 1.6, 3.8, 0xb8862b, k * w * 0.23, yf + 0.8, z, { ns: 1 }); box(g, w * 0.26, 1.8, 2.6, 0xd2691e, k * w * 0.23, yf + 1, z, { ns: 1, m: { emissive: 0x3a1a00 } }); box(g, 0.8, 7, 1.4, 0x5a3a22, k * (w / 2 + 0.5), yf - 3, z, { ns: 1 }); box(g, 2.4, 2.4, 0.8, 0xb8862b, k * (w / 2 + 0.6), yf - 2, z + 1.6, { ns: 1 }).rotation.x = PI / 2; } box(g, w * 0.14, 1, 1, 0xb8862b, 0, yf + 0.8, z + 0.6, { ns: 1 }); }],
+  ['clownhat', 'Clown Hat', 'head', 35, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s + 2, s + 2, 1.6, 0xffd23f, x, y, t + 0.6); [[0.7, 0x3a86ff], [0.55, 0xffffff], [0.4, 0x3a86ff], [0.26, 0xffffff]].forEach(([k, c], i) => box(g, s * k, s * k, 3, c, x + i * 0.4, y, t + 2.8 + i * 3)); box(g, 3, 3, 3, 0xe63946, x + 1.8, y, t + 14.6); }],
+  ['clownnose', 'Clown Nose', 'face', 15, (g, [yf, z]) => { box(g, 3.2, 2.6, 3.2, 0xff2b2b, 0, yf + 1.2, z - 2.6, { m: { emissive: 0x550000 } }); box(g, 0.8, 0.4, 0.8, 0xffffff, 0.6, yf + 2.5, z - 1.8, { ns: 1 }); }],
+  ['conehead', 'Traffic Cone', 'head', 30, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s + 3, s + 3, 1.4, 0xff6a00, x, y, t + 0.7); [[0.85, 0xff6a00, 4], [0.72, 0xffffff, 2.4], [0.6, 0xff6a00, 4], [0.48, 0xffffff, 2.4], [0.36, 0xff6a00, 3.4]].reduce((z, [k, c, h]) => { box(g, s * k, s * k, h, c, x, y, z + h / 2); return z + h; }, t + 1.4); }],
+  ['redtie', 'Red Tie', 'neck', 25, (g, [y, z, w, d]) => { const f = y + d / 2 + 0.5; box(g, 2.2, 1, 2, 0xb01818, 0, f, z, { ns: 1 }); box(g, 2.8, 0.8, 7, 0xd62828, 0, f, z - 4.6, { ns: 1 }); const tip = box(g, 2, 0.8, 2, 0xd62828, 0, f, z - 8.2, { ns: 1 }); tip.rotation.y = PI / 4; }],
+  ['lei', 'Flower Lei', 'neck', 30, (g, [y, z, w, d]) => { for (let i = 0; i < 16; i++) { const a = i / 16 * PI * 2; box(g, 2.6, 2.6, 2.2, [0xff5d9e, 0xffd23f, 0xffffff, 0xff9f1c][i % 4], Math.cos(a) * (w / 2 + 0.6), y + Math.sin(a) * (d / 2 + 0.6) + (Math.sin(a) > 0 ? 0.6 : 0), z - (Math.sin(a) > 0 ? 1.4 : 0), { ns: 1 }); } }],
+  ['hula', 'Hula Skirt', 'body', 45, (g, [y, z, w, d, h]) => { const zz = z - h * 0.18, n = 22; for (let i = 0; i < n; i++) { const a = i / n * PI * 2, bx = Math.cos(a) * (w / 2 + 0.6), by = y + Math.sin(a) * (d / 2 + 0.6); const st = box(g, 1.4, 1.4, h * 0.55, i % 2 ? 0x8fbf4a : 0xd9c27a, bx, by, zz); st.rotation.x = -Math.sin(a) * 0.12; st.rotation.y = Math.cos(a) * 0.12; } box(g, w + 1.6, d + 1.6, 1.6, 0x3ccf6e, 0, y, zz + h * 0.28); for (const k of [-1, 1]) box(g, 2.4, 2.4, 2.4, 0xff5d9e, k * w * 0.25, y + d / 2 + 1, zz + h * 0.28, { ns: 1 }); }],
+].map(([id, name, slot, cost, make]) => ({ id, en: name, get name() { return label(this.id, this.en); }, slot, cost, make }));
 const gearById = id => GEAR.find(x => x.id === id);
-const SLOT_NAMES = { head: 'Hat', face: 'Face', neck: 'Neck', body: 'Outfit', back: 'Back' };
+
 
 // Build the chosen character wearing the equipped gear (or a specific gear list for previews)
 function buildCharacter(skinId, gearIds) {
@@ -1275,19 +1460,150 @@ function Eagle() {
   e.visible = false;
   return e;
 }
-function Ufo() {
+function Ufo() { // stacked blocky saucers with a glass dome, a little pilot and a tractor beam
   const e = new THREE.Group();
-  upright(cyl(24, 4, 24), 0xb8c0cc, 0, 0, 0, e); upright(cyl(15, 3, 20), 0x7f8899, 0, 0, -3, e);
-  const dome = new THREE.Mesh(new THREE.SphereGeometry(11 * Z, 16, 8, 0, PI * 2, 0, PI / 2), mat(0x8ef0ff, { transparent: true, opacity: 0.7 }));
-  dome.rotation.x = PI / 2; dome.position.z = 2 * Z; e.add(dome);
-  for (let i = 0; i < 10; i++) { const a = i / 10 * PI * 2; box(e, 2.4, 2.4, 2, [0xff5d7a, 0xffd23f, 0x3ccf6e][i % 3], Math.cos(a) * 22, Math.sin(a) * 22, 0, { m: { emissive: 0x555555 }, ns: 1 }); }
-  const beam = new THREE.Mesh(new THREE.CylinderGeometry(5 * Z, 18 * Z, 44 * Z, 18, 1, true), new THREE.MeshBasicMaterial({ color: 0xfff6a0, transparent: true, opacity: 0.32, depthWrite: false, side: THREE.DoubleSide }));
-  beam.rotation.x = PI / 2; beam.position.z = -24 * Z; e.add(beam);
-  e.userData = { ufo: true, w: [] };
+  const disc = (w, h, c, z, o) => { box(e, w, w * 0.42, h, c, 0, 0, z, o); box(e, w * 0.42, w, h, c, 0, 0, z, o); const b = box(e, w * 0.74, w * 0.74, h, c, 0, 0, z, o); b.rotation.z = PI / 4; };
+  disc(26, 3, 0x7f8899, -7);
+  disc(52, 3, 0xb8c0cc, -3.5);
+  disc(60, 2.4, 0x8a93a3, -1);
+  disc(46, 3, 0xd0d6de, 1.6);
+  disc(30, 3, 0xb8c0cc, 4.6);
+  const lights = [];
+  for (let i = 0; i < 12; i++) { const a = i / 12 * PI * 2, m = new THREE.MeshLambertMaterial({ color: [0xff5d7a, 0xffd23f, 0x3ccf6e, 0x5ad7ff][i % 4], emissive: 0 }); box(e, 3, 3, 2.4, 0, Math.cos(a) * 27, Math.sin(a) * 27, -1, { mat: m, ns: 1 }); lights.push(m); }
+  box(e, 14, 14, 9, 0x8ef0ff, 0, 0, 10.5, { ns: 1, m: { transparent: true, opacity: 0.55 } }); box(e, 9, 9, 3, 0x8ef0ff, 0, 0, 16.5, { ns: 1, m: { transparent: true, opacity: 0.55 } });
+  box(e, 5, 5, 6, 0x7ed957, 0, 0, 9); for (const k of [-1, 1]) box(e, 1.6, 0.5, 2, 0x111111, k * 1.2, 2.6, 10.5, { ns: 1 });
+  box(e, 1, 1, 5, 0x9aa3b1, 0, 0, 20.5); box(e, 2.4, 2.4, 2.4, 0xff3b3b, 0, 0, 24, { m: { emissive: 0xaa1111 } });
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(7 * Z, 20 * Z, 130 * Z, 20, 1, true), new THREE.MeshBasicMaterial({ color: 0xfff6a0, transparent: true, opacity: 0.35, depthWrite: false, side: THREE.DoubleSide }));
+  beam.rotation.x = PI / 2; beam.position.z = -72 * Z; beam.visible = false; e.add(beam);
+  e.userData = { ufo: true, w: [], lights, beam };
+  e.scale.setScalar(1.15);
   e.visible = false;
   return e;
 }
 
+function PalmTree(kind) {
+  const t = new THREE.Group();
+  if (kind === 2) { // big fern
+    for (let i = 0; i < 7; i++) { const g = new THREE.Group(); g.rotation.z = i / 7 * PI * 2; t.add(g); const l = box(g, 16, 5, 1.6, i % 2 ? 0x2e9a3a : 0x3fb34a, 8, 0, 5); l.rotation.y = -0.45; }
+    box(t, 6, 6, 4, 0x2a7a30, 0, 0, 2);
+    return t;
+  }
+  const n = kind === 1 ? 6 : 4; let x = 0;
+  for (let i = 0; i < n; i++) { box(t, 6 - i * 0.3, 6 - i * 0.3, 7, i % 2 ? 0x8b6a45 : 0x7a5a38, x, 0, 3.5 + i * 7); x += 0.9; }
+  const top = n * 7, crown = new THREE.Group(); crown.position.set(x * Z, 0, top * Z); t.add(crown);
+  for (let i = 0; i < 7; i++) { const g = new THREE.Group(); g.rotation.z = i / 7 * PI * 2 + 0.3; crown.add(g); const l = box(g, 22, 6, 1.6, i % 2 ? 0x2f9e3c : 0x45b850, 10, 0, 0); l.rotation.y = 0.38; box(g, 8, 4, 1.6, 0x2a8a34, 21, 0, -4.4).rotation.y = 0.8; }
+  for (const [a, b] of [[-2.2, -2], [2.2, -1.4], [0, 2.4]]) box(crown, 4, 4, 4, 0x6b4423, a, b, -3);
+  box(crown, 5, 5, 3, 0x3a8a3a, 0, 0, 1);
+  t.rotation.z = rand() * PI * 2;
+  return t;
+}
+function MossRock() { const r = Rock(); box(r, 13, 10, 2.4, 0x4caf50, 0, 0, 8.7); box(r, 7, 6, 1.6, 0x66c060, 2, 1, 13.2); return r; }
+function Jeep() {
+  const c = new THREE.Group();
+  const col = [0x6b8e3a, 0xc9a96e, 0xd9822b, 0x3a6b8e][Math.floor(rand() * 4)];
+  box(c, 44, 24, 9, col, 0, 0, 11);
+  box(c, 46, 25, 2, 0x3a3d44, 0, 0, 6.5);
+  box(c, 14, 24.4, 3, col, 15, 0, 16.5);
+  box(c, 1.6, 22, 8, 0x3a3d44, 7, 0, 20); box(c, 1, 20, 6, 0xbfe7ff, 7.8, 0, 20, { ns: 1, m: { transparent: true, opacity: 0.6 } });
+  for (const y of [-6, 6]) { box(c, 7, 7, 2, 0x5a3a22, -2, y, 16.4); box(c, 2, 7, 7, 0x5a3a22, -5.5, y, 19.5); box(c, 7, 7, 2, 0x5a3a22, -14, y, 16.4); }
+  for (const y of [-11, 11]) box(c, 1.6, 1.6, 12, 0x2a2a2a, -9, y, 22); box(c, 1.6, 23.6, 1.6, 0x2a2a2a, -9, 0, 28);
+  const sp = new THREE.Mesh(cyl(5.5, 3, 14), mat(0x23252b)); sp.position.set(-24 * Z, 0, 14 * Z); sp.rotation.z = PI / 2; c.add(sp);
+  wheels(c, [14, -14], [-12, 12], 11);
+  for (const k of [-1, 1]) box(c, 1, 4, 4, 0xfff3b0, 22.3, k * 8, 13, { m: { emissive: 0xffe680 }, ns: 1 });
+  c.userData.len = 50 * Z;
+  return c;
+}
+function Truck4x4() {
+  const t = new THREE.Group();
+  const col = [0xe63946, 0x2b8ff0, 0xffa62b, 0x1d1d26, 0x3ccf6e][Math.floor(rand() * 5)];
+  box(t, 58, 22, 4, 0x2d2f36, 0, 0, 10);
+  box(t, 22, 26, 10, col, 16, 0, 17); box(t, 18, 26, 12, col, 0, 0, 22); box(t, 18.4, 22, 6, 0x2e4057, 0, 0, 24, { ns: 1 });
+  box(t, 24, 26, 8, col, -18, 0, 16); box(t, 22, 22, 1, 0x2d2f36, -18, 0, 20.4, { ns: 1 });
+  box(t, 2, 24, 2, 0x2a2a2a, -6, 0, 31); for (const y of [-11, 11]) box(t, 2, 2, 8, 0x2a2a2a, -6, y, 27);
+  for (const y of [-6, -2, 2, 6]) box(t, 2, 2.4, 2.4, 0xfff3b0, -6, y, 33, { m: { emissive: 0xffe680 }, ns: 1 });
+  box(t, 2, 2, 14, 0x2a2a2a, 20, 12, 22);
+  box(t, 3, 26, 4, 0x2a2a2a, 28, 0, 11);
+  wheels(t, [17, -18], [-14, 14], 14);
+  for (const k of [-1, 1]) box(t, 1, 5, 3, 0xfff3b0, 27.3, k * 9, 17, { m: { emissive: 0xffe680 }, ns: 1 });
+  t.userData.len = 62 * Z;
+  return t;
+}
+function JungleTrain() {
+  const t = new THREE.Group(), brass = 0xd4a017;
+  box(t, 46, 24, 4, 0x2d2f36, 0, 0, 6);
+  const boiler = new THREE.Mesh(cyl(10, 30, 16), mat(0x1f4a2e)); boiler.rotation.z = PI / 2; boiler.position.set(6 * Z, 0, 17 * Z); boiler.castShadow = true; t.add(boiler);
+  for (const x of [-4, 6, 16]) { const b = new THREE.Mesh(cyl(10.4, 1.6, 16), mat(brass)); b.rotation.z = PI / 2; b.position.set(x * Z, 0, 17 * Z); t.add(b); }
+  box(t, 4, 4, 8, 0x1d1d26, 14, 0, 30); box(t, 9, 9, 5, 0x1d1d26, 14, 0, 36.5); box(t, 6, 6, 4, brass, 4, 0, 29);
+  box(t, 16, 26, 24, 0x7a4a22, -16, 0, 20); box(t, 16.4, 20, 7, 0x2e4057, -16, 0, 24, { ns: 1 }); box(t, 20, 30, 3, 0x5a3a22, -16, 0, 33.5);
+  const cc = box(t, 6, 22, 8, 0xc0392b, 24, 0, 7); cc.rotation.y = -0.4;
+  box(t, 1, 6, 6, 0xfff3b0, 21.3, 0, 22, { m: { emissive: 0xffe680 }, ns: 1 });
+  for (const x of [-16, -4, 8, 18]) for (const y of [-13, 13]) box(t, 8, 3, 8, 0x1b1c20, x, y, 5);
+  const n = 4 + Math.floor(rand() * 2); let cx = -28;
+  for (let i = 0; i < n; i++) {
+    const mid = cx - 20;
+    box(t, 4, 4, 3, 0x2d2f36, cx + 1, 0, 8);
+    box(t, 40, 26, 4, 0x6b4a2a, mid, 0, 8);
+    for (const y of [-13, 13]) for (const x of [-16, 16]) box(t, 2, 2, 14, 0x4a3020, mid + x, y, 16);
+    for (const [y, z] of [[-7, 14], [0, 14], [7, 14], [-3.5, 20.5], [3.5, 20.5]]) { const lg = new THREE.Mesh(cyl(3.6, 38, 10), mat(0x8b5a2b)); lg.rotation.z = PI / 2; lg.position.set(mid * Z, y * Z, z * Z); lg.castShadow = true; t.add(lg); const e = new THREE.Mesh(cyl(3.7, 38.4, 10), mat(0xd9a86a)); e.rotation.z = PI / 2; e.position.copy(lg.position); e.scale.set(0.7, 1, 0.7); t.add(e); }
+    for (const x of [-13, 13]) for (const y of [-13, 13]) box(t, 8, 3, 8, 0x1b1c20, mid + x, y, 5);
+    cx -= 44;
+  }
+  t.userData.front = 27 * Z; t.userData.back = (cx + 2) * Z; t.userData.speed = 1.0;
+  return t;
+}
+function Canoe() {
+  const p = new THREE.Group(), col = [0xb5651d, 0xc0392b, 0x2b8ff0, 0x3ccf6e][Math.floor(rand() * 4)];
+  box(p, 30, 11, 4, col, 0, 0, 1.5, { rs: 1 });
+  for (const k of [-1, 1]) { const e = box(p, 8, 8, 4, col, k * 15.5, 0, 1.5); e.rotation.z = PI / 4; box(p, 2, 2, 4, col, k * 20, 0, 3); }
+  box(p, 28, 8, 1, 0x5a3a22, 0, 0, 3.2, { ns: 1, rs: 1 });
+  box(p, 30.4, 11.4, 1, 0xf3e7cf, 0, 0, 3.6, { ns: 1 }); box(p, 26, 8, 1.2, 0x6b4423, 0, 0, 3.7, { ns: 1, rs: 1 });
+  for (const x of [-8, 8]) box(p, 2, 10, 1, 0x8b5a2b, x, 0, 4.2, { ns: 1 });
+  const pd = box(p, 18, 1.4, 1, 0xd9a86a, 4, 3, 4.6, { ns: 1 }); pd.rotation.z = 0.5; box(p, 4, 3, 1, 0xd9a86a, 12, 6.8, 4.6, { ns: 1 }).rotation.z = 0.5;
+  p.userData.phase = rand() * 6; p.userData.ride = 2;
+  return p;
+}
+function Volcano() {
+  const v = new THREE.Group();
+  const cols = [0x3f8a46, 0x4f7a42, 0x5e4e48, 0x584844, 0x524240, 0x4c3c3a, 0x463634, 0x403030];
+  for (let i = 0; i < 8; i++) { const sz = 106 - i * 10.5; box(v, sz, sz, 12, cols[i], 0, 0, 6 + i * 12); const d = box(v, sz * 0.72, sz * 0.72, 12, cols[i], 0, 0, 6 + i * 12); d.rotation.z = PI / 4; }
+  box(v, 26, 26, 1.5, 0xff5a1f, 0, 0, 96.4, { m: { emissive: 0xff3300 }, ns: 1 });
+  for (const [x, y, z, h] of [[-12, -17.3, 84, 18], [8, -17.3, 80, 26], [-20, -26, 60, 16], [24, -33.2, 46, 20], [-4, -42.2, 30, 22]]) box(v, 4, 1, h, 0xff7a1f, x, y, z, { m: { emissive: 0xff4400 }, ns: 1 });
+  for (let i = 0; i < 6; i++) { const s = box(v, 10, 10, 10, 0x9a9aa6, 0, 0, 100, { ns: 1, m: { transparent: true, opacity: 0.75 } }); s.userData.ph = i / 6; v.userData.smoke = (v.userData.smoke || []).concat(s); }
+  v.userData.bombs = [];
+  return v;
+}
+
+/* rain (rainforest) */
+function makeRain() {
+  const n = R1 ? 140 : 360, pos = new Float32Array(n * 6);
+  for (let i = 0; i < n * 6; i += 6) { const x = rand() * 1700 - 850, y = rand() * 2000 - 800, z = rand() * 700; pos.set([x, y, z, x + 3, y + 3, z + 26], i); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const r = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: 0xbfe2ff, transparent: true, opacity: 0.55 }));
+  r.userData.rain = true; r.frustumCulled = false; return r;
+}
+
+/* the rainforest volcano stands behind the starting line, ringed by a magma river */
+const VOL = { v: null, next: 0 };
+function updateVolcano(dt) {
+  const v = VOL.v; if (!v) return;
+  for (const s of v.userData.smoke) { const k = (s.userData.ph + gt * 0.00012) % 1; s.position.set((Math.sin(k * 6 + s.userData.ph * 9) * 8 - k * 30) * Z, k * 10 * Z, (100 + k * 90) * Z); s.scale.setScalar(0.6 + k * 2.2); s.material.opacity = 0.75 * (1 - k); }
+  if (gt > VOL.next) { VOL.next = gt + 5000 + rand() * 6000; for (let i = 0; i < 10; i++) { const b = box(v, 4, 4, 4, rand() < 0.5 ? 0xff7a1f : 0xffc233, 0, 0, 98, { m: { emissive: 0xff4400 }, ns: 1 }); v.userData.bombs.push({ m: b, vx: (rand() - 0.5) * 0.25, vy: (rand() - 0.5) * 0.25, vz: 0.35 + rand() * 0.25 }); } }
+  for (let i = v.userData.bombs.length - 1; i >= 0; i--) { const b = v.userData.bombs[i]; b.vz -= 0.0009 * dt; b.m.position.x += b.vx * dt; b.m.position.y += b.vy * dt; b.m.position.z += b.vz * dt; if (b.m.position.z < 40 * Z) { v.remove(b.m); v.userData.bombs.splice(i, 1); } }
+}
+
+/* magma texture */
+let LAVA = null;
+function lavaCanvas() {
+  if (LAVA) return LAVA;
+  const c = document.createElement('canvas'); c.width = 256; c.height = 64; const x = c.getContext('2d'), g = x.createLinearGradient(0, 0, 0, 64);
+  g.addColorStop(0, '#ff8a1f'); g.addColorStop(0.5, '#ff4a12'); g.addColorStop(1, '#d92a0a'); x.fillStyle = g; x.fillRect(0, 0, 256, 64);
+  x.lineCap = 'round';
+  for (const [col, n, lw] of [['rgba(120,20,0,.55)', 16, 5], ['rgba(255,220,90,.85)', 18, 2.5], ['rgba(255,255,200,.9)', 6, 1.5]]) {
+    x.strokeStyle = col; x.lineWidth = lw;
+    for (let i = 0; i < n; i++) { const px = rand() * 256, py = 6 + rand() * 52, w = 14 + rand() * 30; for (const o of [0, -256, 256]) { x.beginPath(); x.moveTo(px + o, py); x.bezierCurveTo(px + o + w / 3, py - 5, px + o + w * 2 / 3, py + 5, px + o + w, py); x.stroke(); } }
+  }
+  return (LAVA = c);
+}
 /* water texture, one per world */
 const WATER = {};
 function waterCanvas(cols) {
@@ -1314,7 +1630,8 @@ const WORLDS = [
   ['winter', 'Winter Wonderland', 'Snow, arctic trains, snow plows and ice chunks', 200],
   ['desert', 'Desert', 'Cacti, oil tankers and long freight trains', 300],
   ['space', 'Outer Space', 'Moon buggies, shuttles, craters and rockets', 500],
-].map(([id, name, desc, cost]) => ({ id, name: (CFG.names && CFG.names[id]) || name, desc, cost }));
+  ['rainforest', 'Tropical Rainforest', 'Palm trees, jeeps, log trains, canoes and a volcano', 400],
+].map(([id, name, desc, cost]) => ({ id, en: name, get name() { return label(this.id, this.en); }, de: desc, get desc() { return isEs() ? ES_DESC[this.id] || this.de : this.de; }, cost }));
 const THEME = {
   meadow: {
     sky: 0x6cc6ee, hemi: [0xffffff, 0x8fa36a, 0.62], sun: [0xfff3dc, 0.72], grass: [0xa8e35f, 0x9cda55, 0x8bc94a, 0x82c044], dirt: [0x9a6a3e, 0x7d5430],
@@ -1340,6 +1657,12 @@ const THEME = {
     why: { car: ['SPLAT!', 'A moon buggy got you'], truck: ['SPLAT!', 'Run over by a moon rover'], train: ['ZOOM!', 'Hit by a space shuttle'], eagle: ['BEAMED UP!', 'Too slow! A UFO took you'] },
   },
 };
+THEME.rainforest = {
+  sky: 0x8fbfae, hemi: [0xf2fff4, 0x5a7a4a, 0.66], sun: [0xfff2d8, 0.6], grass: [0x46b54e, 0x3fa847, 0x2f8a3a, 0x2a8034], dirt: [0x8a4a2a, 0x6b3a22],
+  road: [0x8a6a48, 0x765a3c], rail: [0x7a6a52, 0x6a5c46], sleeper: 0x4a3020, water: ['#5fb39a', '#4a9c84', '#3a866e'], flowers: [0xff5d7a, 0xffd23f, 0xff9f1c, 0xb388ff], bank: 0x5a8a3a,
+  obstacle: k => k === 3 ? MossRock() : PalmTree(k), car: Jeep, truck: Truck4x4, train: JungleTrain, floater: Canoe, particles: 'rain', volcano: true,
+  why: { car: ['SPLAT!', 'A jeep got you'], truck: ['SPLAT!', 'Run over by a 4x4 truck'], train: ['CHOO CHOO!', 'Hit by the jungle train'], swept: ['WHOOSH!', 'The canoe carried you away'] },
+};
 let WID = 'meadow', W = THEME.meadow;
 
 /* falling snow (winter) and floating space dust */
@@ -1347,6 +1670,7 @@ let flakes = null;
 function setParticles(kind) {
   if (flakes) { scene.remove(flakes); flakes.geometry.dispose(); flakes.material.dispose(); flakes = null; }
   if (!kind) return;
+  if (kind === 'rain') { flakes = makeRain(); scene.add(flakes); return; }
   const n = R1 ? 160 : 420, pos = new Float32Array(n * 3);
   for (let i = 0; i < n * 3; i += 3) { pos[i] = rand() * 1700 - 850; pos[i + 1] = rand() * 2000 - 800; pos[i + 2] = rand() * 700; }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
@@ -1357,6 +1681,7 @@ function setParticles(kind) {
 function updateParticles(dt) {
   if (!flakes) return;
   const p = flakes.geometry.attributes.position, a = p.array, snow = flakes.userData.snow;
+  if (flakes.userData.rain) { for (let i = 0; i < a.length; i += 6) { a[i + 2] -= 1.1 * dt; a[i + 5] -= 1.1 * dt; if (a[i + 2] < 0) { a[i + 2] += 700; a[i + 5] += 700; } } p.needsUpdate = true; flakes.position.set(camT.x, camT.y, 0); return; }
   for (let i = 0; i < a.length; i += 3) {
     if (snow) { a[i + 2] -= 0.09 * dt; a[i] += Math.sin(gt * 0.001 + i) * 0.03 * dt; if (a[i + 2] < 0) a[i + 2] += 700; }
     else { a[i + 2] += 0.012 * dt; if (a[i + 2] > 700) a[i + 2] -= 700; }
@@ -1393,17 +1718,18 @@ function addCoin(L, avoid) {
 }
 function obstacleKind() { const r = rand(); return r < 0.15 ? 3 : r < 0.45 ? 1 : r < 0.62 ? 2 : 0; }
 function makeLane(i) {
-  const type = i < 0 ? 'grass' : pickType(i);
+  const type = i < 0 && W.volcano && i >= -2 ? 'lava' : i < 0 || TUT ? 'grass' : pickType(i);
   const L = { i, type, top: TOP[type], g: new THREE.Group(), occ: new Set(), coins: new Map(), items: [], on: true };
   L.g.position.y = i * LW;
   const d = Math.min(Math.max(i, 0) / 120, 1), G = W.grass;
   if (type === 'grass' || type === 'crater') {
     ground(L, i & 1 ? G[0] : G[1], i & 1 ? G[2] : G[3]);
     let n, allowed = c => true;
-    if (i < 0) n = 6 + Math.floor(rand() * 5);
+    if (i < 0) { n = 6 + Math.floor(rand() * 5); if (W.volcano) { n = 4; allowed = c => Math.abs(c - MID) > 5; } }
     else if (i === 0) { n = 3; allowed = c => c < 5 || c > 11; }
     else if (i < 3) { n = Math.floor(rand() * 3); allowed = c => c !== MID; }
     else n = mode === 'arcade' ? 1 + Math.floor(rand() * 3) : 2 + Math.floor(rand() * (3 + 2 * d));
+    if (TUT && i >= 0) allowed = c => c < MID - 3 || c > MID + 3;
     if (type === 'crater') { // space: holes you can fall into
       L.holes = new Set(); const nh = 2 + Math.floor(rand() * (2 + 2 * d));
       for (let k = 0, tries = 0; k < nh && tries < 40; tries++) { const c = 1 + Math.floor(rand() * (COLS - 2)); if (L.holes.has(c)) continue; L.holes.add(c); k++; const cr = Crater(); cr.position.set(colX(c), 0, L.top * Z); L.g.add(cr); }
@@ -1455,6 +1781,12 @@ function makeLane(i) {
     L.train.position.z = L.top * Z; L.g.add(L.train);
     L.next = gt + 1500 + rand() * 5000; L.warn = false; L.active = false;
     addCoin(L);
+  } else if (type === 'lava') { // rainforest: glowing magma river in front of the volcano (can't be crossed)
+    const tex = new THREE.CanvasTexture(lavaCanvas()); tex.wrapS = THREE.RepeatWrapping; tex.repeat.set(10, 1);
+    L.tex = tex; L.waterMat = new THREE.MeshBasicMaterial({ map: tex });
+    const w = new THREE.Mesh(new THREE.PlaneGeometry((HALF_U * 2 + 1640) * Z, LW), L.waterMat); w.position.z = L.top * Z; L.g.add(w); L.water = w;
+    L.dir = i % 2 ? 1 : -1; L.speed = 0.02;
+    for (let k = 0; k < 9; k++) { const c = box(L.g, 10 + rand() * 12, 6 + rand() * 8, 2, 0x3a2420, (rand() - 0.5) * 1500, (rand() - 0.5) * 24, L.top + 0.6, { ns: 1 }); c.rotation.z = rand(); L.items.push(c); }
   } else if (type === 'rocket') { // space: launch pads
     ground(L, 0x4a4f66, 0x3a3e52);
     for (const y of [-1, 1]) for (let x = -760; x <= 760; x += 16) box(L.g, 8, 2, 0.4, (x / 16) & 1 ? 0xffc233 : 0x1d1d26, x, y * (U / 2 - 1.5), 0.2, { ns: 1 });
@@ -1524,6 +1856,8 @@ function resetGame() {
   for (const L of lanes.concat(deco)) dropLane(L);
   lanes = []; deco = []; maxLane = 0; gt = 0;
   for (let i = -1; i >= -16; i--) deco.push(makeLane(i));
+  if (VOL.v) { scene.remove(VOL.v); VOL.v = null; }
+  if (W.volcano) { VOL.v = Volcano(); VOL.v.scale.setScalar(1.5); VOL.v.position.set(2.5 * LW, -6.2 * LW, TOP.grass * Z); scene.add(VOL.v); VOL.next = gt + 2500; }
   ensureLanes();
   Object.assign(P, { lane: 0, col: MID, x: 0, y: 0, z: TOP.grass * Z, face: 0, faceT: 0, hop: null, pad: null, landT: -1e9 });
   setCharacter();
@@ -1535,6 +1869,7 @@ function resetGame() {
   setDanger(false); $('trainBanner').classList.remove('on');
 }
 function startGame(m) {
+  if (!save.tutDone && !TUT) { startTutorial(m); return; }
   initAudio(); sfx('start');
   mode = m; applyWorld(); resetGame();
   save.runs++; persist();
@@ -1584,6 +1919,7 @@ function tryMove(dir) {
   P.pad = null;
   if (dir === 'up') { maxLane = Math.max(maxLane, tl); ensureLanes(); }
   sfx('hop'); vib(6);
+  if (TUT) tutMove(dir);
   if (save.fancy) for (let i = 0; i < 3; i++) particle(P.x, P.y, P.z + 2, 0xe9edf2, 0.12, 0.08, 380, 0.6);
 }
 function land() {
@@ -1601,11 +1937,11 @@ function land() {
     score = P.lane;
     const el = $('score'); el.textContent = score; el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
     if (score > save.best[mode]) {
-      if (!newBest && save.best[mode] > 0) { toast('New best!'); sfx('best'); }
+      if (!newBest && save.best[mode] > 0) { toast(t('newBest')); sfx('best'); }
       newBest = true; save.best[mode] = score;
     }
-    if (score % 25 === 0) { save.coins += 5; runCoins += 5; toast('+5 coins'); sfx('gift'); updateHUD(); }
-    $('best').textContent = 'Best ' + save.best[mode];
+    if (score % 25 === 0) { save.coins += 5; runCoins += 5; toast(t('plus5')); sfx('gift'); updateHUD(); }
+    $('best').textContent = t('best') + ' ' + save.best[mode];
   }
   const coin = L.coins.get(P.col);
   if (coin && L.type !== 'river') {
@@ -1617,16 +1953,71 @@ function land() {
   if (queued) { const q = queued; queued = null; tryMove(q); }
 }
 
+
+/* ================= tutorial (first game, or "Play the tutorial" in How to play) ================= */
+let TUT = null;
+function tutKey(step) { const dev = R1 ? 'R1' : TOUCH ? 'T' : 'K'; return 'tut' + step + dev; }
+function startTutorial(next) {
+  TUT = { step: 0, n: 0, l: 0, r: 0, next: next || 'classic' };
+  mode = 'classic'; applyWorld(); resetGame(); state = 'play';
+  $('title').hidden = true; $('hud').hidden = false; closeAll(); $('hint').classList.remove('on');
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+  stopMusic(); startMusic(); resize();
+  $('tutUI').hidden = false; tutShow();
+}
+function tutShow() {
+  const st = TUT.step, need = [3, 2, 1][st];
+  $('tutT').textContent = t(tutKey(st));
+  $('tutStep').textContent = t('tutStep', st + 1, 3) + '  ·  ' + Math.min(st === 1 ? TUT.l + TUT.r : TUT.n, need) + '/' + need;
+  const h = $('tutHand'); h.hidden = false;
+  h.className = R1 || TOUCH ? ['tap', 'side', 'down'][st] : 'keys k' + st;
+}
+function tutMove(dir) {
+  if (!TUT || TUT.done) return;
+  const st = TUT.step;
+  if (st === 0 && dir === 'up') TUT.n++;
+  if (st === 1 && dir === 'left') TUT.l = 1;
+  if (st === 1 && dir === 'right') TUT.r = 1;
+  if (st === 2 && dir === 'down') TUT.n++;
+  const ok = st === 0 ? TUT.n >= 3 : st === 1 ? TUT.l && TUT.r : TUT.n >= 1;
+  if (ok) {
+    sfx('coin'); vib(20);
+    if (st === 2) { tutFinish(true); return; }
+    TUT.step++; TUT.n = 0; toast(t('tutGood'));
+  }
+  tutShow();
+}
+function tutFinish(done) {
+  if (!TUT) return;
+  const next = TUT.next; TUT.done = true;
+  $('tutHand').hidden = true;
+  if (done) { $('tutT').textContent = t('tutDone'); $('tutStep').textContent = ''; sfx('best'); }
+  save.tutDone = true; persist();
+  setTimeout(() => { $('tutUI').hidden = true; TUT = null; if (next === 'menu') goMenu(); else startGame(next); }, done ? 1600 : 0);
+}
+$('tutSkip').onclick = () => { sfx('ui'); tutFinish(false); };
+
 /* ================= death ================= */
 const WHY = {
   car: ['SPLAT!', 'A car got you'], truck: ['SPLAT!', 'Flattened by a truck'], train: ['CHOO CHOO!', 'Hit by a train'],
   drown: ['SPLASH!', 'You fell in the river'], swept: ['WHOOSH!', 'The lily pad carried you away'], eagle: ['SNATCHED!', 'Too slow! The eagle got you'],
   crater: ['THUD!', 'You fell into a crater'], rocket: ['BLAST OFF!', 'A rocket launched right under you'],
 };
-const why = k => (W.why && W.why[k]) || WHY[k] || WHY.car;
+const WHY_ES = {
+  car: ['¡PLAF!', 'Te atropelló un coche'], truck: ['¡PLAF!', 'Te aplastó un camión'], train: ['¡CHUU CHUU!', 'Te arrolló un tren'],
+  drown: ['¡SPLASH!', 'Te caíste al río'], swept: ['¡FIUU!', 'El nenúfar te llevó lejos'], eagle: ['¡ATRAPADO!', '¡Muy lento! El águila te atrapó'],
+  crater: ['¡PUM!', 'Te caíste en un cráter'], rocket: ['¡DESPEGUE!', 'Un cohete despegó justo debajo de ti'],
+};
+const WORLD_WHY_ES = {
+  winter: { truck: ['¡PLAF!', 'Te arrolló una quitanieves'], drown: ['¡SPLASH!', 'Te caíste al agua helada'], swept: ['¡FIUU!', 'El bloque de hielo te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló un tren ártico'] },
+  desert: { truck: ['¡PLAF!', 'Te aplastó un camión cisterna'], swept: ['¡FIUU!', 'El tronco te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló un tren de carga'] },
+  rainforest: { car: ['¡PLAF!', 'Te atropelló un jeep'], truck: ['¡PLAF!', 'Te aplastó una camioneta 4x4'], train: ['¡CHUU CHUU!', 'Te arrolló el tren de la selva'], swept: ['¡FIUU!', 'La canoa te llevó lejos'] },
+  space: { car: ['¡PLAF!', 'Te atropelló un buggy lunar'], truck: ['¡PLAF!', 'Te aplastó un rover lunar'], train: ['¡ZUUM!', 'Te golpeó un transbordador espacial'], eagle: ['¡ABDUCIDO!', '¡Muy lento! Un OVNI te llevó'] },
+};
+const why = k => isEs() ? ((WORLD_WHY_ES[WID] && WORLD_WHY_ES[WID][k]) || WHY_ES[k] || WHY_ES.car) : ((W.why && W.why[k]) || WHY[k] || WHY.car);
 function die(kind, o = {}) {
   if (state !== 'play') return;
-  if (TEST && save.god) { if (kind === 'eagle') laneEnter = gt; return; } // test mode: can't get hit
+  if (TUT || (TEST && save.god)) { if (kind === 'eagle') laneEnter = gt; return; } // test mode: can't get hit
   state = 'dying'; death = Object.assign({ kind, t: 0 }, o);
   P.hop = null; queued = null; setDanger(false); $('trainBanner').classList.remove('on');
   stopMusic(); persist();
@@ -1644,8 +2035,9 @@ function die(kind, o = {}) {
   } else if (kind === 'rocket') {
     sfx('zoom'); vib([60, 30, 120]);
   } else if (kind === 'eagle') {
-    sfx(W.ufo ? 'warble' : 'screech'); vib([80, 60, 80]);
-    eagle.visible = true; death.sx = P.x + 260; death.sy = P.y + 760; death.sz = 520;
+    vib([80, 60, 80]); eagle.visible = true; death.pz = P.z;
+    if (W.ufo) { sfx('ufoArrive'); death.sx = P.x - 520; death.sy = P.y + 420; death.sz = 520; }
+    else { sfx('screech'); death.sx = P.x + 300; death.sy = P.y + 820; death.sz = 560; }
   }
 }
 function updateDeath(dt) {
@@ -1664,22 +2056,46 @@ function updateDeath(dt) {
   } else if (d.kind === 'rocket') {
     P.z += 1.1 * dt; P.mesh.rotation.y += 0.02 * dt;
     if (rand() < 0.6) particle(P.x, P.y, P.z - 10, rand() < 0.5 ? 0xffa21f : 0xffe066, 0.15, -0.2, 400, 0.8);
+  } else if (d.kind === 'eagle' && eagle.userData.ufo) {
+    // the UFO glides in, hovers, beams you up, then flies away
+    const T1 = 1600, T2 = T1 + 1900, hx = P.x, hy = P.y, hz = d.pz + 250, ud = eagle.userData;
+    ud.lights.forEach((m, i) => m.emissive.setHex((Math.floor(gt / 120) + i) % 4 === 0 ? 0xffffff : 0x333333));
+    eagle.rotation.z += dt * 0.004;
+    if (d.t < T1) {
+      const k = d.t / T1, e = 1 - (1 - k) * (1 - k);
+      if (!d.hx) { d.hx = P.x; d.hy = P.y; }
+      eagle.position.set(lerp(d.sx, d.hx, e), lerp(d.sy, d.hy, e), lerp(d.sz, hz, e) + Math.sin(gt * 0.004) * 6);
+    } else if (d.t < T2) {
+      const k = (d.t - T1) / (T2 - T1);
+      if (!d.beam) { d.beam = 1; sfx('beam'); vib([20, 40, 20, 40, 20]); }
+      ud.beam.visible = true; ud.beam.material.opacity = 0.25 + Math.sin(gt * 0.03) * 0.12;
+      eagle.position.set(d.hx, d.hy, hz + Math.sin(gt * 0.004) * 6);
+      P.x = d.hx; P.y = d.hy; P.z = lerp(d.pz, hz - 40, k * k);
+      P.mesh.rotation.z += dt * 0.008; const sc = 1 - k * 0.5; P.mesh.userData.rig.scale.setScalar(sc);
+      if (k > 0.97) P.mesh.visible = false;
+    } else {
+      const k = Math.min((d.t - T2) / 1300, 1), e = k * k;
+      if (!d.away) { d.away = 1; ud.beam.visible = false; P.mesh.visible = false; sfx('ufoAway'); }
+      eagle.rotation.z += dt * 0.01 * k;
+      eagle.position.set(d.hx + 900 * e, d.hy + 600 * e, hz + 380 * e);
+    }
   } else if (d.kind === 'eagle') {
-    const T1 = 950, ty = P.y, tz = P.z + 34;
+    // slower swoop so you can see the eagle; it screeches as it grabs you and keeps flying off the other side
+    const T1 = 1700, ty = P.y, tz = P.z + 34;
     if (d.t < T1) {
       const k = d.t / T1, e = k * k;
-      eagle.position.set(lerp(d.sx, P.x, e), lerp(d.sy, ty, e), lerp(d.sz, tz, e)); eagle.rotation.z = eagle.userData.ufo ? gt * 0.01 : PI;
-      if (!d.grab) d.gx = P.x;
+      eagle.position.set(lerp(d.sx, P.x, e), lerp(d.sy, ty, e), lerp(d.sz, tz, e)); eagle.rotation.z = PI;
+      d.gx = P.x;
     } else {
-      // keep flying the same way it came in, carrying you off the other side of the screen
-      const k = Math.min((d.t - T1) / 900, 1);
-      eagle.rotation.z = eagle.userData.ufo ? gt * 0.01 : PI;
-      eagle.position.set(d.gx + (d.gx - d.sx) * 1.8 * k, ty + (ty - d.sy) * 1.8 * k, tz + 90 * k);
+      if (!d.grab) { d.grab = 1; sfx('screech'); vib([60, 30, 60]); }
+      const k = Math.min((d.t - T1) / 1500, 1);
+      eagle.rotation.z = PI;
+      eagle.position.set(d.gx + (d.gx - d.sx) * 1.6 * k, ty + (ty - d.sy) * 1.6 * k, tz + 120 * k);
       P.x = eagle.position.x; P.y = eagle.position.y; P.z = eagle.position.z - 36;
     }
-    const f = Math.sin(gt / 55) * 0.55; if (eagle.userData.w.length) { eagle.userData.w[0].rotation.y = f; eagle.userData.w[1].rotation.y = -f; }
+    const f = Math.sin(gt / 90) * 0.55; eagle.userData.w[0].rotation.y = f; eagle.userData.w[1].rotation.y = -f;
   }
-  if (!d.done && d.t > (d.kind === 'eagle' ? 1850 : 1050)) { d.done = true; eagle.visible = d.kind !== 'eagle' && eagle.visible; showOver(); }
+  if (!d.done && d.t > (d.kind === 'eagle' ? (eagle.userData.ufo ? 4800 : 3300) : 1050)) { d.done = true; eagle.visible = d.kind !== 'eagle' && eagle.visible; showOver(); }
 }
 
 /* ================= particles ================= */
@@ -1701,6 +2117,7 @@ function updateFx(dt) {
 /* ================= per-frame world update ================= */
 function updateWorld(dt) {
   let banner = '';
+  for (const L of deco) if (L.on && L.type === 'lava') { L.tex.offset.x -= L.dir * 0.00012 * dt; L.tex.offset.y = Math.sin(gt * 0.001 + L.i) * 0.05; for (const c of L.items) { c.position.x += L.dir * L.speed * dt; if (Math.abs(c.position.x) > 760 * Z) c.position.x = -c.position.x * 0.98; } if (rand() < 0.04) particle((rand() - 0.5) * 900, L.i * LW + (rand() - 0.5) * 60, (L.top + 1) * Z, rand() < 0.5 ? 0xff7a1f : 0xffd23f, 0.05, 0.25, 600, 0.5); }
   updateParticles(dt);
   for (const L of lanes) {
     if (!L.on) continue;
@@ -1722,7 +2139,7 @@ function updateWorld(dt) {
         const on = Math.floor((gt - L.warnT) / 180) % 2 === 0;
         L.lightMat.emissive.setHex(on ? 0xff2020 : 0x220000);
         if (near && gt - L.bellT > 360) { L.bellT = gt; sfx(WID === 'space' ? 'beep' : 'bell'); }
-        if (state === 'play' && (L.i === P.lane || L.i === P.lane + 1 || (P.hop && L.i === P.hop.tl))) banner = WID === 'space' ? 'Shuttle coming!' : 'Train coming!';
+        if (state === 'play' && (L.i === P.lane || L.i === P.lane + 1 || (P.hop && L.i === P.hop.tl))) banner = t(WID === 'space' ? 'shuttleComing' : 'trainComing');
         if (gt - L.warnT > WARN_MS) {
           L.warn = false; L.active = true; L.train.visible = true;
           const edge = (HALF_U + 430) * Z;
@@ -1745,7 +2162,7 @@ function updateWorld(dt) {
         if (pd.phase === 'idle' && gt > pd.t) { pd.phase = 'warn'; pd.wt = gt; pd.bt = 0; }
         if (pd.phase === 'warn') {
           pd.ring.emissive.setHex(Math.floor((gt - pd.wt) / 150) % 2 ? 0xff2020 : 0x330000);
-          if (here) banner = 'Rocket launch!';
+          if (here) banner = t('rocketLaunch');
           if (Math.abs(L.i - P.lane) <= 2 && gt - pd.bt > 300 && state === 'play') { pd.bt = gt; sfx('beep'); }
           if (rand() < 0.3) particle(L.g.position.x + colX(pd.c) + (rand() - 0.5) * 40, L.i * LW + (rand() - 0.5) * 30, (L.top + 2) * Z, 0xdfe4ea, 0.05, 0.12, 500, 0.9);
           if (gt - pd.wt > 1400) { pd.phase = 'launch'; pd.lt = gt; pd.rk.visible = true; pd.rk.position.z = L.top * Z; if (Math.abs(L.i - P.lane) <= 4 && state === 'play') sfx('zoom'); }
@@ -1792,7 +2209,7 @@ function updatePlayer(dt) {
       ud.wings.forEach(w => { w.rotation.y *= 0.7; });
       if (P.pad) {
         const L = lanes[P.lane];
-        P.x = P.pad.position.x + P.padOff; P.z = P.pad.position.z + 1.5 * Z;
+        P.x = P.pad.position.x + P.padOff; P.z = P.pad.position.z + (P.pad.userData.ride || 1.5) * Z;
         if (Math.abs(P.x) > HALF + LW * 0.4) die('swept');
         else P.col = colOf(P.x);
         if (!L) P.pad = null;
@@ -1919,16 +2336,17 @@ function buildName() {
     if (!CFG.showNameWithLogo) $('gameName').hidden = true;
   }
   let i = 0;
-  for (const word of CFG.name.split(/\s+/)) {
+  document.title = gameName();
+  for (const word of gameName().split(/\s+/)) {
     const w = document.createElement('span'); w.className = 'w';
     for (const ch of word) { const s = document.createElement('span'); s.className = 'ch'; s.textContent = ch; s.style.setProperty('--i', i++); w.appendChild(s); }
     $('gameName').appendChild(w);
   }
 }
-function updateHUD() { $('coins').textContent = save.coins; $('best').textContent = 'Best ' + save.best[mode]; }
+function updateHUD() { $('coins').textContent = save.coins; $('best').textContent = t('best') + ' ' + save.best[mode]; }
 function refreshTitle() {
   $('tCoins').textContent = save.coins;
-  $('bests').textContent = 'Best: Classic ' + save.best.classic + '  ·  Arcade ' + save.best.arcade;
+  $('bests').textContent = t('bestLine', save.best.classic, save.best.arcade);
   $('giftBadge').hidden = save.gift === today() && !TEST;
   const wd = WORLDS.find(x => x.id === save.world); $('worldName').textContent = wd ? wd.name : '';
   document.documentElement.dataset.world = save.world;
@@ -1937,9 +2355,8 @@ let toastT = 0;
 function toast(t) { const el = $('toast'); el.textContent = t; el.classList.remove('on'); void el.offsetWidth; el.classList.add('on'); }
 function setDanger(on) { $('danger').classList.toggle('on', on); }
 function hintText() {
-  if (R1) return mode === 'arcade' ? 'Scroll, swipe up or press the side button to hop' : 'Scroll or swipe up to hop · Swipe sideways to dodge';
-  if (TOUCH) return mode === 'arcade' ? 'Tap or swipe up to hop' : 'Tap or swipe up to hop · Swipe left or right to dodge';
-  return mode === 'arcade' ? 'Press ↑ or Space to hop' : 'Arrow keys or WASD to hop · Esc to pause';
+  const A = mode === 'arcade';
+  return t(R1 ? (A ? 'hintR1A' : 'hintR1') : TOUCH ? (A ? 'hintTA' : 'hintT') : (A ? 'hintKA' : 'hintK'));
 }
 function showHint() { const el = $('hint'); el.textContent = hintText(); el.classList.add('on'); save.hints++; clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 3200); }
 
@@ -1965,7 +2382,7 @@ function focusStep(d) {
 }
 
 function toggles(el) {
-  const T = [['music', 'Music'], ['sfx', 'Sounds'], ['vib', 'Vibration'], ['fancy', 'Fancy graphics']].concat(TEST ? [['god', 'Test: can\'t get hit']] : []);
+  const T = ['music', 'sfx', 'vib', 'fancy'].concat(TEST ? ['god'] : []).map(k => [k, t(k)]);
   el.innerHTML = T.filter(([k]) => k !== 'vib' || navigator.vibrate).map(([k, n]) => `<button class="tog ${save[k] ? 'on' : ''}" data-k="${k}"><span>${n}</span><i></i></button>`).join('');
 }
 document.addEventListener('click', e => {
@@ -1978,6 +2395,7 @@ document.addEventListener('click', e => {
 function pause() { if (state !== 'play') return; state = 'paused'; stopMusic(); toggles($('pauseOv').querySelector('.toggles')); openOv('pauseOv'); }
 function resume() { if (state !== 'paused') return; closeAll(); state = 'play'; startMusic(); if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); }
 function goMenu() {
+  if (TUT) { TUT = null; $('tutUI').hidden = true; $('tutHand').hidden = true; }
   closeAll(); stopMusic(); state = 'title';
   $('hud').hidden = true; $('title').hidden = false; setDanger(false); $('trainBanner').classList.remove('on');
   refreshTitle(); stopMusic(); startMusic(); resize();
@@ -2010,17 +2428,17 @@ function renderChars() {
     makeThumbs(SKINS.map(s => [s.id, () => buildCharacter(s.id, [])]));
     $('charGrid').innerHTML = SKINS.map(s => {
       const own = save.owned.includes(s.id), sel = save.skin === s.id;
-      if (s.secret && !own) return `<div class="char locked"><img src="${THUMBS[s.id] || ''}" alt=""><b>???</b><span class="secret">Secret prize</span></div>`;
-      return `<div class="char ${sel ? 'sel' : ''} ${own ? '' : 'locked'}"><img src="${THUMBS[s.id] || ''}" alt=""><b>${s.name}</b><button class="btn sm ${sel ? 'gray' : own ? 'green' : 'orange'}" data-id="${s.id}" ${(!own && save.coins < s.cost) || sel ? 'disabled' : ''}>${sel ? 'Selected' : own ? 'Select' : coinLbl(s.cost)}</button></div>`;
+      if (s.secret && !own) return `<div class="char locked"><img src="${THUMBS[s.id] || ''}" alt=""><b>???</b><span class="secret">${t('secret')}</span></div>`;
+      return `<div class="char ${sel ? 'sel' : ''} ${own ? '' : 'locked'}"><img src="${THUMBS[s.id] || ''}" alt=""><b>${s.name}</b><button class="btn sm ${sel ? 'gray' : own ? 'green' : 'orange'}" data-id="${s.id}" ${(!own && save.coins < s.cost) || sel ? 'disabled' : ''}>${sel ? t('selected') : own ? t('select') : coinLbl(s.cost)}</button></div>`;
     }).join('');
   } else {
     const look = 'look:' + save.skin + JSON.stringify(save.gear);
     makeThumbs([[look, () => buildCharacter(save.skin)]].concat(GEAR.map(gr => ['g:' + save.skin + ':' + gr.id, () => buildCharacter(save.skin, [gr.id]), gr.slot === 'back' ? 0.6 : undefined])));
     $('gearPrev').hidden = false; $('gearPrevImg').src = THUMBS[look] || '';
-    $('gearPrevTxt').textContent = skinById(save.skin).name + ' wears this in the game';
+    $('gearPrevTxt').textContent = t('wears', skinById(save.skin).name);
     $('charGrid').innerHTML = GEAR.map(gr => {
       const own = save.gearOwned.includes(gr.id), on = save.gear[gr.slot] === gr.id;
-      return `<div class="char ${on ? 'sel' : ''} ${own ? '' : 'locked dim'}"><img src="${THUMBS['g:' + save.skin + ':' + gr.id] || ''}" alt=""><b>${gr.name}</b><small class="slot">${SLOT_NAMES[gr.slot]}</small><button class="btn sm ${on ? 'blue' : own ? 'green' : 'orange'}" data-gear="${gr.id}" data-id="g-${gr.id}" ${!own && save.coins < gr.cost ? 'disabled' : ''}>${on ? 'Take off' : own ? 'Wear' : coinLbl(gr.cost)}</button></div>`;
+      return `<div class="char ${on ? 'sel' : ''} ${own ? '' : 'locked dim'}"><img src="${THUMBS['g:' + save.skin + ':' + gr.id] || ''}" alt=""><b>${gr.name}</b><small class="slot">${t('slot_' + gr.slot)}</small><button class="btn sm ${on ? 'blue' : own ? 'green' : 'orange'}" data-gear="${gr.id}" data-id="g-${gr.id}" ${!own && save.coins < gr.cost ? 'disabled' : ''}>${on ? t('takeOff') : own ? t('wear') : coinLbl(gr.cost)}</button></div>`;
     }).join('');
   }
   if (focusId) { const b = $('charGrid').querySelector(`[data-id="${focusId}"]`); if (b && !b.disabled) b.focus({ preventScroll: true }); }
@@ -2051,7 +2469,7 @@ $('eggBtn').onclick = () => {
   if (!L.length || save.coins < 100) return;
   const p = L[Math.floor(rand() * L.length)];
   save.coins -= 100; grantPrize(p);
-  sfx('gift'); vib([20, 40, 20]); toast('You got ' + p.it.name + '!');
+  sfx('gift'); vib([20, 40, 20]); toast(t('youGot', p.it.name));
   shopTab = p.kind === 'char' ? 'chars' : 'gear';
   afterLookChange();
 };
@@ -2063,13 +2481,13 @@ function renderWorlds() {
   const coinLbl = c => `<span style="display:flex;align-items:center;gap:5px"><i class="coin"></i>${c}</span>`;
   $('worldGrid').innerHTML = WORLDS.map(w => {
     const own = save.worlds.includes(w.id), sel = save.world === w.id;
-    return `<div class="world ${sel ? 'sel' : ''} ${own ? '' : 'locked'}"><img src="${THUMBS['w:' + w.id] || ''}" alt=""><b>${w.name}</b><small>${w.desc}</small><button class="btn sm ${sel ? 'gray' : own ? 'green' : 'orange'}" data-world="${w.id}" ${sel || (!own && save.coins < w.cost) ? 'disabled' : ''}>${sel ? 'Playing here' : own ? 'Play here' : coinLbl(w.cost)}</button></div>`;
+    return `<div class="world ${sel ? 'sel' : ''} ${own ? '' : 'locked'}"><img src="${THUMBS['w:' + w.id] || ''}" alt=""><b>${w.name}</b><small>${w.desc}</small><button class="btn sm ${sel ? 'gray' : own ? 'green' : 'orange'}" data-world="${w.id}" ${sel || (!own && save.coins < w.cost) ? 'disabled' : ''}>${sel ? t('playingHere') : own ? t('playHere') : coinLbl(w.cost)}</button></div>`;
   }).join('');
 }
 $('worldGrid').addEventListener('click', e => {
   const b = e.target.closest('button[data-world]'); if (!b) return;
   const w = WORLDS.find(x => x.id === b.dataset.world);
-  if (!save.worlds.includes(w.id)) { if (save.coins < w.cost) return; save.coins -= w.cost; save.worlds.push(w.id); sfx('gift'); vib(20); toast(w.name + ' unlocked!'); }
+  if (!save.worlds.includes(w.id)) { if (save.coins < w.cost) return; save.coins -= w.cost; save.worlds.push(w.id); sfx('gift'); vib(20); toast(t('unlocked', w.name)); }
   else sfx('ui');
   save.world = w.id; persist(); applyWorld(); resetGame(); renderWorlds(); refreshTitle();
   stopMusic(); startMusic();
@@ -2079,7 +2497,6 @@ $('worldClose').onclick = () => { sfx('ui'); closeOv(); };
 
 /* ================= 3D prize machine ================= */
 let MV = null;
-const SPH = new THREE.SphereGeometry(4.4 * Z, 14, 10), HEMI = new THREE.SphereGeometry(4.5 * Z, 14, 6, 0, PI * 2, 0, PI / 2);
 function Gift3D() {
   const g = new THREE.Group(), lid = new THREE.Group();
   box(g, 14, 14, 11, 0xef476f, 0, 0, 5.5); box(g, 3, 14.4, 11.4, 0xffd23f, 0, 0, 5.5, { ns: 1 }); box(g, 14.4, 3, 11.4, 0xffd23f, 0, 0, 5.5, { ns: 1 });
@@ -2114,8 +2531,8 @@ function machineView() {
   const caps = [], cols = [0xef476f, 0x3a86ff, 0x3ccf6e, 0xffd23f, 0xff9f1c, 0x8e5cf7];
   for (let i = 0; i < 18; i++) {
     const g = new THREE.Group(), lay = Math.floor(i / 6);
-    g.add(new THREE.Mesh(SPH, mat(cols[i % 6]))); const t = new THREE.Mesh(HEMI, mat(0xffffff, { transparent: true, opacity: 0.7 })); g.add(t);
-    g.rotation.set(rand() * 6, rand() * 6, rand() * 6);
+    box(g, 8, 8, 8, cols[i % 6], 0, 0, 0); box(g, 8.4, 2, 8.4, i % 2 ? 0xffffff : 0xffd23f, 0, 0, 0, { ns: 1 }); box(g, 2, 8.4, 8.4, i % 2 ? 0xffffff : 0xffd23f, 0, 0, 0, { ns: 1 }); // prize blocks
+    g.rotation.set((rand() - 0.5) * 0.8, (rand() - 0.5) * 0.8, rand() * 6);
     g.position.set((-13 + (i % 6) * 5.2 + (lay % 2) * 2) * Z, ((i % 2 ? -5 : 5) + (lay - 1) * 2) * Z, (38 + lay * 8) * Z);
     g.userData.base = g.position.clone(); g.userData.ph = rand() * 6; m.add(g); caps.push(g);
   }
@@ -2169,7 +2586,7 @@ function updateMachine(dt, now) {
     const g = V.gift, v = V.vel;
     v.z -= 0.0011 * dt; g.position.z += v.z * dt; g.position.y = Math.max(-44 * Z, g.position.y + v.y * dt);
     g.scale.setScalar(Math.min(1, g.scale.x + dt * 0.003)); g.rotation.z += dt * 0.004 * (v.b < 2 ? 1 : 0);
-    if (g.position.z <= 0) { g.position.z = 0; if (v.b < 2) { v.z = -v.z * 0.45; v.y *= 0.5; v.b++; sfx('bump'); } else { v.z = 0; v.y = 0; g.rotation.z = 0.3; V.stage = 3; V.t = 0; $('giftMsg').textContent = R1 ? 'Press the side button to open it' : 'Tap the gift to open it'; } }
+    if (g.position.z <= 0) { g.position.z = 0; if (v.b < 2) { v.z = -v.z * 0.45; v.y *= 0.5; v.b++; sfx('bump'); } else { v.z = 0; v.y = 0; g.rotation.z = 0.3; V.stage = 3; V.t = 0; $('giftMsg').textContent = t(R1 ? 'openR1' : 'openPhone'); } }
   } else if (V.stage === 3) {
     V.gift.rotation.z = 0.3 + Math.sin(now * 0.008) * 0.12; V.gift.scale.setScalar(1 + Math.abs(Math.sin(now * 0.006)) * 0.06);
   } else if (V.stage === 4) {
@@ -2189,9 +2606,9 @@ function openGift(daily) {
   giftAmount = daily ? 20 + Math.floor(rand() * 31) : 10 + Math.floor(rand() * 16);
   const L = lockedPrizes();
   if (L.length && rand() < (daily ? 0.3 : 0.45)) { const g = L.filter(p => p.kind === 'gear'), pool = g.length && rand() < 0.7 ? g : L; giftPrize = pool[Math.floor(rand() * pool.length)]; }
-  $('giftTitle').textContent = daily ? 'Daily prize' : 'Free prize';
+  $('giftTitle').textContent = t(daily ? 'dailyPrize' : 'freePrize');
   $('giftAmt').innerHTML = ''; $('giftAmt').classList.remove('pop');
-  $('giftMsg').textContent = R1 ? 'Press the side button to pull the lever' : 'Tap the machine to pull the lever!';
+  $('giftMsg').textContent = t(R1 ? 'pullR1' : 'pullPhone');
   $('giftOk').hidden = true;
   openOv('giftOv');
   disposeMachine(); machineView(); MV.size();
@@ -2200,7 +2617,7 @@ function openGift(daily) {
 function pullLever() {
   if (!MV || MV.stage !== 0) return;
   MV.stage = 1; MV.t = 0;
-  $('giftMsg').textContent = 'Here it comes...';
+  $('giftMsg').textContent = t('comes');
   sfx('crank'); vib([10, 40, 10, 40, 10]);
 }
 function openBox() {
@@ -2211,14 +2628,14 @@ function openBox() {
     grantPrize(giftPrize);
     MV.prize = giftPrize.kind === 'char' ? buildCharacter(giftPrize.it.id, []) : buildCharacter(save.skin, [giftPrize.it.id]);
     $('giftAmt').textContent = giftPrize.it.name;
-    $('giftMsg').textContent = giftPrize.kind === 'char' ? (giftPrize.it.secret ? 'A secret character! It is selected for your next game.' : 'New character! It is selected for your next game.') : 'New gear! Your character is wearing it now.';
+    $('giftMsg').textContent = t(giftPrize.kind === 'char' ? (giftPrize.it.secret ? 'secretChar' : 'newChar') : 'newGear');
     setCharacter();
   } else {
     save.coins += giftAmount;
     const g = new THREE.Group(); for (let i = 0; i < 6; i++) { const k = Coin(); const a = i / 6 * PI * 2; k.position.set(Math.cos(a) * 9 * Z, Math.sin(a) * 9 * Z, (i % 2) * 4 * Z); k.rotation.z = a; g.add(k); }
     g.userData = { spin: [], flame: [], rig: g }; MV.prize = g;
     $('giftAmt').innerHTML = `<i class="coin"></i>+${giftAmount}`;
-    $('giftMsg').textContent = giftDaily ? 'Come back tomorrow for another prize' : 'Nice!';
+    $('giftMsg').textContent = t(giftDaily ? 'tomorrow' : 'nice');
   }
   MV.prize.position.copy(MV.gift.position); MV.s.add(MV.prize);
   $('giftAmt').classList.add('pop');
@@ -2231,14 +2648,25 @@ $('giftOk').onclick = () => { sfx('ui'); closeOv(); };
 /* help */
 function fillHelp() {
   const li = [];
-  if (R1) li.push('<b>Scroll wheel</b> up hops forward, down hops back.', '<b>Side button</b> hops forward. <b>Hold it</b> to pause.', '<b>Swipe</b> the screen up, left or right too.');
-  if (TOUCH && !R1) li.push('<b>Tap</b> or <b>swipe up</b> to hop forward.', '<b>Swipe left or right</b> to step sideways, <b>down</b> to step back.');
-  if (!TOUCH) li.push('<b>Arrow keys</b> or <b>WASD</b> to hop. <b>Space</b> hops forward. <b>Esc</b> pauses.');
-  li.push('<b>Classic</b>: move any way. <b>Arcade</b>: forward only, and you step around trees by yourself.',
-    'Watch for the <b>flashing lights</b>: a train is coming.', 'Land on the <b>lily pads</b> to cross rivers. Don\'t ride them off the edge!',
-    'Wait too long and the <b>eagle</b> swoops in.', 'Grab <b>coins</b> to unlock characters and gear. Every 25 rows gives +5 coins.', 'Tap <b>Gift</b> once a day to pull the <b>prize machine</b> lever for coins, a character or gear.', 'Gear you wear (hats, glasses, capes...) shows on your character in the game.');
+  if (R1) li.push(...t('helpR1'));
+  if (TOUCH && !R1) li.push(...t('helpT'));
+  if (!TOUCH) li.push(...t('helpK'));
+  li.push(...t('help'));
   $('helpList').innerHTML = li.map(x => '<li>' + x + '</li>').join('');
 }
+
+/* switch language: every label with data-t, plus everything drawn by the game */
+function applyLang() {
+  const root = document.documentElement; root.lang = save.lang; root.setAttribute('translate', 'no');
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); });
+  document.querySelectorAll('[data-ta]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.ta)); });
+  document.querySelectorAll('.lang').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === save.lang));
+  const tb = $('testBadge'); if (tb) tb.textContent = t('testMode');
+  buildName(); refreshTitle(); updateHUD();
+  for (const id of ['setOv', 'pauseOv']) { const el = $(id).querySelector('.toggles'); if (el && el.innerHTML) toggles(el); }
+  if (activeOv === 'charOv') renderChars(); if (activeOv === 'worldOv') renderWorlds(); if (activeOv === 'helpOv') fillHelp(); if (activeOv === 'overOv') fillOver();
+}
+document.querySelectorAll('.lang').forEach(b => b.onclick = () => { save.lang = b.dataset.l; persist(); sfx('ui'); applyLang(); });
 
 /* buttons */
 $('classicBtn').onclick = () => startGame('classic');
@@ -2246,16 +2674,17 @@ $('arcadeBtn').onclick = () => startGame('arcade');
 $('charBtn').onclick = () => { initAudio(); sfx('ui'); renderChars(); openOv('charOv'); };
 $('overChars').onclick = () => { sfx('ui'); renderChars(); openOv('charOv'); };
 $('charClose').onclick = () => { sfx('ui'); closeOv(); };
-$('giftBtn').onclick = () => { initAudio(); if (save.gift === today() && !TEST) { sfx('bump'); toast('Next gift tomorrow'); return; } openGift(true); };
+$('giftBtn').onclick = () => { initAudio(); if (save.gift === today() && !TEST) { sfx('bump'); toast(t('nextGift')); return; } openGift(true); };
 $('bonusBtn').onclick = () => openGift(false);
 $('setBtn').onclick = () => { initAudio(); sfx('ui'); toggles($('setOv').querySelector('.toggles')); openOv('setOv'); };
 $('setDone').onclick = () => { sfx('ui'); closeOv(); };
 $('helpBtn').onclick = () => { sfx('ui'); fillHelp(); openOv('helpOv'); };
 $('helpDone').onclick = () => { sfx('ui'); closeOv(); };
+$('tutBtn').onclick = () => { sfx('ui'); closeAll(); startTutorial(state === 'title' ? 'classic' : 'classic'); };
 let resetArm = 0;
 $('resetBtn').onclick = () => {
-  if (Date.now() - resetArm > 2500) { resetArm = Date.now(); $('resetBtn').textContent = 'Tap again to reset'; setTimeout(() => { $('resetBtn').textContent = 'Reset best scores'; }, 2500); return; }
-  save.best = { classic: 0, arcade: 0 }; persist(); refreshTitle(); $('resetBtn').textContent = 'Scores reset!'; resetArm = 0;
+  if (Date.now() - resetArm > 2500) { resetArm = Date.now(); $('resetBtn').textContent = t('tapAgain'); setTimeout(() => { $('resetBtn').textContent = t('resetBest'); }, 2500); return; }
+  save.best = { classic: 0, arcade: 0 }; persist(); refreshTitle(); $('resetBtn').textContent = t('scoresReset'); resetArm = 0;
 };
 $('pauseBtn').onclick = () => { sfx('ui'); pause(); };
 $('resumeBtn').onclick = resume;
@@ -2344,16 +2773,16 @@ function loop(now) {
   if (state !== 'paused') { updatePlayer(dt); updateFx(dt); }
   updateCamera(dt);
   if (activeOv === 'giftOv' && MV) updateMachine(dt, now); else if (MV && activeOv !== 'giftOv') disposeMachine();
-  if ($('title').hidden) renderer.render(scene, camera);
+  if ($('title').hidden) { if (VOL.v && state !== 'paused') updateVolcano(dt); renderer.render(scene, camera); }
   else renderHero(now);
 }
 
 if (TEST) { // test mode: unlock every character, piece of gear and world
   save.owned = SKINS.map(x => x.id); save.gearOwned = GEAR.map(x => x.id); save.worlds = WORLDS.map(x => x.id);
   save.coins = Math.max(save.coins, 9999); save.gift = ''; persist();
-  const b = document.createElement('div'); b.id = 'testBadge'; b.textContent = 'TEST MODE'; document.body.appendChild(b);
+  const b = document.createElement('div'); b.id = 'testBadge'; b.textContent = t('testMode'); document.body.appendChild(b);
 }
-buildName(); applyWorld(); refreshTitle(); resetGame(); resize();
+applyLang(); applyWorld(); refreshTitle(); resetGame(); resize();
 requestAnimationFrame(loop);
 if (R1 || !TOUCH) setTimeout(() => $('classicBtn').focus({ preventScroll: true }), 300);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

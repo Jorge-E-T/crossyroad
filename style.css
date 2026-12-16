@@ -273,7 +273,7 @@ svg{width:22px;height:22px;fill:currentColor;flex:none}
 .stage{width:min(300px,78vw);height:330px}
 .r1 .stage{width:220px;height:150px;transform:none;margin:0}
 .r1 #worldName{font-size:12px;margin-bottom:-4px}
-.r1 #testBadge{font-size:8px;padding:2px 5px;top:3px}
+.r1 #testBadge{font-size:7px;padding:2px 4px;top:auto;bottom:2px;left:3px;transform:none;opacity:.85}
 .r1 #worldGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 .r1 .world{padding:4px;border-radius:10px;border-width:2px;gap:1px}.r1 .world img{max-width:64px}.r1 .world b{font-size:12px}.r1 .world small{display:none}.r1 .world .btn{font-size:11px;min-height:24px;padding:2px 4px}
 .r1 .t-menu .row .btn.sm{font-size:12px;padding:4px 6px}
@@ -293,3 +293,43 @@ svg{width:22px;height:22px;fill:currentColor;flex:none}
 [data-world=space] .cloud{display:none}
 [data-world=space] .sun{background:radial-gradient(circle at 35% 35%,#8fd0ff,#3a86ff 50%,#1d4fae);box-shadow:0 0 50px 10px rgba(90,170,255,.5)}
 [data-world=space] .h1{background:linear-gradient(#c9c9d4,#9a9aac)}[data-world=space] .h2{background:linear-gradient(#b4b4c2,#8a8a9e)}
+
+.langrow{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;max-width:300px;background:#dfeaf6;border-radius:14px;padding:6px 6px 6px 14px;font-size:18px}
+.langs{display:flex;gap:4px;background:#c9d8e8;border-radius:11px;padding:3px}
+.lang{min-height:38px;padding:4px 10px;border-radius:9px;font:600 15px Fredoka,system-ui;color:var(--ink)}
+.lang[aria-pressed=true]{background:#fff;box-shadow:0 2px 0 #a9bccd}
+.lang:focus-visible{outline:3px solid var(--blue)}
+.r1 .langrow{font-size:12px;padding:3px 3px 3px 10px;border-radius:10px}.r1 .lang{min-height:24px;font-size:11px;padding:2px 6px}
+
+/* ---------- tutorial ---------- */
+#tutUI{position:fixed;left:0;right:0;top:calc(96px + env(safe-area-inset-top));z-index:45;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 14px;pointer-events:none}
+#tutUI[hidden]{display:none}
+#tutT{margin:0;background:rgba(20,40,70,.82);color:#fff;font:22px/1.2 "Lilita One",system-ui;text-align:center;padding:12px 18px;border-radius:18px;max-width:min(520px,92vw);box-shadow:0 5px 0 rgba(0,0,0,.2);animation:pop .35s cubic-bezier(.2,1.5,.4,1)}
+#tutStep{color:#fff;font-size:14px;font-weight:700;text-shadow:0 2px 3px rgba(0,0,0,.5)}
+#tutSkip{pointer-events:auto;background:rgba(255,255,255,.85);color:var(--ink);border-radius:12px;padding:6px 18px;font-weight:700;min-height:36px;box-shadow:0 3px 0 rgba(0,0,0,.2)}
+#tutHand{position:fixed;left:50%;bottom:calc(16% + env(safe-area-inset-bottom));width:90px;height:110px;margin-left:-45px;z-index:44;pointer-events:none}
+#tutHand[hidden]{display:none}
+#tutHand .hand{position:absolute;left:18px;top:18px;width:60px;height:76px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35))}
+#tutHand .ring{position:absolute;left:12px;top:0;width:44px;height:44px;border-radius:50%;border:4px solid #fff;opacity:0}
+#tutHand .key{display:none}
+#tutHand.tap .hand{animation:tapH 1.2s ease-in-out infinite}#tutHand.tap .ring{animation:ringA 1.2s ease-out infinite}
+@keyframes tapH{0%,100%{transform:translateY(0)}40%{transform:translateY(-10px)}55%{transform:translateY(4px) scale(.94)}70%{transform:translateY(0)}}
+@keyframes ringA{50%{opacity:0;transform:scale(.4)}55%{opacity:.9;transform:scale(.5)}100%{opacity:0;transform:scale(1.5)}}
+#tutHand.side .hand{animation:sideH 2.4s ease-in-out infinite}
+@keyframes sideH{0%,100%{transform:translateX(0)}20%{transform:translateX(-80px)}30%{transform:translateX(-80px)}45%{transform:translateX(0)}65%{transform:translateX(80px)}75%{transform:translateX(80px)}}
+#tutHand.down .hand{animation:downH 1.6s ease-in-out infinite}
+@keyframes downH{0%,100%{transform:translateY(-30px);opacity:1}60%{transform:translateY(50px);opacity:1}80%{opacity:0}}
+#tutHand.keys .hand,#tutHand.keys .ring{display:none}
+#tutHand.keys .key{display:grid;place-items:center;position:absolute;left:15px;top:20px;width:60px;height:60px;border-radius:14px;background:#fff;color:var(--ink);font:34px "Lilita One";box-shadow:0 6px 0 #9fb3c8;animation:keyP 1s ease-in-out infinite}
+#tutHand.k0 .key::after{content:"↑"}#tutHand.k1 .key::after{content:"← →";font-size:24px}#tutHand.k2 .key::after{content:"↓"}
+#tutHand.k1 .key{width:90px;left:0}
+@keyframes keyP{50%{transform:translateY(5px);box-shadow:0 1px 0 #9fb3c8}}
+.r1 #tutUI{top:44px;gap:3px}.r1 #tutT{font-size:13px;padding:5px 8px;border-radius:10px}.r1 #tutStep{font-size:9px}.r1 #tutSkip{font-size:10px;padding:2px 10px;min-height:22px;border-radius:8px}
+.r1 #tutHand{transform:scale(.6);bottom:2px}
+/* rainforest start screen */
+[data-world=rainforest] #title{background:linear-gradient(#6fa79a,#a9d6c2 58%,#d8f0dc)}
+[data-world=rainforest] .h1{background:linear-gradient(#4fbf57,#2f8a3a)}[data-world=rainforest] .h2{background:linear-gradient(#45b04d,#24782e)}
+[data-world=rainforest] .sun{display:none}
+[data-world=rainforest] .sky::before{content:"";position:absolute;right:4%;bottom:30%;width:46%;max-width:240px;aspect-ratio:1.5;background:linear-gradient(#ff6a1f 0 6%,#5a4a44 6% 70%,#3f6b3a 70%);clip-path:polygon(36% 0,64% 0,100% 100%,0 100%);opacity:.85}
+[data-world=rainforest] .sky::after{content:"";position:absolute;inset:0;background-image:linear-gradient(100deg,transparent 47%,rgba(220,240,255,.7) 48%,transparent 50%);background-size:24px 46px;animation:rainfall .5s linear infinite;opacity:.8}
+@keyframes rainfall{to{background-position:-8px 46px}}

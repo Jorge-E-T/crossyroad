@@ -1,5 +1,5 @@
-// Offline support. When you upload an update, change the version below (hopper-v2 -> hopper-v2).
-const CACHE = 'hopper-v2';
+// Offline support. When you upload an update, change the version below (hopper-v3 -> hopper-v3).
+const CACHE = 'hopper-v3';
 const CORE = ['./', './index.html', './style.css', './script.js', './config.js', './music-data.js', './lib/three.min.js', './lib/midiplayer.js',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-192.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 self.addEventListener('install', e => {
