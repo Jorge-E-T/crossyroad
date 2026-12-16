@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "YOUR GAME NAME",
-  "short_name": "MY GAME",
+  "name": "CROSSY ROAD",
+  "short_name": "CROSSY ROAD",
   "description": "A 3D hopping game: cross roads, train tracks and rivers, collect coins and unlock characters.",
   "start_url": "./",
   "scope": "./",
