@@ -34,9 +34,11 @@ window.GAME_CONFIG = {
   // place to win coins (stops people from getting free coins by standing still).
   prizeRows: 3,
 
-  // ---- Cannery world -------------------------------------------------
-  // How many rows from the start to the EXIT (40 to 600).
+    // ---- Maze worlds ---------------------------------------------------
+  // How many rows from the start to the EXIT in each maze world (40 to 600).
   canneryRows: 150,
+  mansionRows: 150,
+  workshopRows: 150,
 
   // ---- Names ---------------------------------------------------------
   // Change any name on the right. Don't change the word on the left
@@ -164,6 +166,8 @@ window.GAME_CONFIG = {
     space       : "Outer Space",
     rainforest  : "Tropical Rainforest",
     cannery     : "Crossy Cannery",
+    mansion     : "Haunted Mansion",
+    workshop    : "Toy Workshop",
   },
 
   // ---- Spanish names (shown when the game is set to Español) -------
@@ -254,6 +258,8 @@ window.GAME_CONFIG = {
     space       : "Espacio Exterior",
     rainforest  : "Selva Tropical",
     cannery     : "Enlatadora Crossy",
+    mansion     : "Mansión Embrujada",
+    workshop    : "Taller de Juguetes",
     alligator   : "Caimán",
     yeti        : "Yeti",
     tiger       : "Tigre",

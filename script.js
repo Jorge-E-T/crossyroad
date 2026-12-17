@@ -127,9 +127,10 @@ const STR = {
       '<b>Speed Run</b>: reach the finish banner before the clock runs out. Change the time in Settings.',
       'Collect <b>coins</b> (plus 5 more every 25 rows) to unlock characters, gear and worlds. Tap <b>Gift</b> once a day for a free prize.',
       'Tap <b>World</b> to pick where you play. In <b>Outer Space</b>, stay out of craters and off launch pads when they flash.',
-      'In the <b>{can}</b>, find your way through the box maze to the green <b>EXIT</b>. Belts carry you sideways, <b>presses</b> slam shut after their lights flash, and the machine at the end shoots cans at you. There is no clock.',
+      '<b>Maze worlds</b> ({mazes}) have an end and no clock: find your way through the maze to the <b>EXIT</b> tiles. A new maze is made every game.',
+      'In the mazes, warning lights or flickering candles mean something is about to slam, chop or open on that tile, so wait for it. Conveyor belts carry you sideways. At the end, a machine fires at the spot you are standing on, so keep moving.',
       '<b>Multiplayer</b>: type a nickname and tap <b>Make a game</b>, then tell friends the 4-digit code so they can join (up to 6). Everyone plays the same course on their own screen.',
-      'In Multiplayer, most rows wins. In Speed Run, the first one across the finish wins. In the {can}, players who reach the EXIT win, and the one with the most coins comes first. 1st, 2nd and 3rd win coins if everyone reaches {n} rows.',
+      'In Multiplayer, most rows wins. In Speed Run, the first one across the finish wins. In the maze worlds, players who reach the EXIT win, and the one with the most coins comes first. 1st, 2nd and 3rd win coins if everyone reaches {n} rows.',
       'In Multiplayer, pausing does not stop the game, because the others keep playing.'],
   },
   es: {
@@ -175,9 +176,10 @@ const STR = {
       '<b>Contrarreloj</b>: llega a la meta antes de que se acabe el tiempo. Cambia el tiempo en Ajustes.',
       'Junta <b>monedas</b> (y 5 más cada 25 filas) para desbloquear personajes, accesorios y mundos. Toca <b>Regalo</b> una vez al día para un premio gratis.',
       'Toca <b>Mundo</b> para elegir dónde juegas. En el <b>Espacio Exterior</b>, no caigas en los cráteres y aléjate de las plataformas cuando parpadeen.',
-      'En la <b>{can}</b>, encuentra el camino por el laberinto de cajas hasta la <b>SALIDA</b> verde. Las bandas te llevan de lado, las <b>prensas</b> se cierran después de que parpadean sus luces y la máquina del final te dispara latas. No hay reloj.',
+      'Los <b>mundos laberinto</b> ({mazes}) tienen un final y no tienen reloj: encuentra el camino por el laberinto hasta las casillas de <b>SALIDA</b>. Cada partida tiene un laberinto nuevo.',
+      'En los laberintos, las luces de aviso o las velas que parpadean significan que algo está por cerrarse, cortar o abrirse en esa casilla, así que espera. Las bandas transportadoras te llevan de lado. Al final, una máquina dispara al lugar donde estás parado, así que no te quedes quieto.',
       '<b>Multijugador</b>: escribe un apodo y toca <b>Crear partida</b>, luego diles a tus amigos el código de 4 números para que se unan (hasta 6). Todos juegan el mismo recorrido en su propia pantalla.',
-      'En Multijugador gana quien avance más filas. En Contrarreloj gana el primero en cruzar la meta. En la {can}, ganan quienes lleguen a la SALIDA, y el que tenga más monedas queda primero. El 1.º, 2.º y 3.º ganan monedas si todos llegan a {n} filas.',
+      'En Multijugador gana quien avance más filas. En Contrarreloj gana el primero en cruzar la meta. En los mundos laberinto, ganan quienes lleguen a la SALIDA, y el que tenga más monedas queda primero. El 1.º, 2.º y 3.º ganan monedas si todos llegan a {n} filas.',
       'En Multijugador, pausar no detiene el juego, porque los demás siguen jugando.'],
   },
 };
@@ -195,13 +197,13 @@ const ES_NAMES = {
   chef: 'Gorro de Chef', gradcap: 'Birrete', santahat: 'Gorro de Santa', halo: 'Aureola', sombrero: 'Sombrero Mexicano', pilgrim: 'Sombrero de Peregrino',
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
-  rainforest: 'Selva Tropical', cannery: 'Enlatadora Crossy', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  rainforest: 'Selva Tropical', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
   clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
   nutcracker: 'Cascanueces', gummy: 'Osito de Goma', pinata: 'Piñata', meerkat: 'Suricata', riverboatmouse: 'Ratón Capitán', elf: 'Duende Navideño',
   spaceman: 'Astronauta', ronaldduck: 'Ronald Duck', chipmunk: 'Ardilla Listada', turtle: 'Tortuga', peacock: 'Pavo Real', windup: 'Llave de Cuerda', flowerpot: 'Sombrero Maceta',
 };
-const ES_DESC = { meadow: 'Carreteras, vías de tren y ríos con nenúfares', winter: 'Nieve, trenes árticos, quitanieves y bloques de hielo', desert: 'Cactus, camiones cisterna y largos trenes de carga', space: 'Buggies lunares, transbordadores, cráteres y cohetes', rainforest: 'Palmeras, jeeps, trenes de troncos, canoas y un volcán', cannery: 'Un laberinto de cajas con bandas transportadoras, prensas, montacargas y una máquina que dispara latas en la SALIDA' };
+const ES_DESC = { meadow: 'Carreteras, vías de tren y ríos con nenúfares', winter: 'Nieve, trenes árticos, quitanieves y bloques de hielo', desert: 'Cactus, camiones cisterna y largos trenes de carga', space: 'Buggies lunares, transbordadores, cráteres y cohetes', rainforest: 'Palmeras, jeeps, trenes de troncos, canoas y un volcán', cannery: 'Un laberinto de cajas con bandas transportadoras, prensas, montacargas y una máquina que dispara latas en la SALIDA', mansion: 'Un laberinto tenebroso de libreros con fantasmas, trampillas, armaduras con hachas y un órgano en la SALIDA', workshop: 'Un laberinto de bloques y regalos con soldaditos, trenes de juguete, mazos y una caja sorpresa en la SALIDA' };
 const isEs = () => save.lang === 'es';
 function t(k, ...a) { let s = (STR[save.lang] || STR.en)[k]; if (s === undefined) s = STR.en[k]; if (typeof s === 'string') a.forEach((v, i) => { s = s.replace('{' + i + '}', v); }); return s; }
 function label(id, en) { return isEs() ? ((CFG.namesEs && CFG.namesEs[id]) || ES_NAMES[id] || en) : ((CFG.names && CFG.names[id]) || en); }
@@ -280,6 +282,10 @@ const SONGS = {
     mel: ['4---3-2-', '0---1-2-', '3-4-5-3-', '4-------', '7---5-4-', '5---4-2-', '3-2-1-2-', '0-------'], drums: 'k-c-s-c-k-c-s-cc' },
   desert: { bpm: 104, root: 50, scale: PDOM, lead: 'square', vib: 1, bass: 'drone', arp: 0, chords: [0, 0, 1, 0, 6, 6, 1, 0],
     mel: ['0-1-2=1-', '0---4---', '5-4-2-1-', '0-------', '4-5-6=5-', '4-2-1---', '2-1-0-1-', '0-------'], drums: 't--e-t-et-e-t-e-' },
+  mansion: { bpm: 96, root: 45, scale: MIN, lead: 'triangle', bass: 'pulse', arp: 8, pad: 1, chords: [0, 5, 3, 4, 0, 5, 6, 4],
+    mel: ['0---2-3-', '4---3-2-', '0---7-6-', '4-------', '5---4-3-', '2---3-4-', '7-6-4-2-', '0-------'], drums: 'k---s---k-k-s---' },
+  workshop: { bpm: 132, root: 60, scale: MAJ, lead: 'square', bass: 'pump', arp: 8, chords: [0, 3, 4, 0, 5, 3, 1, 4],
+    mel: ['0-2-4-7-', '6-4-2---', '4-4-5-4-', '2---0---', '0-2-4-7-', '9-7-6-4-', '5-4-2-4-', '0-------'], drums: 'k-h-s-h-k-k-s-h-' },
   cannery: { bpm: 126, root: 50, scale: MIN, lead: 'square', bass: 'pump', arp: 8, chords: [0, 0, 5, 3, 0, 0, 6, 4],
     mel: ['0-0-4-0-', '7-6-4---', '0-0-4-0-', '3-4-2---', '5-5-4-5-', '7---6-4-', '0-2-3-4-', '7-------'], drums: 'k-hsk-h-k-hsk-hh' },
   space: { bpm: 116, root: 45, scale: MIN, lead: 'triangle', bass: 'pulse', arp: 16, pad: 1, chords: [0, 5, 2, 6, 0, 5, 2, 4],
@@ -356,7 +362,7 @@ function startMidi() {
 
 /* ================= three.js setup ================= */
 const Z = 2, U = 42, LW = U * Z, COLS = 17, MID = 8, HALF_U = U * COLS / 2, HALF = HALF_U * Z;
-const TOP = { grass: 3, road: 0, rail: 1, river: -3, crater: 3, rocket: 1, lava: -3, wall: 3, belt: 3, press: 3, exit: 3, backwall: 3 };
+const TOP = { grass: 3, road: 0, rail: 1, river: -3, crater: 3, rocket: 1, lava: -3, wall: 3, belt: 3, press: 3, trap: 3, exit: 3, backwall: 3 };
 const HOP_MS = 165, JUMP = 20, EAGLE_MS = 10000, WARN_MS = 1700, AHEAD = 22, BEHIND = 13;
 const colX = c => (c - MID) * LW;
 const colOf = x => clamp(Math.round(x / LW) + MID, 0, COLS - 1);
@@ -2032,7 +2038,7 @@ function PressUnit() { // side stamping press: it sits between two big blocks, a
     h.position.set(s * 31.5 * Z, 0, 14 * Z); p.add(h); heads.push(h);
   }
   for (let k = 0; k < 6; k++) { const st = box(p, 5, 38, 0.4, k % 2 ? 0x1d1d26 : 0xffc233, -13 + k * 5.2, 0, 0.2, { ns: 1 }); st.rotation.z = 0.5; st.scale.y = 0.95; } // hazard floor
-  p.userData.heads = heads; p.userData.lm = lm;
+  p.userData.lm = lm; p.userData.pose = v => heads.forEach((h, j) => { h.position.x = (j ? 1 : -1) * (10.5 + 21 * v) * Z; });
   return p;
 }
 function RollingCan() { // a giant can rolling sideways (boss area)
@@ -2046,11 +2052,12 @@ function RollingCan() { // a giant can rolling sideways (boss area)
 }
 let EXIT_TEX = null;
 function exitTex() {
-  if (EXIT_TEX) return EXIT_TEX;
+  const col = W.exitCss || '#18a84a'; EXIT_TEX = EXIT_TEX || {};
+  if (EXIT_TEX[col]) return EXIT_TEX[col];
   const c = document.createElement('canvas'); c.width = 128; c.height = 64; const x = c.getContext('2d');
-  x.fillStyle = '#18a84a'; x.fillRect(0, 0, 128, 64); x.strokeStyle = '#fff'; x.lineWidth = 5; x.strokeRect(4, 4, 120, 56);
+  x.fillStyle = col; x.fillRect(0, 0, 128, 64); x.strokeStyle = '#fff'; x.lineWidth = 5; x.strokeRect(4, 4, 120, 56);
   x.fillStyle = '#fff'; x.font = 'bold 34px Arial, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('EXIT', 64, 34);
-  return (EXIT_TEX = new THREE.CanvasTexture(c));
+  return (EXIT_TEX[col] = new THREE.CanvasTexture(c));
 }
 function CanCannon() { // the boss: a can-shooting machine
   const b = new THREE.Group();
@@ -2094,6 +2101,252 @@ function beltCanvas() {
   return (BELT_TEX = c);
 }
 
+/* ================= Haunted Mansion: models ================= */
+const BOOK_COLS = [0x8e2b2b, 0x2b4f8e, 0x2f7a3e, 0xb08a2a, 0x6a2f8e, 0x3a3d44];
+function MansionWall() { // bookcases, a grandfather clock or furniture under a dust sheet
+  const g = new THREE.Group(), k = rand();
+  if (k < 0.5) {
+    box(g, 40, 30, 46, 0x4a2e1a, 0, 4, 23); box(g, 36, 1, 42, 0x2a180c, 0, -11.2, 23, { ns: 1 });
+    for (const z of [8, 20, 32]) { box(g, 36, 24, 1.6, 0x5c3a22, 0, 2, z - 5, { ns: 1 }); let x = -16; while (x < 15) { const w = 2 + Math.floor(rand() * 3), h = 7 + Math.floor(rand() * 4); box(g, w, 18, h, BOOK_COLS[Math.floor(rand() * 6)], x + w / 2, -1, z - 4 + h / 2, { ns: 1 }); x += w + 0.4; } }
+    box(g, 42, 32, 3, 0x3a2312, 0, 4, 47.5);
+  } else if (k < 0.72) {
+    box(g, 22, 18, 52, 0x5c3a22, 0, 2, 26); box(g, 26, 22, 6, 0x3a2312, 0, 2, 53);
+    upright(cyl(7, 1, 16), 0xf3ead0, 0, -7.6, 40, g); box(g, 1, 1, 6, 0x1d1d26, 0, -8.3, 42, { ns: 1 }); box(g, 4, 1, 1, 0x1d1d26, 1.6, -8.3, 40, { ns: 1 });
+    box(g, 12, 1, 18, 0x2a180c, 0, -7.4, 18, { ns: 1 }); upright(cyl(3, 1, 10), 0xd9b23a, 0, -7.8, 13, g);
+    box(g, 40, 30, 4, 0x3a2312, 0, 4, 2);
+  } else {
+    box(g, 38, 34, 26, 0xe9e4d8, 0, 0, 13); box(g, 30, 28, 16, 0xf2eee4, 0, 2, 33); box(g, 18, 18, 8, 0xe9e4d8, 0, 3, 45);
+    for (const x of [-18, 0, 18]) box(g, 6, 35, 4, 0xdcd6c8, x, 0, 2, { ns: 1 });
+  }
+  return g;
+}
+function MansionThing(k) { // smaller furniture for decoration and cover
+  const g = new THREE.Group();
+  if (k === 0) { box(g, 26, 26, 16, 0xe9e4d8, 0, 0, 8); box(g, 22, 8, 18, 0xf2eee4, 0, 10, 25); }                                  // sheet-covered chair
+  else if (k === 1) { box(g, 24, 24, 3, 0x4a2e1a, 0, 0, 17); for (const x of [-9, 9]) for (const y of [-9, 9]) box(g, 3, 3, 16, 0x3a2312, x, y, 8); box(g, 3, 3, 12, 0xd9b23a, 0, 0, 24); for (const x of [-6, 0, 6]) { box(g, 2, 2, 6, 0xfff3c4, x, 0, 33); box(g, 1.6, 1.6, 2, 0xffb02e, x, 0, 37, { m: { emissive: 0xc06a00 }, ns: 1 }); } box(g, 14, 2, 2, 0xd9b23a, 0, 0, 30); }
+  else if (k === 2) { upright(cyl(9, 18, 10), 0x6b7280, 0, 0, 9, g); upright(cyl(11, 3, 10), 0x5a6270, 0, 0, 19, g); for (let i = 0; i < 4; i++) { const b = box(g, 1.5, 1.5, 14, 0x3a2a1a, (i - 1.5) * 4, (i % 2) * 3 - 1, 26); b.rotation.y = (i - 1.5) * 0.3; } } // urn with dead twigs
+  else { box(g, 30, 22, 16, 0x5c3a22, 0, 0, 8); box(g, 30.4, 22.4, 2, 0xd9b23a, 0, 0, 4, { ns: 1 }); box(g, 30.4, 22.4, 2, 0xd9b23a, 0, 0, 13, { ns: 1 }); box(g, 4, 1, 4, 0xd9b23a, 0, -11.4, 10, { ns: 1 }); } // trunk
+  return g;
+}
+function Ghost(o = {}) { // floats along a row and drifts right through you
+  const g = new THREE.Group(), m = { transparent: true, opacity: 0.78 };
+  const b = new THREE.Group(); g.add(b);
+  box(b, 20, 18, 20, 0xf7f7ff, 0, 0, 14, { m }); box(b, 16, 14, 8, 0xf7f7ff, 0, 0, 28, { m });
+  for (const x of [-7, 0, 7]) box(b, 5, 16, 5, 0xf7f7ff, x, 0, 2.5, { m });
+  box(b, 4, 1, 6, 0x1d1d26, 10.5, -4, 22, { ns: 1 }); box(b, 4, 1, 6, 0x1d1d26, 10.5, 4, 22, { ns: 1 }); box(b, 1, 5, 4, 0x1d1d26, 10.5, 0, 15, { ns: 1 });
+  box(b, 10, 4, 4, 0xf7f7ff, 8, -11, 18, { m }); box(b, 10, 4, 4, 0xf7f7ff, 8, 11, 18, { m });
+  g.userData.len = 24 * Z; g.userData.kind = 'ghost'; g.userData.bob = 6;
+  if (o.row) { for (const x of [-30, -60]) { const c = Ghost(); c.userData = {}; c.position.x = x * Z; g.add(c); } g.userData.len = 84 * Z; g.children.forEach(c => { c.position.x += 30 * Z; }); }
+  return g;
+}
+function TeaCart() {
+  const t = new THREE.Group();
+  box(t, 34, 20, 2, 0x5c3a22, 0, 0, 10); box(t, 34, 20, 2, 0x5c3a22, 0, 0, 22);
+  for (const x of [-15, 15]) for (const y of [-8, 8]) box(t, 2, 2, 20, 0xd9b23a, x, y, 14);
+  box(t, 2, 20, 2, 0xd9b23a, -18, 0, 28);
+  upright(cyl(5, 8, 12), 0xf2eee4, 4, 0, 27, t); box(t, 5, 2, 2, 0xf2eee4, 10, 0, 28); box(t, 3, 3, 2, 0xd9b23a, 4, 0, 32);
+  for (const x of [-8, -2]) { upright(cyl(2.4, 3, 10), 0xf2eee4, x, -4, 24.5, t); upright(cyl(2.4, 3, 10), 0xf2eee4, x, 4, 24.5, t); }
+  for (const x of [-13, 13]) for (const y of [-10, 10]) { const w = new THREE.Mesh(cyl(4, 2, 10), mat(0x2a180c)); w.position.set(x * Z, y * Z, 4 * Z); t.add(w); }
+  t.userData.len = 36 * Z; t.userData.kind = 'teacart';
+  return t;
+}
+function FlyingRug() {
+  const t = new THREE.Group();
+  box(t, 40, 26, 2, 0x9b1d3a, 0, 0, 0); box(t, 34, 20, 2.2, 0xd9b23a, 0, 0, 0, { ns: 1 }); box(t, 26, 12, 2.4, 0x5b2a6e, 0, 0, 0, { ns: 1 });
+  for (const x of [-21, 21]) for (let y = -11; y <= 11; y += 4) box(t, 3, 1.4, 1, 0xf2e2b0, x, y, 0, { ns: 1 });
+  box(t, 6, 6, 4, 0xd9b23a, 4, 0, 3); box(t, 2, 2, 12, 0xd9b23a, 4, 0, 10); for (const y of [-5, 0, 5]) { box(t, 2, 2, 5, 0xfff3c4, 4, y, 18); box(t, 1.6, 1.6, 2, 0xffb02e, 4, y, 21.5, { m: { emissive: 0xc06a00 }, ns: 1 }); } box(t, 2, 12, 2, 0xd9b23a, 4, 0, 15);
+  t.userData.len = 42 * Z; t.userData.kind = 'rug'; t.userData.bob = 9;
+  return t;
+}
+function ArmorUnit() { // two suits of armor on pedestals; their axes chop down onto the tile between them
+  const p = new THREE.Group(), pivots = [], lm = new THREE.MeshLambertMaterial({ color: 0x553300, emissive: 0 });
+  for (const s of [-1, 1]) {
+    const x = s * 42;
+    box(p, 34, 34, 10, 0x4a4f5a, x, 0, 5); box(p, 36, 36, 2, 0xd9b23a, x, 0, 10.5, { ns: 1 });
+    const S = 0xb9c0cc, D = 0x8a939f;
+    box(p, 7, 6, 12, D, x - 4, 0, 17); box(p, 7, 6, 12, D, x + 4, 0, 17);                     // legs
+    box(p, 18, 12, 16, S, x, 0, 31); box(p, 19, 13, 3, D, x, 0, 25, { ns: 1 });                 // body
+    box(p, 12, 12, 12, S, x, 0, 45); box(p, 12.4, 2, 2, 0x1d1d26, x, -6.2, 46, { ns: 1 });       // helmet + visor
+    box(p, 3, 3, 8, 0xc0202c, x, 0, 54);                                                         // plume
+    box(p, 4, 4, 14, S, x - s * 10, 0, 32);                                                      // arm
+    box(p, 4, 4, 3, 0, x + s * 6, -12, 13, { mat: lm, ns: 1 }); box(p, 2, 2, 5, 0xfff3c4, x + s * 6, -12, 9, { ns: 1 }); // candle
+    const pv = new THREE.Group(); pv.position.set((x - s * 10) * Z, 0, 34 * Z); p.add(pv);
+    box(pv, 32, 2.4, 2.4, 0x5c3a22, -s * 16, 0, 0);
+    const blade = box(pv, 6, 2, 14, 0xdfe5ee, -s * 31, 0, -4); box(pv, 3, 2.4, 3, 0x8a939f, -s * 30, 0, 2);
+    pivots.push([pv, s]);
+  }
+  for (let k = 0; k < 4; k++) box(p, 34, 7, 0.4, k % 2 ? 0x3a1f2f : 0x7a2a3a, 0, -14 + k * 9, 0.2, { ns: 1 }); // red rug under the axes
+  p.userData.lm = lm; p.userData.snd = 'bump';
+  p.userData.pose = v => pivots.forEach(([pv, s]) => { pv.rotation.y = lerp(-s * 0.78, s * 1.15, v); });
+  return p;
+}
+function TrapUnit() { // a trapdoor with two candles: they flicker, then the doors slide open
+  const p = new THREE.Group(), lm = new THREE.MeshLambertMaterial({ color: 0x553300, emissive: 0 }), doors = [];
+  box(p, 38, 36, 1, 0x2a180c, 0, 0, 0.2, { ns: 1 }); box(p, 34, 32, 1.2, 0x050308, 0, 0, 0.1, { ns: 1 });
+  for (const s of [-1, 1]) { const d = new THREE.Group(); box(d, 17, 32, 1.6, 0x6b4429, 0, 0, 0); box(d, 17.2, 2, 1.8, 0x3a2312, 0, -6, 0, { ns: 1 }); box(d, 17.2, 2, 1.8, 0x3a2312, 0, 6, 0, { ns: 1 }); d.position.set(s * 8.5 * Z, 0, 1 * Z); p.add(d); doors.push([d, s]); }
+  for (const [x, y] of [[-17, -17], [17, 17]]) { box(p, 3, 3, 8, 0xfff3c4, x, y, 4); box(p, 3, 3, 3, 0, x, y, 9.5, { mat: lm, ns: 1 }); }
+  p.userData.lm = lm; p.userData.snd = 'bump';
+  p.userData.T = { warn: 900, slam: 200, hold: 850, back: 300 };
+  p.userData.pose = v => doors.forEach(([d, s]) => { d.position.x = s * (8.5 + 17 * (1 - v)) * Z; });
+  return p;
+}
+function Bat() { // Mansion "too slow" grabber
+  const e = new THREE.Group();
+  box(e, 12, 12, 10, 0x2a2233, 0, 0, 0); box(e, 8, 8, 8, 0x2a2233, 0, 8, 4);
+  box(e, 2, 1, 2, 0xff3030, -2, 12.2, 5, { m: { emissive: 0xaa0000 }, ns: 1 }); box(e, 2, 1, 2, 0xff3030, 2, 12.2, 5, { m: { emissive: 0xaa0000 }, ns: 1 });
+  box(e, 2, 2, 4, 0x2a2233, -3, 8, 10); box(e, 2, 2, 4, 0x2a2233, 3, 8, 10);
+  const wl = new THREE.Group(), wr = new THREE.Group();
+  for (const [w, s] of [[wl, -1], [wr, 1]]) { box(w, 22, 10, 1.4, 0x3a2f48, s * 11, 0, 0); box(w, 22, 2, 2, 0x2a2233, s * 11, 5, 0.6); box(w, 8, 6, 1.4, 0x3a2f48, s * 20, -6, 0); e.add(w); }
+  wl.position.x = -5 * Z; wr.position.x = 5 * Z; e.userData.w = [wl, wr];
+  e.visible = false; return e;
+}
+function OrganBoss() { // the pipe organ fires musical notes
+  const b = new THREE.Group();
+  box(b, 96, 40, 22, 0x3a2312, 0, 0, 11); box(b, 98, 42, 3, 0xd9b23a, 0, 0, 2);
+  box(b, 70, 14, 4, 0xf2eee4, 0, -20, 24); for (let k = 0; k < 10; k++) box(b, 2.4, 8, 4.4, 0x1d1d26, -30 + k * 6.6, -21, 25, { ns: 1 });
+  const pipes = [];
+  for (let k = 0; k < 11; k++) { const h = 40 + 28 * Math.sin(k / 10 * PI); const p = upright(cyl(3.6, h, 12), 0xd9b23a, -40 + k * 8, 6, 22 + h / 2, b); pipes.push(p); box(b, 4, 1, 2, 0x1d1d26, -40 + k * 8, 2.3, 28, { ns: 1 }); }
+  box(b, 96, 10, 80, 0x4a2e1a, 0, 14, 40);
+  const eyes = new THREE.MeshLambertMaterial({ color: 0x331144, emissive: 0 });
+  for (const x of [-14, 14]) upright(cyl(6, 1, 14), 0, x, -0.6, 58, b, { mat: eyes, ns: 1 });
+  const tur = new THREE.Group(); tur.position.set(0, -14 * Z, 34 * Z); b.add(tur);
+  const horn = new THREE.Mesh(new THREE.CylinderGeometry(4 * Z, 9 * Z, 22 * Z, 14), mat(0xd9b23a)); horn.position.y = -11 * Z; tur.add(horn);
+  b.userData.tur = tur; b.userData.eyes = eyes; b.userData.eyeCol = 0xb04dff;
+  b.userData.anim = (t, on) => pipes.forEach((p, i) => { p.scale.z = 1 + (on ? 0.05 * Math.sin(t * 0.02 + i) : 0); });
+  return b;
+}
+function MusicNote() {
+  const g = new THREE.Group(), r = new THREE.Group(); g.add(r);
+  box(r, 9, 6, 6, 0x1d1d26, 0, 0, 0); box(r, 1.8, 1.8, 18, 0x1d1d26, 4, 0, 9); box(r, 6, 1.8, 3, 0x1d1d26, 7, 0, 16);
+  const glow = box(r, 11, 1, 8, 0xb04dff, 0, 3.4, 0, { m: { emissive: 0x6a1fb0, transparent: true, opacity: 0.5 }, ns: 1 });
+  return g;
+}
+function Pumpkin() {
+  const g = new THREE.Group(), r = new THREE.Group(); g.add(r);
+  const b = new THREE.Mesh(cyl(10, 18, 10), mat(0xf07a1a)); b.castShadow = true; r.add(b);
+  for (let k = 0; k < 5; k++) { const rib = new THREE.Mesh(cyl(10.3, 1.2, 10), mat(0xc85e0e)); rib.position.y = (-7 + k * 3.5) * Z; r.add(rib); }
+  const st = new THREE.Mesh(cyl(1.6, 4, 6), mat(0x3f6b2a)); st.position.y = 11 * Z; r.add(st);
+  r.position.z = 10 * Z; g.userData.roll = r; g.userData.len = 20 * Z; g.userData.kind = 'pumpkin';
+  return g;
+}
+
+/* ================= Toy Workshop: models ================= */
+const TOY_COLS = [0xe63946, 0x2b8ff0, 0x3ccf6e, 0xffc233, 0xff7a1f, 0x8e5cf7];
+function ToyWall() { // stacks of ABC blocks or a big wrapped present
+  const g = new THREE.Group(), pick = () => TOY_COLS[Math.floor(rand() * 6)];
+  if (rand() < 0.55) {
+    const lay = [[[-10, -10], [10, -10], [-10, 10], [10, 10]], [[0, -10], [0, 10]], [[0, 0]]];
+    lay.forEach((row, z) => row.forEach(([x, y]) => { if (z && rand() < 0.25) return; const c = pick(); box(g, 19, 19, 19, c, x + (rand() - 0.5) * 2, y + (rand() - 0.5) * 2, 10 + z * 19.5); box(g, 11, 1, 11, 0xffffff, x, y - 9.8, 10 + z * 19.5, { ns: 1 }); box(g, 6, 1.2, 6, pick(), x, y - 10, 10 + z * 19.5, { ns: 1 }); }));
+  } else {
+    const c = pick(), r = c === 0xffc233 ? 0xe63946 : 0xffc233, h = 30 + 4 * Math.floor(rand() * 4);
+    box(g, 38, 38, h, c, 0, 0, h / 2); box(g, 38.4, 6, h + 0.4, r, 0, 0, h / 2, { ns: 1 }); box(g, 6, 38.4, h + 0.4, r, 0, 0, h / 2, { ns: 1 });
+    const b1 = box(g, 12, 4, 8, r, -5, 0, h + 4); b1.rotation.y = 0.5; const b2 = box(g, 12, 4, 8, r, 5, 0, h + 4); b2.rotation.y = -0.5; box(g, 5, 5, 5, r, 0, 0, h + 3);
+  }
+  return g;
+}
+function ToyThing(k) {
+  const g = new THREE.Group(), c = TOY_COLS[Math.floor(rand() * 6)];
+  if (k === 0) { box(g, 20, 20, 16, c, 0, 0, 8); box(g, 20.4, 4, 16.4, 0xffffff, 0, 0, 8, { ns: 1 }); box(g, 4, 20.4, 16.4, 0xffffff, 0, 0, 8, { ns: 1 }); box(g, 8, 4, 5, 0xffffff, 0, 0, 18); }  // present
+  else if (k === 1) { box(g, 16, 16, 16, c, -6, 0, 8); box(g, 16, 16, 16, TOY_COLS[(TOY_COLS.indexOf(c) + 2) % 6], 8, 2, 8); box(g, 16, 16, 16, TOY_COLS[(TOY_COLS.indexOf(c) + 4) % 6], 1, 1, 24); } // blocks
+  else if (k === 2) { const s = new THREE.Mesh(new THREE.SphereGeometry(11 * Z, 14, 10), mat(c)); s.position.z = 11 * Z; s.castShadow = true; g.add(s); const band = new THREE.Mesh(cyl(11.2, 4, 14), mat(0xffffff)); band.position.z = 11 * Z; g.add(band); } // ball
+  else { upright(cyl(11, 14, 14), 0xe63946, 0, 0, 7, g); upright(cyl(11.3, 2, 14), 0xffc233, 0, 0, 1, g); upright(cyl(11.3, 2, 14), 0xffc233, 0, 0, 13, g); upright(cyl(10.6, 0.6, 14), 0xf2eee4, 0, 0, 14.3, g); const s1 = box(g, 1.2, 1.2, 18, 0xd9b23a, -3, 0, 20); s1.rotation.y = 0.6; const s2 = box(g, 1.2, 1.2, 18, 0xd9b23a, 3, 0, 20); s2.rotation.y = -0.6; } // drum
+  return g;
+}
+function ToySoldier(o = {}) { // a wind-up soldier; o.row = a marching line
+  const g = new THREE.Group(), keys = [];
+  const one = x => {
+    const s = new THREE.Group(); s.position.x = x * Z; g.add(s);
+    box(s, 4, 4, 9, 0x2b4f8e, 0, -2.5, 4.5); box(s, 4, 4, 9, 0x2b4f8e, 0, 2.5, 4.5); box(s, 5, 5, 2, 0x1d1d26, 1, -2.5, 1); box(s, 5, 5, 2, 0x1d1d26, 1, 2.5, 1);
+    box(s, 8, 11, 11, 0xd62828, 0, 0, 14); box(s, 8.4, 11.4, 2, 0xffffff, 0, 0, 10, { ns: 1 }); box(s, 1, 2, 8, 0xffc233, 4.2, 0, 15, { ns: 1 });
+    box(s, 3, 3, 10, 0xd62828, 0, -7, 14); box(s, 3, 3, 10, 0xd62828, 0, 7, 14);
+    box(s, 8, 8, 7, 0xf2c9a0, 0, 0, 23); box(s, 1, 1.6, 1.6, 0x1d1d26, 4.1, -2, 24, { ns: 1 }); box(s, 1, 1.6, 1.6, 0x1d1d26, 4.1, 2, 24, { ns: 1 }); box(s, 1, 3, 1.4, 0xe06060, 4.1, 0, 21.5, { ns: 1 });
+    box(s, 8, 8, 10, 0x1d1d26, 0, 0, 31.5); box(s, 2, 8.4, 2, 0xffc233, 4, 0, 28, { ns: 1 });
+    const k = new THREE.Group(); k.position.set(-5.5 * Z, 0, 15 * Z); box(k, 3, 1.4, 1.4, 0xd9b23a, -1.5, 0, 0); box(k, 1.4, 1.4, 8, 0xd9b23a, -3, 0, 0); box(k, 1.4, 8, 1.4, 0xd9b23a, -3, 0, 0); s.add(k); keys.push(k);
+  };
+  const n = o.row ? 4 : 1;
+  for (let i = 0; i < n; i++) one(-i * 20 + (n - 1) * 10);
+  g.userData.len = (n * 20 + 4) * Z; g.userData.kind = 'soldier'; g.userData.keys = keys; g.userData.bob = 0.5;
+  return g;
+}
+function RcCar() {
+  const t = new THREE.Group(), c = TOY_COLS[Math.floor(rand() * 6)];
+  box(t, 30, 18, 7, c, 0, 0, 9); box(t, 14, 15, 7, 0x1d1d26, -2, 0, 16); box(t, 8, 20, 2, c, -14, 0, 18); box(t, 2, 2, 6, 0x1d1d26, -14, 0, 15);
+  box(t, 1, 1, 18, 0x1d1d26, -8, 6, 25); box(t, 2, 2, 2, 0xe63946, -8, 6, 34, { m: { emissive: 0x880000 }, ns: 1 });
+  for (const x of [-10, 10]) for (const y of [-11, 11]) { const w = new THREE.Mesh(cyl(6, 5, 12), mat(0x1d1d26)); w.position.set(x * Z, y * Z, 6 * Z); t.add(w); const h = new THREE.Mesh(cyl(3, 5.4, 8), mat(0xc9ced6)); h.position.copy(w.position); t.add(h); }
+  t.userData.len = 34 * Z; t.userData.kind = 'rccar';
+  return t;
+}
+function ToyTruck() {
+  const t = new THREE.Group();
+  box(t, 16, 20, 16, 0xe63946, 18, 0, 14); box(t, 8, 18, 8, 0xbfe7ff, 22, 0, 18, { ns: 1 }); box(t, 46, 20, 4, 0x2b8ff0, 0, 0, 6);
+  const bed = box(t, 28, 22, 12, 0xffc233, -10, 0, 14); bed.rotation.y = 0.1;
+  for (const x of [-16, 0, 18]) for (const y of [-11, 11]) { const w = new THREE.Mesh(cyl(5.5, 4, 10), mat(0x1d1d26)); w.position.set(x * Z, y * Z, 5.5 * Z); t.add(w); }
+  t.userData.len = 50 * Z; t.userData.kind = 'toytruck';
+  return t;
+}
+function ToyTrain() { // wooden toy train for the play-track rows
+  const t = new THREE.Group();
+  box(t, 30, 22, 10, 0xe63946, 6, 0, 10); upright(cyl(8, 22, 12), 0xe63946, 12, 0, 18, t); box(t, 14, 22, 22, 0x2b8ff0, -6, 0, 22); box(t, 16, 24, 3, 0xffc233, -6, 0, 34.5);
+  box(t, 5, 5, 10, 0x1d1d26, 16, 0, 30); box(t, 7, 7, 3, 0xffc233, 16, 0, 36); box(t, 3, 10, 3, 0xffc233, 22, 0, 10);
+  for (const x of [-6, 4, 14]) for (const y of [-12, 12]) { const w = new THREE.Mesh(cyl(5, 3, 12), mat(0xffc233)); w.position.set(x * Z, y * Z, 5 * Z); t.add(w); }
+  let cx = -26;
+  for (let i = 0; i < 4; i++) {
+    const mid = cx - 14;
+    box(t, 4, 3, 3, 0x8a5a2e, cx + 1, 0, 8); box(t, 26, 22, 6, 0x2f7a3e, mid, 0, 8);
+    for (const [x, y, z] of [[-6, -5, 0], [6, 5, 0], [0, 0, 1]]) box(t, 9, 9, 9, TOY_COLS[(i + x + y + z * 2 + 30) % 6], mid + x, y, 15.5 + z * 9);
+    for (const x of [-8, 8]) for (const y of [-12, 12]) { const w = new THREE.Mesh(cyl(4.5, 3, 10), mat(0xe63946)); w.position.set((mid + x) * Z, y * Z, 4.5 * Z); t.add(w); }
+    cx -= 30;
+  }
+  t.userData.front = 30 * Z; t.userData.back = (cx + 2) * Z; t.userData.speed = 0.95;
+  return t;
+}
+function HammerUnit() { // a giant toy mallet between two block towers bonks the tile
+  const p = new THREE.Group(), lm = new THREE.MeshLambertMaterial({ color: 0x553300, emissive: 0 });
+  for (const s of [-1, 1]) { const x = s * 42; box(p, 34, 34, 20, s < 0 ? 0x2b8ff0 : 0x3ccf6e, x, 0, 10); box(p, 30, 30, 20, s < 0 ? 0xffc233 : 0xe63946, x, 0, 30); box(p, 26, 26, 16, s < 0 ? 0x3ccf6e : 0x2b8ff0, x, 0, 48); box(p, 6, 6, 4, 0, x, -10, 58, { mat: lm, ns: 1 }); }
+  box(p, 96, 6, 6, 0xffc233, 0, 0, 60);
+  const h = new THREE.Group(); p.add(h);
+  box(h, 4, 4, 28, 0xd9a066, 0, 0, 18); upright(cyl(13, 26, 16), 0xe63946, 0, 0, 0, h); upright(cyl(13.3, 3, 16), 0xffc233, 0, 0, -9, h); upright(cyl(13.3, 3, 16), 0xffc233, 0, 0, 9, h);
+  for (let k = 0; k < 4; k++) box(p, 34, 7, 0.4, k % 2 ? 0xffc233 : 0xe63946, 0, -14 + k * 9, 0.2, { ns: 1 });
+  p.userData.lm = lm; p.userData.snd = 'bump';
+  p.userData.pose = v => { h.position.z = (14 + 26 * v) * Z; };
+  return p;
+}
+function ToyCopter() { // Workshop "too slow" grabber: a toy helicopter with a claw
+  const e = Drone();
+  e.traverse(o => { if (o.isMesh && o.material && o.material.color) { const c = o.material.color.getHex(); if (c === 0x4a4f5a) o.material = mat(0xe63946); else if (c === 0xffc233) o.material = mat(0x2b8ff0); } });
+  return e;
+}
+function JackBox() { // jack-in-the-box boss: it bounces balls at you
+  const b = new THREE.Group(), sides = [0xe63946, 0x2b8ff0, 0x3ccf6e, 0xffc233];
+  box(b, 60, 60, 50, sides[0], 0, 0, 25); box(b, 60.4, 30, 25, sides[1], 0, -15, 12.5, { ns: 1 }); box(b, 30, 60.4, 25, sides[3], 15, 0, 37.5, { ns: 1 }); box(b, 30, 60.4, 25, sides[2], -15, 0, 12.5, { ns: 1 });
+  const lid = box(b, 62, 62, 4, 0xffc233, 0, 30, 52); lid.rotation.x = -1.1; lid.position.set(0, 46 * Z, 72 * Z);
+  const crank = new THREE.Group(); crank.position.set(31 * Z, 0, 28 * Z); box(crank, 3, 3, 16, 0xc9ced6, 2, 0, 6); box(crank, 6, 6, 6, 0xe63946, 2, 0, 14); b.add(crank);
+  const jack = new THREE.Group(); jack.position.set(0, 0, 52 * Z); b.add(jack);
+  const spring = []; for (let k = 0; k < 6; k++) { const r = new THREE.Mesh(cyl(7, 2, 12), mat(0xc9ced6)); r.rotation.x = PI / 2; r.position.z = (2 + k * 4) * Z; jack.add(r); spring.push(r); }
+  const head = new THREE.Group(); head.position.z = 30 * Z; jack.add(head);
+  box(head, 20, 20, 20, 0xf6d7b0, 0, 0, 0); box(head, 4, 1, 4, 0x1d1d26, -5, -10.2, 3, { ns: 1 }); box(head, 4, 1, 4, 0x1d1d26, 5, -10.2, 3, { ns: 1 }); box(head, 4, 2, 4, 0xe63946, 0, -10.6, -1, { ns: 1 }); box(head, 12, 1, 2, 0xe63946, 0, -10.2, -6, { ns: 1 });
+  const h1 = box(head, 10, 22, 12, 0x8e5cf7, -8, 0, 14); h1.rotation.y = 0.5; const h2 = box(head, 10, 22, 12, 0x3ccf6e, 8, 0, 14); h2.rotation.y = -0.5;
+  box(head, 4, 4, 4, 0xffc233, -14, 0, 19); box(head, 4, 4, 4, 0xffc233, 14, 0, 19);
+  const tur = new THREE.Group(); tur.position.set(0, -10 * Z, 56 * Z); b.add(tur);
+  b.userData.tur = tur;
+  b.userData.anim = (t, on) => { crank.rotation.x = t * 0.006; const k = on ? Math.abs(Math.sin(t * 0.008)) : 0.2; jack.scale.z = 0.7 + 0.5 * k; head.rotation.z = Math.sin(t * 0.004) * 0.3; };
+  return b;
+}
+function BouncyBall() {
+  const g = new THREE.Group(), c = TOY_COLS[Math.floor(Math.random() * 6)];
+  const s = new THREE.Mesh(new THREE.SphereGeometry(7 * Z, 12, 8), mat(c)); g.add(s);
+  const band = new THREE.Mesh(cyl(7.15, 3, 12), mat(0xffffff)); g.add(band);
+  g.userData.bounce = 1; return g;
+}
+function BeachBall() { // rolls sideways across the rows in front of the EXIT
+  const g = new THREE.Group(), r = new THREE.Group(); g.add(r);
+  const s = new THREE.Mesh(new THREE.SphereGeometry(11 * Z, 14, 10), mat(0xffffff)); s.castShadow = true; r.add(s);
+  [0xe63946, 0x2b8ff0, 0xffc233].forEach((c, i) => { const b = new THREE.Mesh(cyl(11.15, 4, 14), mat(c)); b.rotation.x = i * PI / 3; r.add(b); });
+  r.position.z = 11 * Z; g.userData.roll = r; g.userData.len = 22 * Z; g.userData.kind = 'ball';
+  return g;
+}
+function toyBeltItem() { const g = new THREE.Group(), c = TOY_COLS[Math.floor(rand() * 6)]; if (rand() < 0.5) box(g, 9, 9, 9, c, 0, 0, 4.5); else { const s = new THREE.Mesh(new THREE.SphereGeometry(5 * Z, 10, 8), mat(c)); s.position.z = 5 * Z; g.add(s); } return g; }
+
 const WORLDS = [
   ['meadow', 'Meadow', 'Roads, train tracks and lily pad rivers', 0],
   ['winter', 'Winter Wonderland', 'Snow, arctic trains, snow plows and ice chunks', 200],
@@ -2101,6 +2354,8 @@ const WORLDS = [
   ['space', 'Outer Space', 'Moon buggies, shuttles, craters and rockets', 500],
   ['rainforest', 'Tropical Rainforest', 'Palm trees, jeeps, log trains, canoes and a volcano', 400],
   ['cannery', 'Crossy Cannery', 'A box maze with conveyor belts, stamping presses, forklifts and a can-shooting machine at the EXIT', 100],
+  ['mansion', 'Haunted Mansion', 'A spooky maze of bookcases with ghosts, trapdoors, axe-swinging armor and a pipe organ at the EXIT', 100],
+  ['workshop', 'Toy Workshop', 'A maze of toy blocks and presents with marching soldiers, toy trains, mallets and a jack-in-the-box at the EXIT', 100],
 ].map(([id, name, desc, cost]) => ({ id, en: name, get name() { return label(this.id, this.en); }, de: desc, get desc() { return isEs() ? ES_DESC[this.id] || this.de : this.de; }, cost }));
 const THEME = {
   meadow: {
@@ -2136,10 +2391,29 @@ THEME.rainforest = {
 THEME.cannery = {
   sky: 0x4a5160, hemi: [0xf4f6fa, 0x6a707c, 0.7], sun: [0xfff6e6, 0.62], grass: [0xb7bcc5, 0xaeb3bc, 0x7d828c, 0x747983], dirt: [0x6b7079, 0x575b63],
   road: [0x585e6c, 0x4c5260], rail: [0x5a6270, 0x4c5462], sleeper: 0x3a3d44, flowers: [0xe63946, 0x2b8ff0, 0xffc233, 0x3ccf6e],
-  obstacle: k => Crate(k), car: () => rand() < 0.55 ? Forklift() : Agv(0), truck: () => Agv(1 + Math.floor(rand() * 2)), train: () => Agv(2), floater: null, claw: true, cannery: true,
+  obstacle: k => Crate(k), car: () => rand() < 0.55 ? Forklift() : Agv(0), truck: () => Agv(1 + Math.floor(rand() * 2)), train: () => Agv(2), floater: null, claw: true, cannery: true, maze: true,
   why: { eagle: ['GRABBED!', 'Too slow! The grabber drone got you'] },
 };
-const CAN_LEN = () => { const q = TEST && /[?&]canrows=(\d+)/.exec(location.search); return q ? +q[1] : clamp((CFG.canneryRows | 0) || 150, 40, 600); }; // rows from the start to the EXIT
+const MAZE_IDS = ['cannery', 'mansion', 'workshop'], isMaze = id => MAZE_IDS.includes(id);
+const CAN_LEN = id => { const q = TEST && /[?&]canrows=(\d+)/.exec(location.search); return q ? +q[1] : clamp((CFG[id + 'Rows'] | 0) || 150, 40, 600); }; // rows from the start to the EXIT // rows from the start to the EXIT
+THEME.mansion = {
+  sky: 0x1e1530, hemi: [0xc9b8ff, 0x2a1f3a, 0.62], sun: [0xe2d6ff, 0.5], grass: [0x6b4429, 0x63402a, 0x3e2717, 0x382313], dirt: [0x3e2717, 0x2a180c],
+  road: [0x5b2a6e, 0x4e245f], rail: [0x4a2e1a, 0x3e2717], sleeper: 0x2a180c, flowers: [0xfff3c4, 0x8a939f, 0x5b2a6e],
+  obstacle: k => MansionThing(k), car: () => rand() < 0.5 ? TeaCart() : rand() < 0.5 ? FlyingRug() : Ghost(), truck: () => Ghost({ row: true }), train: () => Ghost({ row: true }), floater: null,
+  maze: true, claw: true, batty: true, grabber: Bat, wall: MansionWall, press: ArmorUnit, pressKind: 'axe', roller: Pumpkin, boss: OrganBoss, shot: MusicNote, shotKind: 'note', glow: 0xd9b23a,
+  mix: { wall: 28, grass: 10, road: 22, trap: 15, press: 16 }, gapCol: 0x9b1d3a, exitCss: '#6a1fb0', exitGlow: [0x2a0a4a, 0x5a1aa0, 0x8a3ad8],
+  exitBlock: [0x4a2e1a, 0x3e2717, 0xd9b23a], back: [0x2a180c, 0x24140a, 0x3a2312, 0x2a180c],
+  why: { eagle: ['GOTCHA!', 'Too slow! A giant bat grabbed you'] },
+};
+THEME.workshop = {
+  sky: 0xf6d9b8, hemi: [0xfff6e6, 0x9a7a5a, 0.72], sun: [0xfff2dc, 0.6], grass: [0xd9a066, 0xcf975e, 0xa87445, 0x9c6b3f], dirt: [0xa87445, 0x8a5a2e],
+  road: [0x4d7fd1, 0x4573c2], rail: [0xb98a54, 0xa97c4a], sleeper: 0x7a5228, flowers: [0xe63946, 0x2b8ff0, 0xffc233, 0x3ccf6e, 0x8e5cf7],
+  obstacle: k => ToyThing(k), car: () => rand() < 0.5 ? RcCar() : rand() < 0.5 ? ToyTruck() : ToySoldier(), truck: () => ToySoldier({ row: true }), train: ToyTrain, floater: null,
+  maze: true, claw: true, grabber: ToyCopter, wall: ToyWall, press: HammerUnit, pressKind: 'hammer', roller: BeachBall, boss: JackBox, shot: BouncyBall, shotKind: 'ball', beltItem: toyBeltItem,
+  mix: { wall: 28, grass: 9, road: 18, rail: 8, belt: 9, press: 15 }, gapCol: 0x3ccf6e, exitCss: '#d62828', exitGlow: [0x5a0a0a, 0xa01a1a, 0xe03030],
+  exitBlock: [0x3ccf6e, 0x2b8ff0, 0xffc233], back: [0xa87445, 0x9c6b3f, 0xe9c9a0, 0xd9b48a],
+  why: { eagle: ['GOTCHA!', 'Too slow! A toy helicopter grabbed you'], train: ['CHOO CHOO!', 'Run over by a toy train'] },
+};
 let BOSS = null;
 let WID = 'meadow', W = THEME.meadow;
 
@@ -2173,7 +2447,8 @@ function canType(i) { // Cannery rows. A box wall is never next to another wall,
   if (i < 3) return 'grass';
   if (SPD && SPD.exit && i >= SPD.goal - 10) return ['grass', 'road', 'grass', 'road', 'road', 'grass', 'road', 'grass', 'road', 'grass'][i - (SPD.goal - 10)]; // boss area: rolling cans between open rows
   const p = lanes[i - 1] && lanes[i - 1].type, p2 = lanes[i - 2] && lanes[i - 2].type, block = p === 'wall' || p === 'press', block2 = p2 === 'wall' || p2 === 'press';
-  const w = [['wall', block ? 0 : block2 ? 16 : 28], ['grass', 9], ['road', 20], ['belt', p === 'belt' ? 4 : 13], ['press', i > 5 && !block ? (block2 ? 9 : 16) : 0]];
+  const mix = W.mix || { wall: 28, grass: 9, road: 20, belt: 13, press: 16 };
+  const w = Object.entries(mix).map(([k, v]) => [k, k === 'wall' ? (block ? 0 : block2 ? v * 0.57 : v) : k === 'press' ? (i > 5 && !block ? (block2 ? v * 0.56 : v) : 0) : k === 'grass' ? v : p === k ? v * 0.3 : v]);
   let s = w.reduce((a, b) => a + b[1], 0) * rand(), t = 'grass';
   for (const [k, v] of w) { if ((s -= v) < 0) { t = k; break; } }
   if (t === 'road' && p === 'road' && p2 === 'road') t = 'grass';
@@ -2209,7 +2484,7 @@ function obstacleKind() { const r = rand(); return r < 0.15 ? 3 : r < 0.45 ? 1 :
 function makeLane(i) {
   rnd = MPG ? mulberry(seedOf(MPG.seed, i + 5000)) : Math.random;
   const ex = SPD && SPD.exit;
-  const type = i < 0 && W.volcano && i >= -2 ? 'lava' : ex && i === SPD.goal ? 'exit' : ex && i > SPD.goal ? 'backwall' : i < 0 || TUT || (SPD && i >= SPD.goal) ? 'grass' : W.cannery ? canType(i) : pickType(i);
+  const type = i < 0 && W.volcano && i >= -2 ? 'lava' : ex && i === SPD.goal ? 'exit' : ex && i > SPD.goal ? 'backwall' : i < 0 || TUT || (SPD && i >= SPD.goal) ? 'grass' : W.maze ? canType(i) : pickType(i);
   const L = { i, type, top: TOP[type], g: new THREE.Group(), occ: new Set(), coins: new Map(), items: [], on: true };
   L.g.position.y = i * LW;
   const d = Math.min(Math.max(i, 0) / 120, 1), G = W.grass;
@@ -2222,7 +2497,7 @@ function makeLane(i) {
     else n = mode === 'arcade' ? 1 + Math.floor(rand() * 3) : 2 + Math.floor(rand() * (3 + 2 * d));
     if (TUT && i >= 0) allowed = c => c < MID - 3 || c > MID + 3;
     if (SPD && i >= SPD.goal) { n = i === SPD.goal ? 0 : 3; allowed = c => Math.abs(c - MID) > 4; }
-    if (W.cannery && i >= 0 && !TUT) {
+    if (W.maze && i >= 0 && !TUT) {
       n = 0; // open factory floor: nothing in the way
       if (SPD && SPD.exit && i >= SPD.goal - 9 && i <= SPD.goal - 2) { n = 3 + Math.floor(rand() * 2); allowed = c => c > 0 && c < COLS - 1; } // crates to hide behind (rows are never closed off)
       if (type === 'wall') { // a row of stacked boxes with 1 to 3 gaps; gaps tend to be far from the last wall's gaps so you zig-zag
@@ -2235,8 +2510,8 @@ function makeLane(i) {
         }
         if (!gaps.size) gaps.add(MID);
         L.gaps = gaps;
-        for (let c = 0; c < COLS; c++) if (!gaps.has(c)) { L.occ.add(c); const o = WallCrate(); o.position.set(colX(c), 0, L.top * Z); L.g.add(o); }
-        for (const c of gaps) box(L.g, 30, 30, 0.4, 0xffc233, colX(c) / Z, 0, L.top + 0.2, { ns: 1, m: { transparent: true, opacity: 0.35 } });
+        for (let c = 0; c < COLS; c++) if (!gaps.has(c)) { L.occ.add(c); const o = (W.wall || WallCrate)(); o.position.set(colX(c), 0, L.top * Z); L.g.add(o); }
+        for (const c of gaps) box(L.g, 30, 30, 0.4, W.gapCol || 0xffc233, colX(c) / Z, 0, L.top + 0.2, { ns: 1, m: { transparent: true, opacity: 0.35 } });
       }
     }
     if (type === 'crater') { // space: holes you can fall into
@@ -2264,9 +2539,9 @@ function makeLane(i) {
     L.dir = rand() < 0.5 ? 1 : -1;
     const truck = rand() < 0.3, n = truck ? 2 : 2 + (rand() < 0.4 + 0.3 * d ? 1 : 0);
     L.speed = (truck ? 0.09 : 0.11 + rand() * 0.09) * (1 + 0.7 * d);
-    const bossRow = W.cannery && SPD && SPD.exit && i >= SPD.goal - 10;
+    const bossRow = W.maze && SPD && SPD.exit && i >= SPD.goal - 10;
     if (bossRow) L.speed = 0.13 + rand() * 0.06;
-    const proto = bossRow ? RollingCan : truck ? W.truck : W.car, items = [];
+    const proto = bossRow ? (W.roller || RollingCan) : truck ? W.truck : W.car, items = [];
     for (let k = 0; k < n; k++) { const v = proto(); if (L.dir < 0) v.rotation.z = PI; items.push(v); L.g.add(v); }
     L.wrap = (HALF_U + 160) * Z + items[0].userData.len / 2;
     const span = 2 * L.wrap / n, off = rand() * span;
@@ -2324,7 +2599,7 @@ function makeLane(i) {
     for (const y of [-1, 1]) { box(L.g, HALF_U * 2 + 1640, 3, 3, 0xffc233, 0, y * (U / 2 - 2.5), L.top + 1.5, { rs: 1 }); for (let x = -740; x <= 740; x += 60) box(L.g, 4, 4, 6, 0x3a3d44, x, y * (U / 2 - 2.5), L.top - 1, { ns: 1 }); }
     L.dir = rand() < 0.5 ? 1 : -1; L.speed = (0.035 + rand() * 0.03) * (1 + 0.3 * d);
     tex.repeat.x = L.dir > 0 ? 24 : -24;
-    for (let k = 0; k < 7; k++) { const m = canMesh(5, 10, CAN_COLS[Math.floor(rand() * 6)]); m.position.set((rand() - 0.5) * 1600, (rand() - 0.5) * 18 * Z, (L.top + 0.4) * Z); L.g.add(m); L.items.push(m); }
+    for (let k = 0; k < 7; k++) { const m = W.beltItem ? W.beltItem() : canMesh(5, 10, CAN_COLS[Math.floor(rand() * 6)]); m.position.set((rand() - 0.5) * 1600, (rand() - 0.5) * 18 * Z, (L.top + 0.4) * Z); L.g.add(m); L.items.push(m); }
     addCoin(L);
   } else if (type === 'press') { // a wall of machines; the only ways through are stamping presses you have to time
     ground(L, 0x9aa0aa, 0x7d828c);
@@ -2338,35 +2613,48 @@ function makeLane(i) {
     }
     if (!cols.length) cols.push(MID);
     L.gaps = new Set(cols);
+    L.kill = W.pressKind || 'stamp';
     const housing = new Set(); cols.forEach(c => { housing.add(c - 1); housing.add(c + 1); });
     for (let c = 0; c < COLS; c++) {
       if (L.gaps.has(c)) continue;
       L.occ.add(c);
-      if (!housing.has(c)) { box(L.g, 42, 38, 30, c % 2 ? 0x646c7a : 0x5a6270, colX(c) / Z, 0, L.top + 15); box(L.g, 42.4, 38.4, 4, 0xffc233, colX(c) / Z, 0, L.top + 3); box(L.g, 16, 1, 8, 0x2a2c33, colX(c) / Z, -19.2, L.top + 18, { ns: 1 }); }
+      if (!housing.has(c)) { if (W.wall) { const o = W.wall(); o.position.set(colX(c), 0, L.top * Z); L.g.add(o); } else { box(L.g, 42, 38, 30, c % 2 ? 0x646c7a : 0x5a6270, colX(c) / Z, 0, L.top + 15); box(L.g, 42.4, 38.4, 4, 0xffc233, colX(c) / Z, 0, L.top + 3); box(L.g, 16, 1, 8, 0x2a2c33, colX(c) / Z, -19.2, L.top + 18, { ns: 1 }); } }
     }
     for (const c of cols) {
-      const u = PressUnit(); u.position.set(colX(c), 0, L.top * Z); L.g.add(u);
+      const u = (W.press || PressUnit)(); u.position.set(colX(c), 0, L.top * Z); L.g.add(u);
       const prng = MPG ? mulberry(seedOf(MPG.seed, i, c, 11)) : Math.random;
       L.pads.push({ c, u, rng: prng, t: 600 + prng() * 4000, bt: 0 });
     }
+  } else if (type === 'trap') { // an open row with trapdoors: the candles flicker, then the doors open under you
+    ground(L, i & 1 ? G[0] : G[1], i & 1 ? G[2] : G[3]);
+    L.pads = []; L.kill = 'trap';
+    for (let c = 0; c < COLS; c++) {
+      if (rand() > 0.45) continue;
+      const u = TrapUnit(); u.position.set(colX(c), 0, L.top * Z); L.g.add(u);
+      const prng = MPG ? mulberry(seedOf(MPG.seed, i, c, 13)) : Math.random;
+      L.pads.push({ c, u, rng: prng, t: 500 + prng() * 4500, bt: 0 });
+    }
+    addCoin(L);
   } else if (type === 'exit') { // the end: machines all along the row, and a doorway of green EXIT tiles
     ground(L, 0x8d929b, 0x747983);
     const st = rand() < 0.5 ? 1 + Math.floor(rand() * 3) : COLS - 4 - Math.floor(rand() * 3);
     L.exits = new Set([st, st + 1, st + 2]);
     for (let c = 0; c < COLS; c++) {
-      if (L.exits.has(c)) { const tl = new THREE.Mesh(new THREE.PlaneGeometry(36 * Z, 30 * Z), new THREE.MeshLambertMaterial({ map: exitTex(), emissive: 0x0a4a20 })); tl.position.set(colX(c), 0, (L.top + 0.3) * Z); L.g.add(tl); continue; }
+      if (L.exits.has(c)) { const tl = new THREE.Mesh(new THREE.PlaneGeometry(36 * Z, 30 * Z), new THREE.MeshLambertMaterial({ map: exitTex(), emissive: W.exitGlow ? W.exitGlow[0] : 0x0a4a20 })); tl.position.set(colX(c), 0, (L.top + 0.3) * Z); L.g.add(tl); continue; }
       L.occ.add(c);
-      box(L.g, 42, 36, 34, c % 2 ? 0x5a6270 : 0x646c7a, colX(c) / Z, 0, L.top + 17); box(L.g, 42.4, 36.4, 4, 0xffc233, colX(c) / Z, 0, L.top + 3);
+      const eb = W.exitBlock || [0x5a6270, 0x646c7a, 0xffc233];
+      box(L.g, 42, 36, 34, c % 2 ? eb[0] : eb[1], colX(c) / Z, 0, L.top + 17); box(L.g, 42.4, 36.4, 4, eb[2], colX(c) / Z, 0, L.top + 3);
       box(L.g, 14, 1, 8, 0x1d1d26, colX(c) / Z, -18.2, L.top + 22, { ns: 1 }); box(L.g, 4, 1.2, 4, c % 3 ? 0x3ccf6e : 0xff2a2a, colX(c) / Z + 4, -18.4, L.top + 22, { ns: 1, m: { emissive: c % 3 ? 0x0a5a20 : 0x5a0000 } });
     }
     const mx = colX(st + 1) / Z;
     for (const x of [mx - 60, mx + 60]) box(L.g, 4, 4, 50, 0x2a2c33, x, 6, L.top + 25);
-    const sign = new THREE.Mesh(new THREE.PlaneGeometry(100 * Z, 34 * Z), new THREE.MeshLambertMaterial({ map: exitTex(), emissive: 0x16803a, side: THREE.DoubleSide }));
+    const sign = new THREE.Mesh(new THREE.PlaneGeometry(100 * Z, 34 * Z), new THREE.MeshLambertMaterial({ map: exitTex(), emissive: W.exitGlow ? W.exitGlow[1] : 0x16803a, side: THREE.DoubleSide }));
     sign.rotation.x = PI / 2; sign.position.set(mx * Z, 6 * Z, (L.top + 64) * Z); L.g.add(sign); L.sign = sign;
     for (const x of [mx - 60, mx + 60]) box(L.g, 6, 6, 4, 0x3ccf6e, x, 6, L.top + 52, { m: { emissive: 0x16803a }, ns: 1 });
   } else if (type === 'backwall') { // the boss's floor, then the factory wall behind it
-    ground(L, 0x5a5f6a, 0x4c5260);
-    if (i >= SPD.goal + 4) { box(L.g, HALF_U * 2 + 200, 30, 70, 0x6b7280, 0, 4, L.top + 35); for (let x = -HALF_U; x <= HALF_U; x += 84) box(L.g, 8, 31, 70, 0x5a6270, x, 4, L.top + 35, { ns: 1 }); }
+    const bw = W.back || [0x5a5f6a, 0x4c5260, 0x6b7280, 0x5a6270];
+    ground(L, bw[0], bw[1]);
+    if (i >= SPD.goal + 4) { box(L.g, HALF_U * 2 + 200, 30, 70, bw[2], 0, 4, L.top + 35); for (let x = -HALF_U; x <= HALF_U; x += 84) box(L.g, 8, 31, 70, bw[3], x, 4, L.top + 35, { ns: 1 }); }
     else for (let x = -HALF_U + 20; x <= HALF_U; x += 70) box(L.g, 30, 4, 0.4, 0xffc233, x, 0, L.top + 0.2, { ns: 1 });
   } else { // river
     const tex = new THREE.CanvasTexture(waterCanvas(W.water));
@@ -2405,7 +2693,7 @@ function applyWorld() {
   sun.color.setHex(W.sun[0]); sun.intensity = W.sun[1];
   setParticles(W.particles);
   if (eagle) scene.remove(eagle);
-  eagle = W.ufo ? Ufo() : W.claw ? Drone() : Eagle(); scene.add(eagle);
+  eagle = W.ufo ? Ufo() : W.grabber ? W.grabber() : W.claw ? Drone() : Eagle(); scene.add(eagle);
   document.documentElement.dataset.world = WID;
 }
 let eagle = null;
@@ -2428,7 +2716,7 @@ function resetGame() {
   if (W.base) { VOL.v = SpaceStation(); VOL.v.scale.setScalar(1.3); VOL.v.position.set(2.5 * LW, -6.2 * LW, TOP.grass * Z); scene.add(VOL.v); }
   if (W.volcano) { VOL.v = Volcano(); VOL.v.scale.setScalar(1.5); VOL.v.position.set(2.5 * LW, -6.2 * LW, TOP.grass * Z); scene.add(VOL.v); VOL.next = gt + 2500; }
   if (BOSS) { scene.remove(BOSS.m); for (const sh of BOSS.shots) { scene.remove(sh.m); if (sh.mk) scene.remove(sh.mk); } BOSS = null; }
-  if (SPD && SPD.exit) { BOSS = { m: CanCannon(), next: 0, shots: [] }; BOSS.m.position.set(0, (SPD.goal + 2.2) * LW, TOP.backwall * Z); BOSS.m.scale.setScalar(1.35); scene.add(BOSS.m); }
+  if (SPD && SPD.exit) { BOSS = { m: (W.boss || CanCannon)(), next: 0, shots: [] }; BOSS.m.position.set(0, (SPD.goal + 2.2) * LW, TOP.backwall * Z); BOSS.m.scale.setScalar(1.35); scene.add(BOSS.m); }
   ensureLanes();
   Object.assign(P, { lane: 0, col: MID, x: 0, y: 0, z: TOP.grass * Z, face: 0, faceT: 0, hop: null, pad: null, landT: -1e9 });
   setCharacter();
@@ -2443,11 +2731,11 @@ function startGame(m) {
   if (!save.tutDone && !TUT && !MPG) { startTutorial(m); return; }
   initAudio(); sfx('start');
   const secs = MPG ? MPG.secs : save.speedSecs;
-  const can = (MPG ? MPG.world : save.world) === 'cannery';
+  const wid = MPG ? MPG.world : save.world, can = isMaze(wid);
   if (can && m === 'arcade') m = 'classic'; // a maze needs sideways moves
   mode = m;
   SPD = m === 'speed' ? { secs, goal: speedGoal(secs), start: 3000, go: false, cd: 0, tick: 0 } : null;
-  if (can) SPD = { secs: m === 'speed' ? secs : 0, clock: m === 'speed', exit: true, goal: CAN_LEN(), start: m === 'speed' || MPG ? 3000 : 0, go: !(m === 'speed' || MPG), cd: 0, tick: 0 };
+  if (can) SPD = { secs: m === 'speed' ? secs : 0, clock: m === 'speed', exit: true, goal: CAN_LEN(wid), start: m === 'speed' || MPG ? 3000 : 0, go: !(m === 'speed' || MPG), cd: 0, tick: 0 };
   const gq = TEST && /[?&]goal=(\d+)/.exec(location.search); if (SPD && gq) SPD.goal = +gq[1]; // test only: short course
   applyWorld(); resetGame();
   $('timer').hidden = !SPD || SPD.clock === false;
@@ -2594,7 +2882,7 @@ function land() {
     P.pad = best; P.padOff = clamp(P.x - best.position.x, -7 * Z, 7 * Z); sfx('pad');
   } else { P.col = h.tcol; if (L.holes && L.holes.has(P.col)) { die('crater'); if (state !== 'play') return; } }
   if (SPD && !SPD.done && P.lane >= SPD.goal) { score = Math.max(score, P.lane); $('score').textContent = score; speedFinish(); return; }
-  if (h.dir === 'up' || h.dir === 'down' || W.cannery) { laneEnter = gt; setDanger(false); warnShown = false; } // in the Cannery maze, sideways moves count as moving too
+  if (h.dir === 'up' || h.dir === 'down' || W.maze) { laneEnter = gt; setDanger(false); warnShown = false; } // in the Cannery maze, sideways moves count as moving too
   if (MPG) mpSend({ l: P.lane, x: Math.round(P.x), sc: Math.max(score, P.lane) });
   if (P.lane > score) {
     score = P.lane;
@@ -2725,21 +3013,28 @@ const WHY = {
   car: ['SPLAT!', 'A car got you'], truck: ['SPLAT!', 'Flattened by a truck'], train: ['CHOO CHOO!', 'Hit by a train'],
   drown: ['SPLASH!', 'You fell in the river'], swept: ['WHOOSH!', 'The lily pad carried you away'], eagle: ['SNATCHED!', 'Too slow! The eagle got you'],
   crater: ['THUD!', 'You fell into a crater'], rocket: ['BLAST OFF!', 'A rocket launched right under you'], beaten: ['BEATEN!', 'Your friend crossed the finish first'], bus: ['SPLAT!', 'The wheels on the bus ran over you'],
+  ghost: ['BOO!', 'A ghost spooked you'], teacart: ['CRASH!', 'The runaway tea cart got you'], rug: ['WHOOSH!', 'A flying rug knocked you over'], axe: ['CHOP!', 'A suit of armor got you'], trap: ['AAAH!', 'You fell through a trapdoor'], note: ['BWAAA!', 'Hit by a musical note'], pumpkin: ['SPLAT!', 'Squashed by a rolling pumpkin'],
+  soldier: ['MARCH!', 'Trampled by toy soldiers'], rccar: ['ZOOM!', 'An RC car ran into you'], toytruck: ['BEEP!', 'A toy truck ran you over'], hammer: ['BONK!', 'Bonked by a toy mallet'], ball: ['BOING!', 'Bopped by a bouncy ball'],
   forklift: ['SPLAT!', 'A forklift got you'], agv: ['BONK!', 'A robot cart ran into you'], stamp: ['STAMPED!', 'Flattened by a stamping press'], belt: ['WHOOSH!', 'The conveyor belt carried you away'], canned: ['CLONK!', 'Hit by a flying can'],
 };
 const WHY_ES = {
   car: ['¡PLAF!', 'Te atropelló un coche'], truck: ['¡PLAF!', 'Te aplastó un camión'], train: ['¡CHUU CHUU!', 'Te arrolló un tren'],
   drown: ['¡SPLASH!', 'Te caíste al río'], swept: ['¡FIUU!', 'El nenúfar te llevó lejos'], eagle: ['¡ATRAPADO!', '¡Muy lento! El águila te atrapó'],
   crater: ['¡PUM!', 'Te caíste en un cráter'], rocket: ['¡DESPEGUE!', 'Un cohete despegó justo debajo de ti'], beaten: ['¡TE GANARON!', 'Tu amigo cruzó la meta primero'], bus: ['¡PLAF!', 'Las ruedas del autobús te pasaron por encima'],
+  ghost: ['¡BU!', 'Un fantasma te asustó'], teacart: ['¡CRASH!', 'El carrito de té desbocado te atropelló'], rug: ['¡FIUU!', 'Una alfombra voladora te derribó'], axe: ['¡ZAS!', 'Una armadura te alcanzó'], trap: ['¡AAAH!', 'Caíste por una trampilla'], note: ['¡BWAAA!', 'Te golpeó una nota musical'], pumpkin: ['¡PLAF!', 'Te aplastó una calabaza rodante'],
+  soldier: ['¡MARCHEN!', 'Te pisotearon los soldaditos'], rccar: ['¡ZUM!', 'Un carrito a control remoto chocó contigo'], toytruck: ['¡BIP!', 'Un camión de juguete te atropelló'], hammer: ['¡BONK!', 'Te golpeó un mazo de juguete'], ball: ['¡BOING!', 'Te golpeó una pelota saltarina'],
   forklift: ['¡PLAF!', 'Te atropelló un montacargas'], agv: ['¡BONK!', 'Un carrito robot chocó contigo'], stamp: ['¡PRENSADO!', 'Te aplastó una prensa'], belt: ['¡FIUU!', 'La banda transportadora te llevó lejos'], canned: ['¡CLONK!', 'Te golpeó una lata voladora'],
 };
 const WORLD_WHY_ES = {
   winter: { truck: ['¡PLAF!', 'Te arrolló una quitanieves'], drown: ['¡SPLASH!', 'Te caíste al agua helada'], swept: ['¡FIUU!', 'El bloque de hielo te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló el Expreso Copo de Nieve'] },
   desert: { truck: ['¡PLAF!', 'Te aplastó un camión cisterna'], swept: ['¡FIUU!', 'El tronco te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló un tren de carga'] },
   cannery: { eagle: ['¡ATRAPADO!', '¡Muy lento! El dron con garra te atrapó'] },
+  mansion: { eagle: ['¡TE ATRAPÉ!', '¡Muy lento! Un murciélago gigante te atrapó'] },
+  workshop: { eagle: ['¡TE ATRAPÉ!', '¡Muy lento! Un helicóptero de juguete te atrapó'], train: ['¡CHUU CHUU!', 'Te arrolló un tren de juguete'] },
   rainforest: { car: ['¡PLAF!', 'Te atropelló un jeep'], truck: ['¡PLAF!', 'Te aplastó una camioneta 4x4'], train: ['¡CHUU CHUU!', 'Te arrolló el tren de la selva'], swept: ['¡FIUU!', 'La canoa te llevó lejos'] },
   space: { car: ['¡PLAF!', 'Te atropelló un buggy lunar'], truck: ['¡PLAF!', 'Te aplastó un rover lunar'], train: ['¡ZUUM!', 'Te golpeó un transbordador espacial'], eagle: ['¡ABDUCIDO!', '¡Muy lento! Un OVNI te llevó'] },
 };
+const SPLAT_KINDS = new Set(['car', 'truck', 'bus', 'forklift', 'agv', 'canned', 'ghost', 'teacart', 'rug', 'axe', 'note', 'pumpkin', 'soldier', 'rccar', 'toytruck', 'hammer', 'ball']);
 const why = k => isEs() ? ((WORLD_WHY_ES[WID] && WORLD_WHY_ES[WID][k]) || WHY_ES[k] || WHY_ES.car) : ((W.why && W.why[k]) || WHY[k] || WHY.car);
 function die(kind, o = {}) {
   if (state !== 'play') return;
@@ -2749,11 +3044,11 @@ function die(kind, o = {}) {
   P.hop = null; queued = null; setDanger(false); $('trainBanner').classList.remove('on');
   stopMusic(); persist();
   const col = skinById(save.skin).col;
-  if (kind === 'car' || kind === 'truck' || kind === 'bus' || kind === 'train' || kind === 'forklift' || kind === 'agv' || kind === 'canned' || kind === 'stamp') {
+  if (SPLAT_KINDS.has(kind) || kind === 'train' || kind === 'stamp') {
     sfx('splat'); vib([40, 30, 100]);
     for (let i = 0; i < 16; i++) particle(P.x, P.y, P.z + 20, i % 3 ? col : 0xff5d7a, 0.35, 0.5, 900, 0.7);
     if (kind === 'train') { death.vx = o.dir * 1.2; death.vz = 0.9; sfx('horn'); }
-  } else if (kind === 'drown' || kind === 'swept' || kind === 'belt') {
+  } else if (kind === 'drown' || kind === 'swept' || kind === 'belt' || kind === 'trap') {
     sfx('splash'); vib([30, 40, 30]);
     for (let i = 0; i < 18; i++) particle(P.x, P.y, P.z + 4, i % 2 ? 0xffffff : 0x8fd8ff, 0.25, 0.6, 800, 0.8);
   } else if (kind === 'beaten') {
@@ -2766,7 +3061,7 @@ function die(kind, o = {}) {
   } else if (kind === 'eagle') {
     vib([80, 60, 80]); eagle.visible = true; death.pz = P.z;
     if (W.ufo) { sfx('ufoArrive'); death.sx = P.x - 520; death.sy = P.y + 420; death.sz = 520; }
-    else { sfx(W.claw ? 'zoom' : 'screech'); death.sx = P.x + 300; death.sy = P.y + 820; death.sz = 560; }
+    else { sfx(W.claw && !W.batty ? 'zoom' : 'screech'); death.sx = P.x + 300; death.sy = P.y + 820; death.sz = 560; }
   }
 }
 function updateDeath(dt) {
@@ -2776,12 +3071,12 @@ function updateDeath(dt) {
   if (d.kind === 'stamp') {
     rig.scale.x = Math.max(0.15, 1 - d.t / 60); rig.scale.y = rig.scale.z = Math.min(1.35, 1 + d.t / 160);
     P.z = lanes[P.lane].top * Z + 0.5;
-  } else if (d.kind === 'car' || d.kind === 'truck' || d.kind === 'bus' || d.kind === 'forklift' || d.kind === 'agv' || d.kind === 'canned') {
+  } else if (SPLAT_KINDS.has(d.kind)) {
     rig.scale.z = Math.max(0.12, 1 - d.t / 70); rig.scale.x = rig.scale.y = Math.min(1.4, 1 + d.t / 160);
     P.z = lanes[P.lane].top * Z + 0.5;
   } else if (d.kind === 'train') {
     P.x += d.vx * dt; P.z += d.vz * dt; d.vz -= 0.0018 * dt; P.mesh.rotation.x += 0.02 * dt; P.mesh.rotation.y += 0.013 * dt;
-  } else if (d.kind === 'drown' || d.kind === 'swept' || d.kind === 'belt') {
+  } else if (d.kind === 'drown' || d.kind === 'swept' || d.kind === 'belt' || d.kind === 'trap') {
     P.z -= 0.07 * dt; P.mesh.visible = d.t < 450;
   } else if (d.kind === 'finish') {
     P.z = lanes[P.lane].top * Z + Math.abs(Math.sin(d.t * 0.012)) * 22; P.mesh.rotation.z = P.face + d.t * 0.006;
@@ -2821,7 +3116,7 @@ function updateDeath(dt) {
       eagle.position.set(lerp(d.sx, P.x, e), lerp(d.sy, ty, e), lerp(d.sz, tz, e)); eagle.rotation.z = PI;
       d.gx = P.x;
     } else {
-      if (!d.grab) { d.grab = 1; sfx(W.claw ? 'bump' : 'screech'); vib([60, 30, 60]); }
+      if (!d.grab) { d.grab = 1; sfx(W.claw && !W.batty ? 'bump' : 'screech'); vib([60, 30, 60]); }
       const k = Math.min((d.t - T1) / 1500, 1);
       eagle.rotation.z = PI;
       eagle.position.set(d.gx + (d.gx - d.sx) * 1.6 * k, ty + (ty - d.sy) * 1.6 * k, tz + 120 * k);
@@ -2850,26 +3145,28 @@ function updateFx(dt) {
 }
 
 /* Cannery: press timing. One cycle: warning 1000 ms, slam 250, closed 300, open again 400, then a pause. */
-const PRESS = { warn: 1000, slam: 250, hold: 300, back: 400 }, PRESS_T = 1950;
-function pressStep(L, pd) {
+const PRESS_DEF = { warn: 1000, slam: 250, hold: 300, back: 400 };
+function pressStep(L, pd) { // timed hazard on one tile: warning lights, then it slams (or opens), then resets
+  const u = pd.u.userData, PRESS = u.T || PRESS_DEF, PRESS_T = PRESS.warn + PRESS.slam + PRESS.hold + PRESS.back;
   while (gt > pd.t + PRESS_T) pd.t += PRESS_T + 1400 + pd.rng() * 4200;
-  const k = gt - pd.t, u = pd.u.userData;
+  const k = gt - pd.t;
   let open = 1; // 1 = rams pulled back, 0 = closed
   if (k >= PRESS.warn && k < PRESS.warn + PRESS.slam) open = 1 - (k - PRESS.warn) / PRESS.slam;
   else if (k >= PRESS.warn + PRESS.slam && k < PRESS.warn + PRESS.slam + PRESS.hold) open = 0;
   else if (k >= PRESS.warn + PRESS.slam + PRESS.hold && k < PRESS_T) open = (k - PRESS.warn - PRESS.slam - PRESS.hold) / PRESS.back;
-  u.heads.forEach((h, j) => { h.position.x = (j ? 1 : -1) * (10.5 + 21 * open) * Z; });
+  u.pose(open);
   const warn = k >= 0 && k < PRESS.warn;
   u.lm.emissive.setHex(warn ? (Math.floor(k / 120) % 2 ? 0xffa21f : 0x552200) : open < 1 ? 0xff2020 : 0x000000);
   if (warn && state === 'play' && Math.abs(L.i - P.lane) <= 1 && gt - pd.bt > 330) { pd.bt = gt; sfx('beep'); }
-  if (k >= PRESS.warn + PRESS.slam - 40 && k < PRESS.warn + PRESS.slam && !pd.thud) { pd.thud = 1; if (Math.abs(L.i - P.lane) <= 3 && state === 'play') { sfx('bump'); if (Math.abs(L.i - P.lane) <= 1) camShake = Math.max(camShake, 0.5); } }
+  if (k >= PRESS.warn + PRESS.slam - 40 && k < PRESS.warn + PRESS.slam && !pd.thud) { pd.thud = 1; if (Math.abs(L.i - P.lane) <= 3 && state === 'play') { sfx(u.snd || 'bump'); if (Math.abs(L.i - P.lane) <= 1) camShake = Math.max(camShake, 0.5); } }
   if (k < PRESS.warn) pd.thud = 0;
   pd.deadly = k >= PRESS.warn + PRESS.slam * 0.55 && k < PRESS.warn + PRESS.slam + PRESS.hold;
 }
 function updateBoss(dt) { // the can cannon at the EXIT aims at you and fires
   if (!BOSS) return;
   const b = BOSS.m, ud = b.userData, active = state === 'play' && SPD && P.lane >= SPD.goal - 12;
-  for (const g of ud.gears) g.rotation.y += dt * 0.004;
+  for (const g of ud.gears || []) g.rotation.y += dt * 0.004;
+  if (ud.anim) ud.anim(gt, active);
   const bx = b.position.x, by = b.position.y - 22 * Z;
   if (active && gt > BOSS.next) {
     BOSS.next = gt + 650 + Math.random() * 450;
@@ -2889,21 +3186,22 @@ function updateBoss(dt) { // the can cannon at the EXIT aims at you and fires
         const dx = sh.tx - bx, dy = sh.ty - by, l = Math.hypot(dx, dy) || 1, a0 = Math.atan2(dy, dx);
         const fan = Math.random() < 0.35 ? [-0.13, 0, 0.13] : [0];
         sh.vx = Math.cos(a0 + fan[0]) * 0.4; sh.vy = Math.sin(a0 + fan[0]) * 0.4; sh.d = 0;
-        sh.m = canMesh(5, 10, CAN_COLS[Math.floor(Math.random() * 6)]); sh.m.position.set(bx, by, (TOP.grass + 26) * Z); scene.add(sh.m);
-        for (const f of fan.slice(1)) { const m = canMesh(5, 10, CAN_COLS[Math.floor(Math.random() * 6)]); m.position.set(bx, by, (TOP.grass + 26) * Z); scene.add(m); BOSS.shots.push({ ph: 'fly', vx: Math.cos(a0 + f) * 0.4, vy: Math.sin(a0 + f) * 0.4, d: 0, m }); }
+        const shot = () => W.shot ? W.shot() : canMesh(5, 10, CAN_COLS[Math.floor(Math.random() * 6)]);
+        sh.m = shot(); sh.m.position.set(bx, by, (TOP.grass + 26) * Z); scene.add(sh.m);
+        for (const f of fan.slice(1)) { const m = shot(); m.position.set(bx, by, (TOP.grass + 26) * Z); scene.add(m); BOSS.shots.push({ ph: 'fly', vx: Math.cos(a0 + f) * 0.4, vy: Math.sin(a0 + f) * 0.4, d: 0, m }); }
         sfx('zoom'); ud.tur.position.y = -6 * Z;
       }
     } else {
       sh.m.position.x += sh.vx * dt; sh.m.position.y += sh.vy * dt; sh.d += 0.4 * dt;
-      sh.m.position.z = Math.max((TOP.grass + 8) * Z, (TOP.grass + 26) * Z - sh.d * 0.12);
-      sh.m.rotation.x += dt * 0.02; sh.m.rotation.y += dt * 0.013;
-      if (state === 'play' && Math.abs(sh.m.position.x - P.x) < 13 * Z && Math.abs(sh.m.position.y - P.y) < 15 * Z && P.z < sh.m.position.z + 20 * Z) { die('canned'); }
+      sh.m.position.z = Math.max((TOP.grass + 8) * Z, (TOP.grass + 26) * Z - sh.d * 0.12) + (sh.m.userData.bounce ? Math.abs(Math.sin(sh.d / (1.1 * LW) * PI)) * 22 * Z : 0);
+      if (sh.m.userData.bounce) { const sq = 1 - 0.25 * Math.max(0, 1 - Math.abs(Math.sin(sh.d / (1.1 * LW) * PI)) * 6); sh.m.scale.set(1 / sq, 1 / sq, sq); } else { sh.m.rotation.x += dt * 0.02; sh.m.rotation.y += dt * 0.013; }
+      if (state === 'play' && Math.abs(sh.m.position.x - P.x) < 13 * Z && Math.abs(sh.m.position.y - P.y) < 15 * Z && P.z < sh.m.position.z + 20 * Z && sh.m.position.z < P.z + 26 * Z) { die(W.shotKind || 'canned'); }
       if (sh.d > 18 * LW) { scene.remove(sh.m); BOSS.shots.splice(i, 1); }
     }
   }
   ud.tur.position.y += (-10 * Z - ud.tur.position.y) * Math.min(1, dt * 0.01);
   ud.tur.rotation.z += (Math.atan2(aimX - bx, -(aimY - by)) * -1 - ud.tur.rotation.z) * Math.min(1, dt * 0.012);
-  ud.eyes.emissive.setHex(active ? (Math.floor(gt / 200) % 2 ? 0xff2020 : 0x660000) : 0x220000);
+  if (ud.eyes) ud.eyes.emissive.setHex(active ? (Math.floor(gt / 200) % 2 ? (ud.eyeCol || 0xff2020) : 0x660000) : 0x220000);
 }
 
 /* ================= per-frame world update ================= */
@@ -2914,7 +3212,7 @@ function updateWorld(dt) {
   for (const L of lanes) {
     if (!L.on) continue;
     if (L.type === 'road') {
-      for (const v of L.items) { v.position.x += L.dir * L.speed * dt; if (v.userData.roll) v.userData.roll.rotation.y += L.speed * dt / (10 * Z); if (L.dir > 0 && v.position.x > L.wrap) v.position.x -= 2 * L.wrap; else if (L.dir < 0 && v.position.x < -L.wrap) v.position.x += 2 * L.wrap; }
+      for (const v of L.items) { v.position.x += L.dir * L.speed * dt; if (v.userData.roll) v.userData.roll.rotation.y += L.speed * dt / (10 * Z); if (v.userData.bob) v.position.z = L.top * Z + (v.userData.bob + Math.sin(gt * 0.004 + v.id) * 2.5) * Z; if (v.userData.keys) for (const k of v.userData.keys) k.rotation.x += dt * 0.008; if (L.dir > 0 && v.position.x > L.wrap) v.position.x -= 2 * L.wrap; else if (L.dir < 0 && v.position.x < -L.wrap) v.position.x += 2 * L.wrap; }
     } else if (L.type === 'river') {
       for (const p of L.items) {
         p.position.x += L.dir * L.speed * dt;
@@ -2970,8 +3268,8 @@ function updateWorld(dt) {
     }
     if (L.banner) L.banner.userData.cloth.rotation.y = Math.sin(gt * 0.003) * 0.03;
     if (L.type === 'belt') { L.tex.offset.x -= L.speed * dt / ((HALF_U * 2 + 1640) * Z / 24); for (const m of L.items) { m.position.x += L.dir * L.speed * dt; if (Math.abs(m.position.x) > 800 * Z) m.position.x = -Math.sign(m.position.x) * 790 * Z; } }
-    if (L.type === 'press') for (const pd of L.pads) pressStep(L, pd);
-    if (L.sign) L.sign.material.emissive.setHex(Math.floor(gt / 400) % 2 ? 0x22b04e : 0x0e6a2e);
+    if (L.type === 'press' || L.type === 'trap') for (const pd of L.pads) pressStep(L, pd);
+    if (L.sign) L.sign.material.emissive.setHex(Math.floor(gt / 400) % 2 ? (W.exitGlow ? W.exitGlow[2] : 0x22b04e) : (W.exitGlow ? W.exitGlow[1] : 0x0e6a2e));
     if (L.tumble) { const t = L.tumble; t.position.x += L.tdir * 0.07 * dt; if (Math.abs(t.position.x) > HALF + 500) t.position.x = -L.tdir * (HALF + 480); t.rotation.y += L.tdir * 0.006 * dt; t.position.z = (L.top + 8) * Z + Math.abs(Math.sin(gt * 0.006 + L.i)) * 10; }
     for (const c of L.coins.values()) { c.rotation.z += dt * 0.004; c.position.z = (L.top + 10) * Z + Math.sin(gt * 0.005 + L.i) * 2; }
   }
@@ -3019,7 +3317,7 @@ function updatePlayer(dt) {
     if (L && state === 'play') {
       const half = 7 * Z;
       if (L.type === 'road') for (const v of L.items) { if (Math.abs(v.position.x - P.x) < v.userData.len / 2 + half - 4) { die(v.userData.kind || L.kind); break; } }
-      if (L.type === 'press') for (const pd of L.pads) if (pd.deadly && Math.abs(P.x - colX(pd.c)) < LW * 0.42) { die('stamp'); break; }
+      if (L.type === 'press' || L.type === 'trap') for (const pd of L.pads) if (pd.deadly && Math.abs(P.x - colX(pd.c)) < LW * 0.42) { die(L.kill); break; }
       if (L.type === 'rocket') for (const pd of L.pads) if (pd.phase === 'launch' && gt - pd.lt < 500 && Math.abs(P.x - colX(pd.c)) < LW * 0.55) die('rocket');
       if (L.type === 'rail' && L.active) {
         const t = L.train, a = L.dir > 0 ? t.position.x + t.userData.back : t.position.x - t.userData.front, b = L.dir > 0 ? t.position.x + t.userData.front : t.position.x - t.userData.back;
@@ -3144,7 +3442,7 @@ function buildName() {
 function updateHUD() { $('coins').textContent = save.coins; $('best').textContent = SPD && SPD.exit ? t('exitLine', Math.max(0, SPD.goal - score)) : SPD ? t('goalLine', SPD.goal, Math.max(0, SPD.goal - score)) : t('best') + ' ' + save.best[mode]; }
 function refreshTitle() {
   $('tCoins').textContent = save.coins;
-  { const cw = save.world === 'cannery', sb = save.speedBest[save.world + '_' + (cw ? 0 : save.speedSecs)];
+  { const cw = isMaze(save.world), sb = save.speedBest[save.world + '_' + (cw ? 0 : save.speedSecs)];
     $('bests').innerHTML = '<span>' + t('bestLine', save.best.classic, save.best.arcade) + '</span><span class="spd">' + (cw ? t('escapeLine', sb ? fmtTime(sb) : '—') : t('speedLine', fmtTime(save.speedSecs * 1000).replace('.0', ''), sb ? fmtTime(sb) : '—')) + '</span>';
     $('arcadeBtn').hidden = cw; }
   $('giftBadge').hidden = save.gift === today() && !TEST;
@@ -3470,8 +3768,8 @@ function fillHelp() {
   if (TOUCH && !R1) li.push(...t('helpT'));
   if (!TOUCH) li.push(...t('helpK'));
   li.push(...t('help'));
-  const can = WORLDS.find(w => w.id === 'cannery').name;
-  $('helpList').innerHTML = li.map(x => '<li>' + x.replace(/\{can\}/g, can).replace('{n}', MP_MIN_ROWS) + '</li>').join('');
+  const mazes = MAZE_IDS.map(id => WORLDS.find(w => w.id === id).name).join(', ');
+  $('helpList').innerHTML = li.map(x => '<li>' + x.replace('{mazes}', mazes).replace('{n}', MP_MIN_ROWS) + '</li>').join('');
 }
 
 /* Speed Run time setting (60 to 300 seconds) */
@@ -3889,10 +4187,10 @@ function renderMp() {
     h += `<div class="mp-pls">${ps.map(p => `<div class="mp-pl"><i style="background:${colorOf(p.uid, ps)}"></i><b>${esc(cleanNick(p.nick) || t('player'))}${p.uid === NET.link.uid ? ' · ' + t('you') : ''}</b><small>${esc(skinById(p.skin).name)}${p.uid === r.hostUid ? ' · ★' : ''}</small></div>`).join('')}</div><small class="mp-count">${t('mpCount', ps.length, MP_MAX)}</small>`;
     const pick = (host ? MPL.pick : r.pick) || { mode: 'classic', world: 'meadow' };
     if (ps.length >= 2) {
-      const modes = ['classic', 'arcade', 'speed'].filter(m => !(m === 'arcade' && pick.world === 'cannery')).map(m => `<button class="chip ${pick.mode === m ? 'on' : ''}" data-mode="${m}" ${!host ? 'disabled' : ''}>${t(m === 'speed' ? 'speedRun' : m)}</button>`).join('');
+      const modes = ['classic', 'arcade', 'speed'].filter(m => !(m === 'arcade' && isMaze(pick.world))).map(m => `<button class="chip ${pick.mode === m ? 'on' : ''}" data-mode="${m}" ${!host ? 'disabled' : ''}>${t(m === 'speed' ? 'speedRun' : m)}</button>`).join('');
       const worlds = anyWorlds().map(w => `<button class="chip ${pick.world === w ? 'on' : ''}" data-world="${w}" ${!host ? 'disabled' : ''}>${WORLDS.find(x => x.id === w).name}</button>`).join('');
       h += `<div class="mp-sec"><small>${t('mpMode')}</small><div class="chips">${modes}</div></div><div class="mp-sec"><small>${t('mpWorld')} · ${t('mpAny')}</small><div class="chips">${worlds}</div></div>`;
-      h += `<p class="mp-rule">${t(pick.world === 'cannery' ? 'mpExitRule' : pick.mode === 'speed' ? 'mpSpeedRule' : 'mpScoreRule')}${pick.mode === 'speed' ? ' (' + fmtTime((host ? save.speedSecs : (r.go && r.go.secs) || save.speedSecs) * 1000).replace('.0', '') + ')' : ''}<br>${t('mpPrizeRule', MP_MIN_ROWS)}</p>`;
+      h += `<p class="mp-rule">${t(isMaze(pick.world) ? 'mpExitRule' : pick.mode === 'speed' ? 'mpSpeedRule' : 'mpScoreRule')}${pick.mode === 'speed' ? ' (' + fmtTime((host ? save.speedSecs : (r.go && r.go.secs) || save.speedSecs) * 1000).replace('.0', '') + ')' : ''}<br>${t('mpPrizeRule', MP_MIN_ROWS)}</p>`;
       const hostNick = (ps.find(p => p.uid === r.hostUid) || {}).nick;
       h += host ? `<button class="btn green big" data-mp="start">${t('mpStart')}</button>` : `<p class="mp-wait">${t('mpWaitHost', esc(cleanNick(hostNick) || t('player')))}</p>`;
     } else h += `<p class="mp-wait">${t('mpWaitFriend')}</p>`;
@@ -3913,7 +4211,7 @@ $('mpBody').addEventListener('click', e => {
     if (k === '⌫') MPL.typed = MPL.typed.slice(0, -1); else if (k === '✓') { mpJoin(); return; } else if (MPL.typed.length < 4) MPL.typed += k;
     renderMp(); const again = $('mpBody').querySelector(`[data-key="${k}"]`); if (again && (R1 || !TOUCH)) again.focus({ preventScroll: true });
   } else if (b.dataset.mode && MPL.role === 'host') { MPL.pick.mode = b.dataset.mode; NET.link.set(mpRoomPath() + '/pick', MPL.pick).catch(() => {}); renderMp(); }
-  else if (b.dataset.world && MPL.role === 'host') { MPL.pick.world = b.dataset.world; if (MPL.pick.world === 'cannery' && MPL.pick.mode === 'arcade') MPL.pick.mode = 'classic'; NET.link.set(mpRoomPath() + '/pick', MPL.pick).catch(() => {}); renderMp(); }
+  else if (b.dataset.world && MPL.role === 'host') { MPL.pick.world = b.dataset.world; if (isMaze(MPL.pick.world) && MPL.pick.mode === 'arcade') MPL.pick.mode = 'classic'; NET.link.set(mpRoomPath() + '/pick', MPL.pick).catch(() => {}); renderMp(); }
 });
 document.addEventListener('keydown', e => { // typing the code with a keyboard
   if (activeOv !== 'mpOv' || !MPL || MPL.view !== 'join') return;

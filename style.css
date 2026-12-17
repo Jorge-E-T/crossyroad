@@ -436,3 +436,14 @@ body:has(#timer:not([hidden])) #trainBanner{top:calc(122px + env(safe-area-inset
 #edges{position:fixed;inset:0;pointer-events:none;z-index:12}
 #edges .edge{position:absolute;transform:translate(-50%,-50%);color:#fff;font:700 13px Fredoka,sans-serif;padding:3px 9px;border-radius:12px;box-shadow:0 2px 0 rgba(0,0,0,.3);white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis;opacity:.92}
 .r1 #edges .edge{font-size:9px;padding:1px 5px;border-radius:7px}
+[data-world=mansion] #title{background:linear-gradient(#140c24,#2e1d48 55%,#4a2e66)}
+[data-world=mansion] .h1{background:linear-gradient(#3a2a52,#241834)}[data-world=mansion] .h2{background:linear-gradient(#2c1f40,#1a1228)}
+[data-world=mansion] .sun{background:radial-gradient(#fffbe6,#e8e2c8 60%,#c9c2a6);box-shadow:0 0 50px 14px rgba(230,226,200,.35)}
+[data-world=mansion] .cloud{opacity:.35;filter:grayscale(1)}
+[data-world=mansion] #worldName,[data-world=mansion] #bests{color:#e6dcff}
+[data-world=workshop] #title{background:linear-gradient(#ffd7a8,#fbe7cc 58%,#f6d2a4)}
+[data-world=workshop] .h1{background:linear-gradient(#d9a066,#b98250)}[data-world=workshop] .h2{background:linear-gradient(#c68e58,#a87445)}
+[data-world=workshop] .sun{background:radial-gradient(#fffbe8,#ffe680 55%,#ffc233)}
+[data-world=workshop] .cloud{display:none}
+html[lang=es]:not(.r1) #speedBtn>span{font-size:.64em;white-space:nowrap}
+.r1 #speedBtn>span{white-space:nowrap}
