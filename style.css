@@ -333,3 +333,74 @@ svg{width:22px;height:22px;fill:currentColor;flex:none}
 [data-world=rainforest] .sky::before{content:"";position:absolute;right:4%;bottom:30%;width:46%;max-width:240px;aspect-ratio:1.5;background:linear-gradient(#ff6a1f 0 6%,#5a4a44 6% 70%,#3f6b3a 70%);clip-path:polygon(36% 0,64% 0,100% 100%,0 100%);opacity:.85}
 [data-world=rainforest] .sky::after{content:"";position:absolute;inset:0;background-image:linear-gradient(100deg,transparent 47%,rgba(220,240,255,.7) 48%,transparent 50%);background-size:24px 46px;animation:rainfall .5s linear infinite;opacity:.8}
 @keyframes rainfall{to{background-position:-8px 46px}}
+
+/* ---------- Speed Run ---------- */
+#timer{position:absolute;left:50%;top:calc(66px + env(safe-area-inset-top));transform:translateX(-50%);background:rgba(20,40,70,.6);color:#fff;font:30px/1 "Lilita One",system-ui;padding:8px 16px;border-radius:14px;letter-spacing:1px;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+#timer.low{background:var(--red);animation:blink .5s steps(2) infinite}
+.t-menu .row .btn.big{max-width:160px}
+#speedRecs{width:100%;background:#dfeaf6;border-radius:14px;padding:8px 12px;display:flex;flex-direction:column;gap:2px;font-size:14px;text-align:left}
+#speedRecs b{font:15px "Lilita One";margin-bottom:2px}
+#speedRecs span{display:flex;justify-content:space-between}
+#speedRecs span.cur{font-weight:700;color:var(--blue)}
+#speedRecs i{font-style:normal}#speedRecs em{font-style:normal;font-family:"Lilita One"}
+.stepper{display:flex;align-items:center;gap:4px;background:#c9d8e8;border-radius:11px;padding:3px}
+.stepper button{width:36px;min-height:36px;border-radius:9px;background:#fff;font:22px/1 "Lilita One";color:var(--ink);box-shadow:0 2px 0 #a9bccd}
+.stepper b{min-width:48px;text-align:center;font:17px "Lilita One"}
+.r1 #timer{font-size:15px;padding:3px 7px;border-radius:8px;top:36px}
+.r1 .t-menu .row .btn.big{font-size:14px;max-width:76px;padding:4px 5px}
+.r1 #speedRecs{font-size:9px;padding:3px 6px;border-radius:8px}.r1 #speedRecs b{font-size:10px}
+.r1 .stepper button{width:24px;min-height:22px;font-size:15px}.r1 .stepper b{min-width:32px;font-size:11px}
+
+body:has(#timer:not([hidden])) #trainBanner{top:calc(122px + env(safe-area-inset-top))}
+.r1 body:has(#timer:not([hidden])) #trainBanner{top:62px}
+.r1 #speedBtn{font-size:11.5px;letter-spacing:0}
+#bests span{display:block}#bests .spd{color:#ffe27a;margin-top:2px}
+.r1 #bests{line-height:1.15}.r1 #bests .spd{margin-top:0}.r1 #hero{height:78px;min-height:56px;max-height:80px}.r1 #title{padding-bottom:4px}
+/* 2 players */
+.btn.pink{--a:#ff8fc0;--b:#ff4f8b;--sh:#c22a63}
+#rivalHud{margin-top:4px;display:inline-block;background:#ff4f8b;color:#fff;font-size:14px;font-weight:700;padding:3px 10px;border-radius:12px;box-shadow:0 2px 0 #c22a63;max-width:62vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card.mp p{margin:0;font-size:16px}
+.card.mp .btn.big{width:100%;max-width:280px}
+.mp-err{color:var(--red);font-weight:700}
+.mp-wait{color:#5b6b85;animation:mpPulse 1.4s ease-in-out infinite}
+@keyframes mpPulse{50%{opacity:.45}}
+.mp-code{display:flex;gap:8px;justify-content:center}
+.mp-code i{font:32px/1 "Lilita One";font-style:normal;width:46px;height:56px;display:grid;place-items:center;background:#fff;border-radius:12px;box-shadow:inset 0 0 0 3px #bcd3ea;color:var(--ink)}
+.mp-code.big i{width:54px;height:64px;font-size:40px;box-shadow:inset 0 0 0 3px #ff8fc0;color:#c22a63}
+.mp-codebox{display:flex;flex-direction:column;align-items:center;gap:6px}
+.mp-codebox small,.mp-sec small{color:#5b6b85;font-size:13px}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;max-width:260px}
+.pad .btn{min-height:50px;font-size:24px;justify-content:center}
+.pad .btn[disabled]{opacity:.45}
+.mp-pls{display:flex;gap:8px;width:100%}
+.mp-pl{flex:1;background:#fff;border-radius:14px;padding:8px;box-shadow:0 3px 0 #bcd3ea;display:flex;flex-direction:column}
+.mp-pl i{font-style:normal;font-size:12px;color:#5b6b85}
+.mp-pl b{font-size:16px}
+.mp-pl.empty b{color:#9aa8bd;font-size:13px}
+.mp-sec{width:100%;display:flex;flex-direction:column;gap:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.chip{padding:7px 12px;border-radius:999px;background:#dfeaf6;color:var(--ink);font:600 15px Fredoka,sans-serif}
+.chip.on{background:#ff4f8b;color:#fff;box-shadow:0 3px 0 #c22a63}
+.chip[disabled]:not(.on){opacity:.55}
+.chip:focus-visible{outline:3px solid var(--blue)}
+.mp-rule{font-size:13px!important;color:#5b6b85}
+#mpResult{width:100%;background:#fff;border-radius:16px;padding:10px;box-shadow:0 3px 0 #bcd3ea;display:flex;flex-direction:column;gap:6px}
+#mpResult>b{font:28px/1 "Lilita One";color:var(--ink)}
+#mpResult.win>b{color:#e0a400}#mpResult.lose>b{color:var(--red)}#mpResult.wait>b{color:#5b6b85;font-size:20px;animation:mpPulse 1.4s ease-in-out infinite}
+#mpResult .vs{display:flex;gap:8px}
+#mpResult .vs span{flex:1;display:flex;flex-direction:column;background:#edf6ff;border-radius:10px;padding:6px}
+#mpResult .vs i{font-style:normal;font-size:12px;color:#5b6b85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mpResult .vs em{font-style:normal;font:26px "Lilita One"}
+#mpResult small{font-size:12px;color:#5b6b85}
+.btn[disabled]{filter:grayscale(.6);opacity:.6}
+.r1 #rivalHud{font-size:9px;padding:1px 6px;border-radius:8px}
+.r1 .card.mp p{font-size:11px}
+.r1 .mp-code i{width:30px;height:36px;font-size:22px;border-radius:8px}
+.r1 .mp-code.big i{width:34px;height:40px;font-size:26px}
+.r1 .pad{gap:4px;max-width:200px}
+.r1 .pad .btn{min-height:30px;font-size:16px;padding:2px}
+.r1 .mp-pl{padding:4px 6px;border-radius:10px}.r1 .mp-pl b{font-size:11px}.r1 .mp-pl i,.r1 .mp-codebox small,.r1 .mp-sec small{font-size:9px}
+.r1 .chip{padding:3px 8px;font-size:11px}
+.r1 .card.mp .btn.big{font-size:16px;min-height:34px;padding:4px}
+.r1 #mpResult{padding:5px;gap:3px}.r1 #mpResult>b{font-size:18px}.r1 #mpResult .vs em{font-size:16px}.r1 #mpResult .vs i,.r1 #mpResult small{font-size:9px}
+.r1 .t-menu .row:nth-child(2){flex-wrap:nowrap;gap:3px}.r1 .t-menu .row:nth-child(2) .btn.sm{font-size:10px;padding:4px 5px;min-height:26px;white-space:nowrap}.r1 .t-menu .row:nth-child(2) .btn.sm svg{display:none}

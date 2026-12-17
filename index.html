@@ -21,7 +21,8 @@
 
 <!-- In-game heads-up display -->
 <div id="hud" hidden>
-  <div class="hud-l"><div id="score">0</div><div id="best"></div></div>
+  <div class="hud-l"><div id="score">0</div><div id="best"></div><div id="rivalHud" hidden></div></div>
+  <div id="timer" hidden>0:00.0</div>
   <div class="hud-r">
     <div class="pill"><i class="coin"></i><span id="coins">0</span></div>
     <button id="pauseBtn" class="icon-btn" aria-label="Pause" data-ta="pause"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg></button>
@@ -49,11 +50,13 @@
     <div class="row">
       <button id="classicBtn" class="btn green big"><span data-t="classic">Classic</span><small data-t="classicSub">Hop &amp; dodge</small></button>
       <button id="arcadeBtn" class="btn blue big"><span data-t="arcade">Arcade</span><small data-t="arcadeSub">Forward only</small></button>
+      <button id="speedBtn" class="btn red big"><span data-t="speedRun">Speed Run</span><small data-t="speedSub">Beat the clock</small></button>
     </div>
     <div class="row">
       <button id="charBtn" class="btn purple sm"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="11" rx="2"/><rect x="10" y="4" width="4" height="4" rx="1" fill="#ff6b8a"/><rect x="18" y="11" width="3" height="3" fill="#ffb02e"/></svg><span data-t="characters">Characters</span></button>
       <button id="worldBtn" class="btn teal sm"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#5ad7ff"/><path d="M6 9c3-1 4 2 7 1s3-3 5-1v5c-2 2-5 0-7 2s-3 3-5 1z" fill="#3ccf6e"/></svg><span data-t="world">World</span></button>
       <button id="giftBtn" class="btn orange sm"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><rect x="3" y="7" width="18" height="4" rx="1.5"/><rect x="11" y="7" width="2" height="13" fill="#ffe066"/></svg><span data-t="gift">Gift</span><b class="badge" id="giftBadge">!</b></button>
+      <button id="vsBtn" class="btn pink sm"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.5"/><circle cx="16.5" cy="9" r="3" fill="#ffe066"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6z"/><path d="M12.5 20c.3-3.4 2-5 4-5s4 1.6 4 5z" fill="#ffe066"/></svg><span data-t="twoPlayers">2 Players</span></button>
     </div>
     <div id="worldName"></div>
     <div id="bests"></div>
@@ -68,16 +71,25 @@
   <button class="btn blue sm" id="pMenuBtn" data-t="mainMenu">Main menu</button>
 </div></div>
 
+<!-- 2 players -->
+<div class="ov" id="mpOv"><div class="card mp">
+  <h2 data-t="twoPlayers">2 Players</h2>
+  <div id="mpBody"></div>
+  <button class="btn blue sm" id="mpBack" data-t="close">Close</button>
+</div></div>
+
 <!-- Game over -->
 <div class="ov" id="overOv"><div class="card over">
   <div id="overTitle">SPLAT!</div>
   <div id="overWhy"></div>
+  <div id="mpResult" hidden></div>
   <div id="newBest" data-t="newBest">New best!</div>
   <div class="stats">
-    <div><small data-t="score">Score</small><b id="oScore">0</b></div>
-    <div><small data-t="best">Best</small><b id="oBest">0</b></div>
+    <div><small id="lScore" data-t="score">Score</small><b id="oScore">0</b></div>
+    <div><small id="lBest" data-t="best">Best</small><b id="oBest">0</b></div>
     <div><small data-t="coins">Coins</small><b id="oCoins">+0</b></div>
   </div>
+  <div id="speedRecs" hidden></div>
   <button class="btn orange" id="bonusBtn" data-t="freeGift">Free gift!</button>
   <button class="btn green big" id="retryBtn" data-t="playAgain">Play again</button>
   <div class="row"><button class="btn blue sm" id="menuBtn" data-t="menu">Menu</button><button class="btn purple sm" id="overChars" data-t="characters">Characters</button></div>
@@ -112,6 +124,7 @@
   <h2 data-t="settings">Settings</h2>
   <div class="langrow"><span data-t="language">Language</span><div class="langs"><button class="lang" data-l="en" lang="en">English</button><button class="lang" data-l="es" lang="es">Español</button></div></div>
   <div class="toggles"></div>
+  <div class="langrow"><span data-t="speedTime">Speed Run time</span><div class="stepper"><button id="spdMinus" aria-label="-">&minus;</button><b id="spdVal">2:00</b><button id="spdPlus" aria-label="+">+</button></div></div>
   <button class="btn blue sm" id="helpBtn" data-t="howTo">How to play</button>
   <button class="btn red sm" id="resetBtn" data-t="resetBest">Reset best scores</button>
   <button class="btn green" id="setDone" data-t="done">Done</button>
@@ -126,6 +139,8 @@
 </div></div>
 
 <script src="config.js"></script>
+<script src="firebase-config.js"></script>
+<script src="net.js"></script>
 <script src="lib/three.min.js"></script>
 <script src="lib/midiplayer.js"></script>
 <script src="music-data.js"></script>
