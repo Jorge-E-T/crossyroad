@@ -1,11 +1,11 @@
 // Online 2-player games. Fill this in once (see SETUP-ONLINE.md, part 4).
 // Copy each value from Firebase and paste it between the quotes, replacing the PASTE_ words.
 window.FIREBASE_CONFIG = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_AUTH_DOMAIN",
-  databaseURL: "PASTE_DATABASE_URL",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_STORAGE_BUCKET",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyABu1jdu9W57N7fT8RfS6-lRzcAkHSpwXk",
+  authDomain: "crossyhoppinggame.firebaseapp.com",
+  databaseURL: "https://crossyhoppinggame-default-rtdb.firebaseio.com",
+  projectId: "crossyhoppinggame",
+  storageBucket: "crossyhoppinggame.firebasestorage.app",
+  messagingSenderId: "14580528197",
+  appId: "1:14580528197:web:2ed393002ddc101158df2c"
 };
