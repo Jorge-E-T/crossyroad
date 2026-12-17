@@ -29,6 +29,11 @@ window.GAME_CONFIG = {
   // (You can also add ?test to the end of the game's address.)
   testMode: false,
 
+  // ---- Multiplayer coin prizes ---------------------------------------
+  // Every player must reach at least this many rows for 1st/2nd/3rd
+  // place to win coins (stops people from getting free coins by standing still).
+  prizeRows: 3,
+
   // ---- Names ---------------------------------------------------------
   // Change any name on the right. Don't change the word on the left
   // (that's how the game knows which one it is).

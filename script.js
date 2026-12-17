@@ -26,7 +26,7 @@ function detect() {
 detect();
 
 /* ================= save data (localStorage + r1 creation storage) ================= */
-const SAVE_KEY = TEST ? (/[?&]p2\b/.test(location.search) ? 'hopperSaveTest2' : 'hopperSaveTest') : 'hopperSave';
+const SAVE_KEY = TEST ? 'hopperSaveTest' + ((/[?&]p([2-6])\b/.exec(location.search) || [])[1] || '') : 'hopperSave';
 function fixSave(s) {
   s = s && typeof s === 'object' ? s : {};
   s.coins = Math.max(0, s.coins | 0);
@@ -42,6 +42,7 @@ function fixSave(s) {
   s.tutDone = !!s.tutDone || (s.runs > 0 && s.tutDone === undefined);
   if (!s.worlds.includes(s.world)) s.world = 'meadow';
   s.god = !!s.god;
+  s.nick = typeof s.nick === 'string' ? s.nick.slice(0, 12) : '';
   s.best.speed |= 0; if (!s.speedBest || typeof s.speedBest !== 'object') s.speedBest = {};
   s.speedSecs = clamp(Math.round((+s.speedSecs || 120) / 30) * 30, 60, 300);
   if (s.lang !== 'en' && s.lang !== 'es') s.lang = /^es\b/i.test(navigator.language || '') ? 'es' : 'en';
@@ -86,12 +87,15 @@ const STR = {
   en: {
     speedRun: 'Speed Run', speedSub: 'Beat the clock', speedTime: 'Speed Run time', finish: 'FINISH!', finishBanner: 'FINISH', timesUp: "TIME'S UP!",
     yourTime: 'Your time: {0}', reachedOf: 'You reached row {0} of {1}', time: 'Time', newRecord: 'New record!', goalLine: 'Goal {0} · {1} to go',
-    twoPlayers: '2 Players', mpIntro: 'Race a friend! You each play on your own phone or r1, on exactly the same course.', mpMake: 'Make a game', mpJoin: 'Join a game',
+    twoPlayers: 'Multiplayer', mpIntro: 'Race up to {0} friends! Everyone plays on their own phone or r1, on exactly the same course.', mpMake: 'Make a game', mpJoin: 'Join a game',
     mpNotSet: "Online play isn't switched on yet. Follow the steps in SETUP-ONLINE.md (about 15 minutes, only once).", mpConnecting: 'Connecting…', mpNoNet: "Couldn't connect. Check the internet and try again.",
-    mpEnter: 'Type the code from your friend', mpNoRoom: 'No game has that code. Check it and try again.', mpFull: 'That game already has 2 players.', mpCode: 'Game code', mpTell: 'Tell your friend this code.',
-    mpWaitFriend: 'Waiting for your friend…', mpWaitHost: 'Waiting for your friend to press Start…', you: 'You', friend: 'Friend', mpMode: 'Game', mpWorld: 'World', mpBoth: 'worlds you both have',
-    mpStart: 'Start!', mpLeft: 'Your friend left the game', mpClosed: 'Your friend closed the game.', mpWin: 'You win!', mpLose: 'Your friend wins!', mpTie: "It's a tie!", mpStill: 'Your friend is still playing…',
-    rematch: 'Rematch', leave: 'Leave', mpSpeedRule: 'First to cross the finish wins. If time runs out, most rows wins.', mpScoreRule: 'Most rows wins.', friendFin: 'Your friend crossed the finish!',
+    mpEnter: 'Type the code from your friend', mpNoRoom: 'No game has that code. Check it and try again.', mpFull: 'That game is full ({0} players).', mpCode: 'Game code', mpTell: 'Tell your friends this code.',
+    mpWaitFriend: 'Waiting for friends to join…', mpWaitHost: 'Waiting for {0} to press Start…', you: 'You', friend: 'Friend', mpMode: 'Game', mpWorld: 'World', mpBoth: 'worlds you both have',
+    mpStart: 'Start!', mpLeft: 'Your friend left the game', mpClosed: 'The player who made the game closed it.', mpWin: 'You win!', mpLose: 'Good try!', mpTie: "It's a tie!", mpStill: 'Others are still playing…',
+    rematch: 'Rematch', leave: 'Leave', mpSpeedRule: 'Places go by who crosses the finish first, then by most rows.', mpScoreRule: 'Most rows wins. The game ends when everyone is out.', friendFin: 'Your friend crossed the finish!',
+    player: 'Player', mpYourName: 'Your nickname', mpNameHint: 'Type a name', mpNeedName: 'Type a nickname first.', mpLeftName: '{0} left the game', nameFin: '{0} crossed the finish!',
+    mpAny: 'any world someone has (just for this game)', mpCount: '{0} of {1} players', mpPlace: '{0} place', placeOf: '{0} of {1}',
+    mpPrizeRule: 'Prizes: 1st +30, 2nd +15, 3rd +5 coins, if everyone reaches {0} rows.', mpPrize: 'You won +{0} coins!', mpNoPrize: 'No coin prize for this place.', mpUnfair: 'No coin prizes: everyone must reach {0} rows.',
     records: 'Fastest times ({0})', go: 'GO!',
     skip: 'Skip', tutorial: 'Play the tutorial', tutStep: 'Lesson {0} of {1}', tutGood: 'Great!', tutDone: "You're ready. Go!",
     tut0T: 'Tap the screen to hop forward. Hop 3 times!', tut1T: 'Swipe left, then right, to move sideways.', tut2T: 'Swipe down to step back.',
@@ -122,12 +126,15 @@ const STR = {
   es: {
     speedRun: 'Contrarreloj', speedSub: 'Gana al reloj', speedTime: 'Tiempo de Contrarreloj', finish: '¡META!', finishBanner: 'META', timesUp: '¡SIN TIEMPO!',
     yourTime: 'Tu tiempo: {0}', reachedOf: 'Llegaste a la fila {0} de {1}', time: 'Tiempo', newRecord: '¡Nuevo récord!', goalLine: 'Meta {0} · faltan {1}',
-    twoPlayers: '2 Jugadores', mpIntro: '¡Compite con un amigo! Cada uno juega en su propio teléfono o r1, en el mismo recorrido.', mpMake: 'Crear partida', mpJoin: 'Unirse a una partida',
+    twoPlayers: 'Multijugador', mpIntro: '¡Compite con hasta {0} amigos! Cada uno juega en su propio teléfono o r1, en el mismo recorrido.', mpMake: 'Crear partida', mpJoin: 'Unirse a una partida',
     mpNotSet: 'El juego en línea aún no está activado. Sigue los pasos de SETUP-ONLINE.md (unos 15 minutos, solo una vez).', mpConnecting: 'Conectando…', mpNoNet: 'No se pudo conectar. Revisa el internet e inténtalo otra vez.',
-    mpEnter: 'Escribe el código de tu amigo', mpNoRoom: 'Ninguna partida tiene ese código. Revísalo e inténtalo otra vez.', mpFull: 'Esa partida ya tiene 2 jugadores.', mpCode: 'Código de la partida', mpTell: 'Dile este código a tu amigo.',
-    mpWaitFriend: 'Esperando a tu amigo…', mpWaitHost: 'Esperando a que tu amigo pulse Empezar…', you: 'Tú', friend: 'Amigo', mpMode: 'Juego', mpWorld: 'Mundo', mpBoth: 'mundos que ambos tienen',
-    mpStart: '¡Empezar!', mpLeft: 'Tu amigo salió de la partida', mpClosed: 'Tu amigo cerró la partida.', mpWin: '¡Ganaste!', mpLose: '¡Ganó tu amigo!', mpTie: '¡Empate!', mpStill: 'Tu amigo sigue jugando…',
-    rematch: 'Revancha', leave: 'Salir', mpSpeedRule: 'Gana el primero en cruzar la meta. Si se acaba el tiempo, gana quien avance más filas.', mpScoreRule: 'Gana quien avance más filas.', friendFin: '¡Tu amigo cruzó la meta!',
+    mpEnter: 'Escribe el código de tu amigo', mpNoRoom: 'Ninguna partida tiene ese código. Revísalo e inténtalo otra vez.', mpFull: 'Esa partida está llena ({0} jugadores).', mpCode: 'Código de la partida', mpTell: 'Diles este código a tus amigos.',
+    mpWaitFriend: 'Esperando a que se unan amigos…', mpWaitHost: 'Esperando a que {0} pulse Empezar…', you: 'Tú', friend: 'Amigo', mpMode: 'Juego', mpWorld: 'Mundo', mpBoth: 'mundos que ambos tienen',
+    mpStart: '¡Empezar!', mpLeft: 'Tu amigo salió de la partida', mpClosed: 'Quien creó la partida la cerró.', mpWin: '¡Ganaste!', mpLose: '¡Buen intento!', mpTie: '¡Empate!', mpStill: 'Otros siguen jugando…',
+    rematch: 'Revancha', leave: 'Salir', mpSpeedRule: 'Los lugares van por quién cruza la meta primero y luego por más filas.', mpScoreRule: 'Gana quien avance más filas. La partida termina cuando todos quedan fuera.', friendFin: '¡Tu amigo cruzó la meta!',
+    player: 'Jugador', mpYourName: 'Tu apodo', mpNameHint: 'Escribe un nombre', mpNeedName: 'Primero escribe un apodo.', mpLeftName: '{0} salió de la partida', nameFin: '¡{0} cruzó la meta!',
+    mpAny: 'cualquier mundo que alguien tenga (solo en esta partida)', mpCount: '{0} de {1} jugadores', mpPlace: '{0} lugar', placeOf: '{0} de {1}',
+    mpPrizeRule: 'Premios: 1.º +30, 2.º +15, 3.º +5 monedas, si todos llegan a {0} filas.', mpPrize: '¡Ganaste +{0} monedas!', mpNoPrize: 'Este lugar no gana monedas.', mpUnfair: 'Sin premio de monedas: todos deben llegar a {0} filas.',
     records: 'Mejores tiempos ({0})', go: '¡YA!',
     skip: 'Saltar', tutorial: 'Jugar el tutorial', tutStep: 'Lección {0} de {1}', tutGood: '¡Muy bien!', tutDone: '¡Ya estás listo! ¡Vamos!',
     tut0T: 'Toca la pantalla para saltar hacia adelante. ¡Salta 3 veces!', tut1T: 'Desliza a la izquierda y luego a la derecha para moverte de lado.', tut2T: 'Desliza hacia abajo para retroceder.',
@@ -1503,6 +1510,26 @@ function SpaceStation() { // moon base behind the starting line
   s.userData.update = dt => { ring.rotation.z += dt * 0.0005; blink.emissive.setHex(Math.floor(gt / 500) % 2 ? 0xff2020 : 0x220000); mats.forEach((m, i) => m.emissive.setHex((Math.floor(gt / 300) + i) % 3 ? 0x806a00 : 0x201a00)); rk.userData.flame.visible = false; };
   return s;
 }
+function SchoolBus(o = {}) { // yellow school bus (front points +x)
+  const t = new THREE.Group(), Y = 0xffbf1a, BK = 0x1d1d26;
+  box(t, 88, 20, 4, 0x3a3d44, 0, 0, 6);
+  box(t, 72, 28, 26, Y, -6, 0, 21);                      // body
+  box(t, 14, 26, 12, Y, 36, 0, 14);                      // short nose
+  box(t, 1, 20, 4, 0x2a2c33, 43.4, 0, 12, { ns: 1 });    // grille
+  box(t, 72.4, 28.4, 1.4, BK, -6, 0, 13); box(t, 72.4, 28.4, 1.4, BK, -6, 0, 17.5); // black rub rails
+  for (let k = 0; k < 7; k++) box(t, 7, 28.6, 7, 0x2e4057, 22 - k * 10, 0, 26, { ns: 1 }); // window row
+  box(t, 1, 24, 10, 0xbfe7ff, 29.6, 0, 26, { ns: 1 });  // windshield
+  box(t, 74, 29, 2, o.snow ? 0xffffff : 0xffd24d, -6, 0, 35); // roof
+  if (o.snow) box(t, 70, 26, 2.4, 0xffffff, -6, 0, 37);
+  for (const y of [-9, 9]) for (const x of [27, -40]) box(t, 2.4, 3, 2.4, x > 0 ? 0xff9a1a : 0xff2a2a, x, y, 33.5, { m: { emissive: x > 0 ? 0xaa5500 : 0xaa0000 }, ns: 1 }); // warning lights
+  const sign = box(t, 1, 6, 6, 0xd62828, 24, 15.5, 20, { m: { emissive: 0x440000 } }); // stop-sign arm
+  box(t, 1.2, 3, 1.2, 0xffffff, 24, 15.8, 20, { ns: 1 });
+  for (const k of [-1, 1]) box(t, 1, 5, 3, 0xfff3b0, 43.3, k * 9, 15, { m: { emissive: 0xffe680 }, ns: 1 });
+  box(t, 1, 22, 3, BK, 44, 0, 7);                        // bumper
+  wheels(t, [30, -28], [-12, 12], 10, o.chains);
+  t.userData.len = 88 * Z; t.userData.kind = 'bus';
+  return t;
+}
 function Truck() {
   const t = new THREE.Group();
   const col = [0xef476f, 0x2b8ff0, 0xffa62b, 0x06d6a0][Math.floor(rand() * 4)];
@@ -1568,6 +1595,46 @@ function Rover() {
   for (const x of [-24, 0, 24]) for (const y of [-15, 15]) { box(t, 12, 5, 12, 0x3a3a44, x, y, 6); box(t, 5, 5.4, 5, 0xffc81f, x, y, 6, { ns: 1 }); }
   for (const k of [-1, 1]) box(t, 1, 5, 3, 0xbff4ff, 32.3, k * 9, 16, { m: { emissive: 0x66ddff }, ns: 1 });
   t.userData.len = 64 * Z;
+  return t;
+}
+function XmasTrain() { // Winter: an old black steam engine pulling glowing Christmas-night coaches
+  const t = new THREE.Group(), BL = 0x1b1d22, RD = 0xc0202c, GD = 0xe0aa2a, SN = 0xffffff;
+  const cylX = (r, h, c, x, z, o) => { const m = new THREE.Mesh(cyl(r, h, 18), mat(c, o)); m.rotation.z = PI / 2; m.position.set(x * Z, 0, z * Z); m.castShadow = true; t.add(m); return m; };
+  box(t, 56, 24, 4, 0x2d2f36, 2, 0, 6);
+  cylX(10, 34, BL, 8, 19);                                  // boiler
+  for (const x of [-4, 6, 16]) cylX(10.5, 1.4, GD, x, 19);   // brass bands
+  cylX(10.6, 4, 0x2a2c33, 26, 19);                           // smoke box door
+  box(t, 2, 6, 6, 0xfff3b0, 28.5, 0, 22, { m: { emissive: 0xffe680 }, ns: 1 }); // headlamp
+  box(t, 3, 8, 3, GD, 27.5, 0, 26.5);
+  box(t, 6, 6, 8, BL, 19, 0, 32); box(t, 10, 10, 3, BL, 19, 0, 37.5); // smokestack
+  box(t, 7, 7, 5, GD, 6, 0, 31); box(t, 3, 3, 3, GD, 12, 0, 31);       // steam dome + bell
+  const cc = box(t, 8, 24, 8, RD, 29, 0, 8); cc.rotation.y = -0.45;  // cow catcher
+  box(t, 16, 26, 22, BL, -16, 0, 20);                                // cab
+  box(t, 16.4, 20, 7, 0xffc44d, -16, 0, 24, { m: { emissive: 0xc77a10 }, ns: 1 });
+  box(t, 20, 30, 3, 0x2a2c33, -16, 0, 32.5); box(t, 20, 28, 2.4, SN, -16, 0, 35);
+  box(t, 6, 22, 2, RD, -16, 0, 12.5);
+  for (const x of [-2, 9, 20]) for (const y of [-12.5, 12.5]) { const w = new THREE.Mesh(cyl(6.5, 2.6, 16), mat(RD)); w.position.set(x * Z, y * Z, 7.5 * Z); t.add(w); box(t, 2, 3, 2, GD, x, y * 1.06, 7.5, { ns: 1 }); }
+  box(t, 26, 1.2, 1.6, 0x9aa0a8, 9, 13.8, 7.5, { ns: 1 }); box(t, 26, 1.2, 1.6, 0x9aa0a8, 9, -13.8, 7.5, { ns: 1 });
+  box(t, 4, 4, 3, 0x2d2f36, -26, 0, 8);
+  box(t, 18, 24, 16, BL, -36, 0, 16); box(t, 16, 22, 3, 0x26262a, -36, 0, 25); box(t, 14, 18, 2, SN, -36, 0, 27); // tender with coal + snow
+  box(t, 18.4, 24.4, 2, GD, -36, 0, 12);
+  for (const x of [-42, -30]) for (const y of [-13, 13]) box(t, 7, 3, 7, 0x1b1c20, x, y, 5);
+  t.userData.smoke = 19;
+  let cx = -46 - 4;
+  const n = 3 + Math.floor(rand() * 2);
+  for (let i = 0; i < n; i++) {
+    const mid = cx - 20;
+    box(t, 4, 4, 3, 0x2d2f36, cx + 1, 0, 8);
+    box(t, 40, 26, 4, 0x2d2f36, mid, 0, 6);
+    box(t, 38, 26, 20, 0x6a1b24, mid, 0, 18);
+    box(t, 38.4, 26.4, 1.8, GD, mid, 0, 11.5); box(t, 38.4, 26.4, 1, GD, mid, 0, 26.5);
+    box(t, 40, 28, 3, 0x2a2c33, mid, 0, 29.5); box(t, 38, 24, 2.2, SN, mid, 0, 32);
+    for (const k of [-14, -5, 4, 13]) box(t, 6, 26.6, 7, 0xffc44d, mid + k, 0, 20.5, { m: { emissive: 0xd98a18 }, ns: 1 });
+    for (const e of [-19.5, 19.5]) box(t, 1, 10, 14, 0x3a1016, mid + e, 0, 18, { ns: 1 });
+    for (const x of [-13, 13]) for (const y of [-13, 13]) box(t, 8, 3, 8, 0x1b1c20, mid + x, y, 5);
+    cx -= 44;
+  }
+  t.userData.front = 31 * Z; t.userData.back = (cx + 2) * Z; t.userData.speed = 1.15;
   return t;
 }
 function Train(o = {}) {
@@ -1870,18 +1937,18 @@ const THEME = {
   meadow: {
     sky: 0x6cc6ee, hemi: [0xffffff, 0x8fa36a, 0.62], sun: [0xfff3dc, 0.72], grass: [0xa8e35f, 0x9cda55, 0x8bc94a, 0x82c044], dirt: [0x9a6a3e, 0x7d5430],
     road: [0x4b5060, 0x3d414f], rail: [0x9b8b7b, 0x887a6b], sleeper: 0x6d4c41, water: ['#46baf0', '#36a8e4', '#2b93d4'], flowers: [0xff5d7a, 0xffd23f, 0xffffff, 0xb388ff],
-    obstacle: k => k === 3 ? Rock() : Tree(k), car: () => Car({ taxi: rand() < 0.25 }), truck: Truck, train: () => Train(), floater: LilyPad,
+    obstacle: k => k === 3 ? Rock() : Tree(k), car: () => Car({ taxi: rand() < 0.25 }), truck: () => rand() < 0.4 ? SchoolBus() : Truck(), train: () => Train(), floater: LilyPad,
   },
   winter: {
     sky: 0xcfe9f7, hemi: [0xffffff, 0xb8cde0, 0.72], sun: [0xeef6ff, 0.62], grass: [0xf6f9fc, 0xebf2f8, 0xdbe6ef, 0xd2dfea], dirt: [0xc9d8e6, 0xa9bccd],
     road: [0x5a6274, 0x4a5162], rail: [0xd3dde6, 0xc0ccd6], sleeper: 0x5a4a40, water: ['#7fcbe6', '#5fb3d6', '#4a9cc4'], flowers: [0xffffff, 0xd6ecff, 0xff5d7a, 0x3ccf6e], bank: 0xffffff,
-    obstacle: k => k === 3 ? SnowRock() : SnowTree(k), car: () => Car({ snow: true, chains: true, taxi: rand() < 0.25 }), truck: SnowPlow, train: () => Train({ arctic: true }), floater: IceChunk, particles: 'snow',
-    why: { truck: ['SPLAT!', 'Plowed by a snow plow'], drown: ['SPLASH!', 'You fell into the icy water'], swept: ['WHOOSH!', 'The ice chunk carried you away'], train: ['CHOO CHOO!', 'Hit by an arctic train'] },
+    obstacle: k => k === 3 ? SnowRock() : SnowTree(k), car: () => Car({ snow: true, chains: true, taxi: rand() < 0.25 }), truck: () => rand() < 0.4 ? SchoolBus({ snow: true, chains: true }) : SnowPlow(), train: XmasTrain, floater: IceChunk, particles: 'snow',
+    why: { truck: ['SPLAT!', 'Plowed by a snow plow'], drown: ['SPLASH!', 'You fell into the icy water'], swept: ['WHOOSH!', 'The ice chunk carried you away'], train: ['CHOO CHOO!', 'Hit by the Snowflake Express'] },
   },
   desert: {
     sky: 0xf6cf86, hemi: [0xfff3dc, 0xd9a860, 0.7], sun: [0xfff0c8, 0.82], grass: [0xf3d38f, 0xedc77e, 0xdcb26a, 0xd4a95f], dirt: [0xc98f4f, 0xa8743c],
     road: [0x5d524a, 0x4b423b], rail: [0xbfa27c, 0xa88d6a], sleeper: 0x6a4a30, water: ['#46d0c8', '#30b8b8', '#2098a6'], flowers: [0xff6a9a, 0xffd23f, 0xff9f1c, 0xffffff], bank: 0xe6c27c,
-    obstacle: k => k === 3 ? SandRock() : Cactus(k), car: () => Car({ taxi: rand() < 0.25 }), truck: OilTanker, train: () => Train({ freight: true }), floater: Log, tumble: true,
+    obstacle: k => k === 3 ? SandRock() : Cactus(k), car: () => Car({ taxi: rand() < 0.25 }), truck: () => rand() < 0.4 ? SchoolBus() : OilTanker(), train: () => Train({ freight: true }), floater: Log, tumble: true,
     why: { truck: ['SPLAT!', 'Flattened by an oil tanker'], swept: ['WHOOSH!', 'The log carried you away'], train: ['CHOO CHOO!', 'Hit by a freight train'] },
   },
   space: {
@@ -1894,7 +1961,7 @@ const THEME = {
 THEME.rainforest = {
   sky: 0x8fbfae, hemi: [0xf2fff4, 0x5a7a4a, 0.66], sun: [0xfff2d8, 0.6], grass: [0x46b54e, 0x3fa847, 0x2f8a3a, 0x2a8034], dirt: [0x8a4a2a, 0x6b3a22],
   road: [0x8a6a48, 0x765a3c], rail: [0x7a6a52, 0x6a5c46], sleeper: 0x4a3020, water: ['#5fb39a', '#4a9c84', '#3a866e'], flowers: [0xff5d7a, 0xffd23f, 0xff9f1c, 0xb388ff], bank: 0x5a8a3a,
-  obstacle: k => k === 3 ? MossRock() : PalmTree(k), car: Jeep, truck: Truck4x4, train: JungleTrain, floater: Canoe, particles: 'rain', volcano: true,
+  obstacle: k => k === 3 ? MossRock() : PalmTree(k), car: Jeep, truck: () => rand() < 0.35 ? SchoolBus() : Truck4x4(), train: JungleTrain, floater: Canoe, particles: 'rain', volcano: true,
   why: { car: ['SPLAT!', 'A jeep got you'], truck: ['SPLAT!', 'Run over by a 4x4 truck'], train: ['CHOO CHOO!', 'Hit by the jungle train'], swept: ['WHOOSH!', 'The canoe carried you away'] },
 };
 let WID = 'meadow', W = THEME.meadow;
@@ -2058,7 +2125,7 @@ function makeLane(i) {
   scene.add(L.g); rnd = Math.random;
   return L;
 }
-function trainEnd(L) { const tr = L.train.userData; return L.next + WARN_MS + (2 * (HALF_U + 430) * Z + tr.front + tr.back) / tr.speed; }
+function trainEnd(L) { const tr = L.train.userData; return L.next + WARN_MS + (2 * (HALF_U + 430) * Z + tr.front - tr.back) / tr.speed; }
 function dropLane(L) {
   if (!L.on) return;
   L.on = false; scene.remove(L.g);
@@ -2380,7 +2447,7 @@ function speedFinish() {
   SPD.done = true; SPD.time = gt - SPD.start;
   const key = WID + '_' + SPD.secs, prev = save.speedBest[key];
   SPD.newRec = !prev || SPD.time < prev; if (SPD.newRec) save.speedBest[key] = SPD.time;
-  if (MPG) mpSend({ st: 'fin', sc: score, ft: Math.round(SPD.time), l: P.lane });
+  if (MPG) mpSend({ st: 'fin', sc: Math.max(score, P.lane), ft: Math.round(SPD.time), l: P.lane });
   state = 'dying'; death = { kind: 'finish', t: 0 }; P.hop = null; queued = null; setDanger(false);
   stopMusic(); sfx('best'); setTimeout(() => sfx('gift'), 350); vib([30, 40, 30, 40, 80]);
   for (let i = 0; i < 40; i++) particle(P.x + (rand() - 0.5) * 200, P.y + (rand() - 0.5) * 60, P.z + 60, [0xef476f, 0xffd23f, 0x3ccf6e, 0x3a86ff, 0x8e5cf7][i % 5], 0.35, 0.6, 1400, 0.6);
@@ -2391,15 +2458,15 @@ function speedFinish() {
 const WHY = {
   car: ['SPLAT!', 'A car got you'], truck: ['SPLAT!', 'Flattened by a truck'], train: ['CHOO CHOO!', 'Hit by a train'],
   drown: ['SPLASH!', 'You fell in the river'], swept: ['WHOOSH!', 'The lily pad carried you away'], eagle: ['SNATCHED!', 'Too slow! The eagle got you'],
-  crater: ['THUD!', 'You fell into a crater'], rocket: ['BLAST OFF!', 'A rocket launched right under you'], beaten: ['BEATEN!', 'Your friend crossed the finish first'],
+  crater: ['THUD!', 'You fell into a crater'], rocket: ['BLAST OFF!', 'A rocket launched right under you'], beaten: ['BEATEN!', 'Your friend crossed the finish first'], bus: ['SPLAT!', 'The wheels of the bus ran over you'],
 };
 const WHY_ES = {
   car: ['¡PLAF!', 'Te atropelló un coche'], truck: ['¡PLAF!', 'Te aplastó un camión'], train: ['¡CHUU CHUU!', 'Te arrolló un tren'],
   drown: ['¡SPLASH!', 'Te caíste al río'], swept: ['¡FIUU!', 'El nenúfar te llevó lejos'], eagle: ['¡ATRAPADO!', '¡Muy lento! El águila te atrapó'],
-  crater: ['¡PUM!', 'Te caíste en un cráter'], rocket: ['¡DESPEGUE!', 'Un cohete despegó justo debajo de ti'], beaten: ['¡TE GANARON!', 'Tu amigo cruzó la meta primero'],
+  crater: ['¡PUM!', 'Te caíste en un cráter'], rocket: ['¡DESPEGUE!', 'Un cohete despegó justo debajo de ti'], beaten: ['¡TE GANARON!', 'Tu amigo cruzó la meta primero'], bus: ['¡PLAF!', 'Las ruedas del autobús te pasaron por encima'],
 };
 const WORLD_WHY_ES = {
-  winter: { truck: ['¡PLAF!', 'Te arrolló una quitanieves'], drown: ['¡SPLASH!', 'Te caíste al agua helada'], swept: ['¡FIUU!', 'El bloque de hielo te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló un tren ártico'] },
+  winter: { truck: ['¡PLAF!', 'Te arrolló una quitanieves'], drown: ['¡SPLASH!', 'Te caíste al agua helada'], swept: ['¡FIUU!', 'El bloque de hielo te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló el Expreso Copo de Nieve'] },
   desert: { truck: ['¡PLAF!', 'Te aplastó un camión cisterna'], swept: ['¡FIUU!', 'El tronco te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló un tren de carga'] },
   rainforest: { car: ['¡PLAF!', 'Te atropelló un jeep'], truck: ['¡PLAF!', 'Te aplastó una camioneta 4x4'], train: ['¡CHUU CHUU!', 'Te arrolló el tren de la selva'], swept: ['¡FIUU!', 'La canoa te llevó lejos'] },
   space: { car: ['¡PLAF!', 'Te atropelló un buggy lunar'], truck: ['¡PLAF!', 'Te aplastó un rover lunar'], train: ['¡ZUUM!', 'Te golpeó un transbordador espacial'], eagle: ['¡ABDUCIDO!', '¡Muy lento! Un OVNI te llevó'] },
@@ -2413,7 +2480,7 @@ function die(kind, o = {}) {
   P.hop = null; queued = null; setDanger(false); $('trainBanner').classList.remove('on');
   stopMusic(); persist();
   const col = skinById(save.skin).col;
-  if (kind === 'car' || kind === 'truck' || kind === 'train') {
+  if (kind === 'car' || kind === 'truck' || kind === 'bus' || kind === 'train') {
     sfx('splat'); vib([40, 30, 100]);
     for (let i = 0; i < 16; i++) particle(P.x, P.y, P.z + 20, i % 3 ? col : 0xff5d7a, 0.35, 0.5, 900, 0.7);
     if (kind === 'train') { death.vx = o.dir * 1.2; death.vz = 0.9; sfx('horn'); }
@@ -2437,7 +2504,7 @@ function updateDeath(dt) {
   const d = death; if (!d) return;
   d.t += dt;
   const rig = P.mesh.userData.rig;
-  if (d.kind === 'car' || d.kind === 'truck') {
+  if (d.kind === 'car' || d.kind === 'truck' || d.kind === 'bus') {
     rig.scale.z = Math.max(0.12, 1 - d.t / 70); rig.scale.x = rig.scale.y = Math.min(1.4, 1 + d.t / 160);
     P.z = lanes[P.lane].top * Z + 0.5;
   } else if (d.kind === 'train') {
@@ -2546,6 +2613,7 @@ function updateWorld(dt) {
       if (L.active) {
         const edge = (HALF_U + 430) * Z, t = L.train;
         t.position.x += L.dir * t.userData.speed * dt;
+        if (t.userData.smoke && Math.random() < 0.3 && Math.abs(t.position.x) < (HALF_U + 300) * Z) particle(t.position.x + L.dir * t.userData.smoke * Z, L.i * LW, (L.top + 42) * Z, Math.random() < 0.5 ? 0xf2f5f8 : 0xc9d1da, 0.06, 0.22, 1300, 1.8);
         L.lightMat.emissive.setHex(Math.floor(gt / 180) % 2 ? 0xff2020 : 0x220000);
         if ((L.dir > 0 && t.position.x + t.userData.back > edge) || (L.dir < 0 && t.position.x - t.userData.back < -edge)) {
           L.active = false; t.visible = false; L.next = (MPG ? trainEnd(L) : gt) + 2500 + L.rng() * 5500; L.lightMat.emissive.setHex(0);
@@ -2615,7 +2683,7 @@ function updatePlayer(dt) {
     const L = laneAt(li);
     if (L && state === 'play') {
       const half = 7 * Z;
-      if (L.type === 'road') for (const v of L.items) { if (Math.abs(v.position.x - P.x) < v.userData.len / 2 + half - 4) { die(L.kind); break; } }
+      if (L.type === 'road') for (const v of L.items) { if (Math.abs(v.position.x - P.x) < v.userData.len / 2 + half - 4) { die(v.userData.kind || L.kind); break; } }
       if (L.type === 'rocket') for (const pd of L.pads) if (pd.phase === 'launch' && gt - pd.lt < 500 && Math.abs(P.x - colX(pd.c)) < LW * 0.55) die('rocket');
       if (L.type === 'rail' && L.active) {
         const t = L.train, a = L.dir > 0 ? t.position.x + t.userData.back : t.position.x - t.userData.front, b = L.dir > 0 ? t.position.x + t.userData.front : t.position.x - t.userData.back;
@@ -3135,6 +3203,7 @@ function back() {
 }
 addEventListener('keydown', e => {
   initAudio();
+  if (e.target && e.target.tagName === 'INPUT') return;
   const k = e.key;
   if (state === 'play' && !activeOv) {
     const m = { ArrowUp: 'up', w: 'up', W: 'up', ' ': 'up', ArrowDown: 'down', s: 'down', S: 'down', ArrowLeft: 'left', a: 'left', A: 'left', ArrowRight: 'right', d: 'right', D: 'right' }[k];
@@ -3200,37 +3269,52 @@ function loop(now) {
   else renderHero(now);
 }
 
-/* ================= 2 players online =================
-   One player makes a game and gets a 4-digit code; the other types it in.
-   Both play the same course (same seed + shared clock) on their own screens,
-   and each sees the other's character when it is in the same part of the course. */
+/* ================= multiplayer online (up to 6) =================
+   One player makes a game and gets a 4-digit code; friends type it in.
+   Everyone plays the same course (same seed + shared clock) on their own screen,
+   and sees the others' characters with name tags when they are in the same part of the course. */
+const MP_MAX = 6, MP_MIN_ROWS = Math.max(0, (CFG.prizeRows ?? 3) | 0), MP_PRIZE = [30, 15, 5];
+const MP_COLS = ['#ff4f8b', '#3a86ff', '#ff9416', '#22b35a', '#8e5cf7', '#13a8a0'];
 let MPL = null; // the room: { code, role, room, off, round, view, err, typed, pick }
-const RV = { mesh: null, tag: null, lane: 0, x: 0, y: 0, z: 0, tx: 0, hop: null, st: 'play', sc: 0, ft: 0, gone: false, last: null };
-const myInfo = () => ({ uid: NET.link.uid, skin: save.skin, gear: Object.values(save.gear).filter(Boolean), worlds: save.worlds.slice(), ts: NET.link.now() });
+const RIV = new Map(); // uid -> other player during a game
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const cleanNick = s => String(s || '').replace(/[<>&"'\\/]/g, '').replace(/\s+/g, ' ').trim().slice(0, 12);
+const myNick = () => cleanNick(save.nick) || t('player');
+const myInfo = () => ({ uid: NET.link.uid, nick: myNick(), skin: save.skin, gear: Object.values(save.gear).filter(Boolean), worlds: save.worlds.slice(), ts: NET.link.now() });
 const mpRoomPath = () => 'rooms/' + MPL.code;
-const rivalInfo = () => MPL && MPL.room ? (MPL.role === 'host' ? MPL.room.guest : MPL.room.host) : null;
-function sharedWorlds() {
-  const r = MPL && MPL.room; if (!r || !r.host || !r.guest) return ['meadow'];
-  return WORLDS.map(w => w.id).filter(id => (r.host.worlds || []).includes(id) && (r.guest.worlds || []).includes(id));
+function roomPlayers(r) { // everyone in the room, in the order they joined
+  r = r || (MPL && MPL.room); if (!r || !r.pl) return [];
+  return Object.values(r.pl).filter(p => p && p.uid).sort((a, b) => (a.uid === r.hostUid ? -1 : b.uid === r.hostUid ? 1 : (a.ts || 0) - (b.ts || 0)));
+}
+const colorOf = (uid, list) => MP_COLS[Math.max(0, (list || roomPlayers()).findIndex(p => p.uid === uid)) % MP_COLS.length];
+function anyWorlds() { // a world anyone in the room has unlocked can be played by all, just for that game
+  const have = new Set(roomPlayers().flatMap(p => p.worlds || []));
+  return WORLDS.map(w => w.id).filter(id => id === 'meadow' || have.has(id));
 }
 function openTwo() {
   sfx('ui');
   if (!MPL) MPL = { view: NET.ready() ? 'home' : 'setup', err: '', typed: '' };
   renderMp(); openOv('mpOv');
 }
+function needNick() {
+  const n = cleanNick($('mpNick') ? $('mpNick').value : save.nick);
+  if (!n) { MPL.err = t('mpNeedName'); renderMp(); sfx('bump'); const i = $('mpNick'); if (i) i.focus(); return false; }
+  save.nick = n; persist(); return true;
+}
 async function mpConnect() {
   MPL.view = 'connecting'; MPL.err = ''; renderMp();
   try { await NET.start(); return true; } catch (e) { MPL.view = 'home'; MPL.err = t('mpNoNet'); renderMp(); return false; }
 }
 async function mpMake() {
-  if (!(await mpConnect())) return;
+  if (!needNick() || !(await mpConnect())) return;
   const L = NET.link;
   for (let k = 0; k < 8; k++) {
     const code = String(1000 + Math.floor(Math.random() * 9000));
     try {
-      const ok = await L.claim('rooms/' + code, () => ({ ts: L.now(), host: myInfo(), pick: { mode: 'classic', world: save.world } }));
+      const pick = { mode: 'classic', world: save.world };
+      const ok = await L.claim('rooms/' + code, () => ({ ts: L.now(), hostUid: L.uid, pl: { [L.uid]: myInfo() }, pick }));
       if (!ok) continue;
-      Object.assign(MPL, { code, role: 'host', round: 0, view: 'room', pick: { mode: 'classic', world: save.world } });
+      Object.assign(MPL, { code, role: 'host', round: 0, view: 'room', pick });
       L.dropOnLeave('rooms/' + code); mpWatch(); renderMp(); return;
     } catch (e) { break; }
   }
@@ -3242,33 +3326,38 @@ async function mpJoin() {
   const L = NET.link;
   try {
     const r = await L.get('rooms/' + code);
-    if (!r || !r.host) { MPL.view = 'join'; MPL.err = t('mpNoRoom'); renderMp(); sfx('bump'); return; }
-    if (r.guest && r.guest.uid !== L.uid) { MPL.view = 'join'; MPL.err = t('mpFull'); renderMp(); sfx('bump'); return; }
-    await L.set('rooms/' + code + '/guest', myInfo());
+    if (!r || !r.hostUid) { MPL.view = 'join'; MPL.err = t('mpNoRoom'); renderMp(); sfx('bump'); return; }
+    const ps = roomPlayers(r);
+    if (ps.length >= MP_MAX && !ps.some(p => p.uid === L.uid)) { MPL.view = 'join'; MPL.err = t('mpFull', MP_MAX); renderMp(); sfx('bump'); return; }
+    await L.set('rooms/' + code + '/pl/' + L.uid, myInfo());
     Object.assign(MPL, { code, role: 'guest', round: r.go ? r.go.round : 0, view: 'room' });
-    L.dropOnLeave('rooms/' + code + '/guest'); L.dropOnLeave('rooms/' + code + '/p/' + L.uid);
+    L.dropOnLeave('rooms/' + code + '/pl/' + L.uid); L.dropOnLeave('rooms/' + code + '/p/' + L.uid);
     mpWatch(); renderMp(); sfx('gift');
   } catch (e) { MPL.view = 'join'; MPL.err = t('mpNoNet'); renderMp(); }
 }
 function mpWatch() {
   if (MPL.off) MPL.off();
-  let hadFriend = false;
+  let known = new Set();
   MPL.off = NET.link.on(mpRoomPath(), r => {
     if (!MPL) return;
     const before = MPL.room; MPL.room = r;
-    if (!r || !r.host) { mpGone(t('mpClosed')); return; }
-    const fr = rivalInfo();
-    if (fr && !hadFriend) { hadFriend = true; if (MPL.role === 'host') { sfx('gift'); vib(30); mpFixPick(); } }
-    if (!fr && hadFriend) { hadFriend = false; if (MPG) { RV.gone = true; RV.st = RV.st === 'play' ? 'out' : RV.st; toast(t('mpLeft')); mpCheckEnd(); } }
-    if (r.go && r.go.round > MPL.round) { MPL.round = r.go.round; mpBegin(r.go); return; }
-    if (MPG && fr && r.p && r.p[fr.uid] && r.p[fr.uid].r === MPG.round) mpRival(r.p[fr.uid]);
-    if (activeOv === 'mpOv' && (!before || JSON.stringify([before.guest, before.host, before.pick]) !== JSON.stringify([r.guest, r.host, r.pick]))) renderMp();
+    if (!r || !r.hostUid || !r.pl || !r.pl[r.hostUid]) { mpGone(t('mpClosed')); return; }
+    const now = new Set(roomPlayers(r).map(p => p.uid));
+    const joined = [...now].filter(u => !known.has(u) && u !== NET.link.uid);
+    if (known.size && joined.length) { sfx('gift'); vib(20); }
+    for (const u of known) if (!now.has(u) && RIV.has(u)) { const R = RIV.get(u); R.gone = true; if (R.st === 'play') R.st = 'out'; toast(t('mpLeftName', R.nick)); }
+    known = now;
+    if (MPL.role === 'host' && joined.length) mpFixPick();
+    if (r.go && r.go.round > MPL.round) { MPL.round = r.go.round; if (r.go.ids && r.go.ids.includes(NET.link.uid)) { mpBegin(r.go); return; } }
+    if (MPG && r.p) for (const [u, R] of RIV) { const v = r.p[u]; if (v && v.r === MPG.round) mpRival(R, v); }
+    if (MPG) mpCheckEnd();
+    if (activeOv === 'mpOv' && (!before || JSON.stringify([before.pl, before.pick]) !== JSON.stringify([r.pl, r.pick]))) renderMp();
   });
 }
 function mpGone(msg) {
   const inGame = !!MPG;
   mpCleanup();
-  if (inGame) { RV.gone = true; toast(msg); return; }
+  if (inGame) { for (const R of RIV.values()) { R.gone = true; if (R.st === 'play') R.st = 'out'; } toast(msg); mpCheckEnd(); return; }
   MPL = { view: 'home', err: msg, typed: '' }; if (activeOv === 'mpOv') renderMp();
 }
 function mpCleanup() {
@@ -3276,50 +3365,48 @@ function mpCleanup() {
   if (MPL && MPL.code && NET.link) {
     const L = NET.link;
     if (MPL.role === 'host') L.remove(mpRoomPath()).catch(() => {});
-    else { L.remove(mpRoomPath() + '/guest').catch(() => {}); L.remove(mpRoomPath() + '/p/' + L.uid).catch(() => {}); }
+    else { L.remove(mpRoomPath() + '/pl/' + L.uid).catch(() => {}); L.remove(mpRoomPath() + '/p/' + L.uid).catch(() => {}); }
   }
   MPL = null;
 }
-function mpFixPick() { // keep the host's choice on a world both players have
-  const sw = sharedWorlds();
-  if (!sw.includes(MPL.pick.world)) MPL.pick.world = sw.includes(save.world) ? save.world : sw[0] || 'meadow';
+function mpFixPick() { // the host's world must be one somebody has
+  const aw = anyWorlds();
+  if (!aw.includes(MPL.pick.world)) MPL.pick.world = aw.includes(save.world) ? save.world : 'meadow';
   NET.link.set(mpRoomPath() + '/pick', MPL.pick).catch(() => {});
 }
 function mpStart() {
-  const fr = rivalInfo(); if (MPL.role !== 'host' || !fr) return;
+  const ps = roomPlayers(); if (MPL.role !== 'host' || ps.length < 2) return;
   mpFixPick();
-  const go = { round: (MPL.round || 0) + 1, seed: Math.floor(Math.random() * 2e9), startAt: NET.link.now() + 1600, mode: MPL.pick.mode, world: MPL.pick.world, secs: save.speedSecs };
+  const go = { round: (MPL.round || 0) + 1, seed: Math.floor(Math.random() * 2e9), startAt: NET.link.now() + 1600, mode: MPL.pick.mode, world: MPL.pick.world, secs: save.speedSecs, ids: ps.map(p => p.uid) };
   NET.link.set(mpRoomPath() + '/go', go).catch(() => {});
 }
 function mpBegin(go) {
-  const fr = rivalInfo(); if (!fr) return;
-  if (MPG) mpDropRival();
-  MPG = { seed: go.seed, startAt: go.startAt, world: go.world, mode: go.mode, secs: go.secs, round: go.round, rival: fr, go: false, cd: 0, result: null };
-  Object.assign(RV, { lane: 0, x: 0, y: 0, z: TOP.grass * Z, tx: 0, hop: null, st: 'play', sc: 0, ft: 0, gone: false, last: null });
+  const ps = roomPlayers().filter(p => go.ids.includes(p.uid));
+  mpDropRivals();
+  MPG = { seed: go.seed, startAt: go.startAt, world: go.world, mode: go.mode, secs: go.secs, round: go.round, players: ps, go: false, cd: 0, result: null, paid: null };
+  for (const p of ps) if (p.uid !== NET.link.uid) RIV.set(p.uid, { uid: p.uid, nick: cleanNick(p.nick) || t('player'), col: colorOf(p.uid, ps), info: p, mesh: null, tag: null, lane: 0, x: 0, y: 0, z: TOP.grass * Z, tx: 0, hop: null, st: 'play', sc: 0, ft: 0, gone: false, last: null, fade: 0 });
   closeAll(); state = 'title';
   startGame(go.mode);
 }
 function mpGameStarted() { // called by startGame once the course is built
-  RV.mesh = buildCharacter(MPG.rival.skin, MPG.rival.gear || []);
-  RV.mesh.userData.ghost = 1; scene.add(RV.mesh);
-  RV.x = RV.tx = 0; RV.y = 0; RV.z = TOP.grass * Z;
-  RV.tag = nameTag(t('friend'));
-  scene.add(RV.tag);
+  for (const R of RIV.values()) {
+    R.mesh = buildCharacter(R.info.skin, R.info.gear || []); scene.add(R.mesh);
+    R.tag = nameTag(R.nick, R.col); scene.add(R.tag);
+  }
   $('rivalHud').hidden = false; mpHud();
   mpSend({ l: 0, x: 0, sc: 0, st: 'play' });
-  $('pauseBtn').setAttribute('aria-label', t('menu'));
 }
-function nameTag(txt) {
+function nameTag(txt, col) {
   const c = document.createElement('canvas'); c.width = 256; c.height = 72; const x = c.getContext('2d');
-  x.font = 'bold 40px "Lilita One", Impact, sans-serif'; const w = Math.min(244, x.measureText(txt).width + 44);
-  x.fillStyle = '#ff4f8b'; x.beginPath(); x.roundRect ? x.roundRect(128 - w / 2, 6, w, 52, 26) : x.rect(128 - w / 2, 6, w, 52); x.fill();
+  x.font = 'bold 38px "Lilita One", Impact, sans-serif'; const w = Math.min(248, x.measureText(txt).width + 40);
+  x.fillStyle = col; x.beginPath(); if (x.roundRect) x.roundRect(128 - w / 2, 6, w, 52, 26); else x.rect(128 - w / 2, 6, w, 52); x.fill();
   x.beginPath(); x.moveTo(116, 56); x.lineTo(140, 56); x.lineTo(128, 70); x.fill();
-  x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 128, 33);
+  x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 128, 33, 236);
   const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), depthTest: false, transparent: true }));
   s.scale.set(64 * Z, 18 * Z, 1); s.renderOrder = 10; return s;
 }
 let mpSendT = 0, mpQueued = null;
-function mpSend(o) { // my position goes to the other phone (a few times a second at most)
+function mpSend(o) { // my position goes to the others (a few times a second at most)
   if (!MPG || !NET.link) return;
   MPG.me = Object.assign(MPG.me || { r: MPG.round, l: 0, x: 0, sc: 0, st: 'play' }, o, { r: MPG.round });
   const now = performance.now();
@@ -3327,102 +3414,105 @@ function mpSend(o) { // my position goes to the other phone (a few times a secon
   else mpQueued = 1;
   if (o.st) mpCheckEnd();
 }
-function mpRival(v) {
-  const prev = RV.last; RV.last = v;
-  if (v.l !== RV.lane && v.st === 'play') { // the friend moved to another row: show the move
+function mpRival(R, v) {
+  const prev = R.last; R.last = v;
+  const moved = v.l !== R.lane || (v.d && prev && v.x !== prev.x && v.l === prev.l);
+  if (moved && v.st === 'play') {
     const L = laneAt(v.l);
-    RV.hop = { t0: performance.now(), fx: RV.x, fy: RV.y, fz: RV.z, tx: v.x * 1, ty: v.l * LW, tz: (L ? L.top : TOP.grass) * Z, style: moveStyle(MPG.rival.skin) };
-    RV.mesh && (RV.mesh.rotation.z = { up: 0, down: PI, left: PI / 2, right: -PI / 2 }[v.d] ?? RV.mesh.rotation.z);
-    RV.lane = v.l;
-  } else if (v.d && prev && v.x !== prev.x && v.l === prev.l && v.st === 'play') { // sideways
-    const L = laneAt(v.l);
-    RV.hop = { t0: performance.now(), fx: RV.x, fy: RV.y, fz: RV.z, tx: v.x * 1, ty: v.l * LW, tz: (L ? L.top : TOP.grass) * Z, style: moveStyle(MPG.rival.skin) };
-    if (RV.mesh) RV.mesh.rotation.z = { left: PI / 2, right: -PI / 2 }[v.d] ?? RV.mesh.rotation.z;
+    R.hop = { t0: performance.now(), fx: R.x, fy: R.y, fz: R.z, tx: +v.x, ty: v.l * LW, tz: (L ? L.top : TOP.grass) * Z, style: moveStyle(R.info.skin) };
+    const f = { up: 0, down: PI, left: PI / 2, right: -PI / 2 }[v.d];
+    if (R.mesh && f !== undefined) R.mesh.rotation.z = f;
+    R.lane = v.l;
   }
-  RV.tx = v.x;
-  RV.sc = Math.max(RV.sc, v.sc || 0);
-  if (v.st && v.st !== RV.st) {
-    RV.st = v.st; RV.ft = v.ft || 0;
-    if (v.st === 'fin' && SPD && state === 'play') die('beaten');
-    else if (v.st === 'fin') toast(t('friendFin'));
-    mpCheckEnd();
-  }
+  R.tx = v.x; R.sc = Math.max(R.sc, v.sc || 0);
+  if (v.st && v.st !== R.st) { R.st = v.st; R.ft = v.ft || 0; if (v.st === 'fin') toast(t('nameFin', R.nick)); }
   mpHud();
 }
 function updateRival(dt) {
   if (mpQueued && performance.now() - mpSendT > 90 && MPG.me) { mpSendT = performance.now(); mpQueued = null; NET.link.set(mpRoomPath() + '/p/' + NET.link.uid, MPG.me).catch(() => {}); }
-  if (P.pad && state === 'play' && performance.now() - mpSendT > 220) mpSend({ x: Math.round(P.x) }); // riding a log: keep the friend's view in step
-  if (!RV.mesh) return;
-  const ud = RV.mesh.userData, L = laneAt(RV.lane);
-  if (RV.hop) {
-    const h = RV.hop, k = Math.min((performance.now() - h.t0) / HOP_MS, 1), m = moveAnim(h.style, k, ud);
-    RV.x = lerp(h.fx, h.tx, m.p); RV.y = lerp(h.fy, h.ty, m.p); RV.z = lerp(h.fz, h.tz, m.p) + m.z;
-    if (k >= 1) { RV.hop = null; ud.rig.rotation.z = 0; }
-  } else {
-    settle(ud);
-    if (L && L.type === 'river' && RV.st === 'play') RV.tx += L.dir * L.speed * dt; // drifting on a log
-    RV.x += (RV.tx - RV.x) * Math.min(1, dt * 0.012);
-    RV.y = RV.lane * LW; RV.z = (L ? L.top : TOP.grass) * Z + (L && L.type === 'river' ? 1.5 * Z : 0);
+  if (P.pad && state === 'play' && performance.now() - mpSendT > 220) mpSend({ x: Math.round(P.x) }); // riding a log: keep the others' view in step
+  for (const R of RIV.values()) {
+    if (!R.mesh) continue;
+    const ud = R.mesh.userData, L = laneAt(R.lane);
+    if (R.hop) {
+      const h = R.hop, k = Math.min((performance.now() - h.t0) / HOP_MS, 1), m = moveAnim(h.style, k, ud);
+      R.x = lerp(h.fx, h.tx, m.p); R.y = lerp(h.fy, h.ty, m.p); R.z = lerp(h.fz, h.tz, m.p) + m.z;
+      if (k >= 1) { R.hop = null; ud.rig.rotation.z = 0; }
+    } else {
+      settle(ud);
+      if (L && L.type === 'river' && R.st === 'play') R.tx += L.dir * L.speed * dt; // drifting on a log
+      R.x += (R.tx - R.x) * Math.min(1, dt * 0.012);
+      R.y = R.lane * LW; R.z = (L ? L.top : TOP.grass) * Z + (L && L.type === 'river' ? 1.5 * Z : 0);
+    }
+    const out = R.st === 'out';
+    if (out) R.fade += dt; else R.fade = 0;
+    R.mesh.position.set(R.x, R.y, R.z);
+    const vis = !!(L && L.on) && R.fade < 900;
+    R.mesh.visible = R.tag.visible = vis;
+    if (out) ud.rig.scale.setScalar(Math.max(0.05, 1 - R.fade / 900));
+    else if (R.st === 'fin') R.mesh.rotation.z += dt * 0.006;
+    R.tag.position.set(R.x, R.y, R.z + 44 * Z);
+    animExtras(ud, gt);
   }
-  const out = RV.st !== 'play';
-  RV.mesh.position.set(RV.x, RV.y, RV.z);
-  const vis = !!(L && L.on) && !(out && RV.st !== 'fin' && (RV.fade = (RV.fade || 0) + dt) > 900);
-  if (!out) RV.fade = 0;
-  RV.mesh.visible = vis; RV.tag.visible = vis;
-  if (out && RV.st !== 'fin') ud.rig.scale.setScalar(Math.max(0.05, 1 - (RV.fade || 0) / 900));
-  else if (RV.st === 'fin') RV.mesh.rotation.z += dt * 0.006;
-  RV.tag.position.set(RV.x, RV.y, RV.z + 44 * Z);
-  animExtras(ud, gt);
 }
-function mpTick() { // countdown before a 2-player Classic or Arcade game
+function mpTick() { // countdown before a multiplayer Classic or Arcade game
   if (!MPG || SPD || MPG.go || state !== 'play') return;
   laneEnter = gt;
   const left = Math.ceil((3000 - gt) / 1000);
   if (left !== MPG.cd && left > 0) { MPG.cd = left; toast(String(left)); sfx('beep'); }
   if (gt >= 3000) { MPG.go = true; toast(t('go')); sfx('start'); vib(40); }
 }
-function mpHud() {
-  if (!MPG) return;
-  const fr = skinById(MPG.rival.skin).name, mark = RV.st === 'fin' ? ' 🏁' : RV.st === 'out' ? ' ✖' : '';
-  $('rivalHud').textContent = t('friend') + ' (' + fr + '): ' + RV.sc + mark;
-}
-function mpOutcome() { // 'win' | 'lose' | 'tie' | null (still playing)
-  const me = MPG && MPG.me; if (!me || me.st === 'play') return null;
-  const rv = RV.st;
-  if (SPD) {
-    if (me.st === 'fin' && (rv !== 'fin' || me.ft < RV.ft)) return 'win';
-    if (rv === 'fin' && (me.st !== 'fin' || RV.ft < me.ft)) return 'lose';
-    if (me.st === 'fin' && rv === 'fin') return 'tie';
-  }
-  if (rv === 'play' && !RV.gone) return null;
-  const a = me.sc || score, b = RV.sc;
-  return a > b ? 'win' : a < b ? 'lose' : 'tie';
+function standings() { // everyone, best first, with places (ties share a place)
+  if (!MPG) return [];
+  const me = MPG.me || { st: 'play', sc: 0 };
+  const all = [{ uid: NET.link.uid, nick: myNick(), col: colorOf(NET.link.uid, MPG.players), st: me.st, sc: Math.max(me.sc || 0, score), ft: me.ft || 0, me: true }]
+    .concat([...RIV.values()].map(R => ({ uid: R.uid, nick: R.nick, col: R.col, st: R.st, sc: R.sc, ft: R.ft, gone: R.gone })));
+  const key = e => SPD && e.st === 'fin' ? -1e9 + e.ft : -e.sc;
+  all.sort((a, b) => key(a) - key(b));
+  all.forEach((e, i) => { e.place = i && key(all[i - 1]) === key(e) ? all[i - 1].place : i + 1; });
+  return all;
 }
 function mpCheckEnd() {
   if (!MPG) return;
-  const o = mpOutcome();
-  if (o && !MPG.result) { MPG.result = o; if (o === 'win') { sfx('best'); vib([30, 40, 80]); } }
+  const all = standings(), done = all.every(e => e.st !== 'play');
+  if (done && !MPG.result) {
+    const me = all.find(e => e.me);
+    MPG.result = me.place;
+    const fair = all.length >= 2 && all.every(e => e.sc >= MP_MIN_ROWS || e.st === 'fin');
+    MPG.paid = fair ? (MP_PRIZE[me.place - 1] || 0) : -1;
+    if (MPG.paid > 0) { save.coins += MPG.paid; persist(); updateHUD(); }
+    if (me.place === 1) { sfx('best'); vib([30, 40, 80]); } else sfx('gift');
+  }
   mpHud();
   if (activeOv === 'overOv') fillOver();
+}
+const ordinal = n => isEs() ? n + '.º' : n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th');
+function mpHud() {
+  if (!MPG) return;
+  const all = standings(), me = all.find(e => e.me);
+  $('rivalHud').innerHTML = `<b class="place">${t('placeOf', ordinal(me.place), all.length)}</b>` +
+    all.filter(e => !e.me).map(e => `<span style="background:${e.col}">${esc(e.nick)} ${e.sc}${e.st === 'fin' ? ' 🏁' : e.st === 'out' ? ' ✖' : ''}</span>`).join('');
 }
 function fillMpOver() {
   const box = $('mpResult'); box.hidden = !MPG;
   $('bonusBtn').hidden = $('bonusBtn').hidden || !!MPG; $('overChars').hidden = !!MPG;
   $('retryBtn').textContent = t(MPG ? 'rematch' : 'playAgain'); $('menuBtn').textContent = t(MPG ? 'leave' : 'menu');
   if (!MPG) return;
-  const o = mpOutcome(), fr = skinById(MPG.rival.skin).name;
-  const val = (st, sc, ft) => SPD && st === 'fin' ? fmtTime(ft) : String(sc);
-  const head = o ? t(o === 'win' ? 'mpWin' : o === 'lose' ? 'mpLose' : 'mpTie') : t('mpStill');
-  box.className = o || 'wait'; $('speedRecs').hidden = true;
-  box.innerHTML = `<b>${o === 'win' ? '🏆 ' : ''}${head}</b><div class="vs"><span><i>${t('you')}</i><em>${val(MPG.me.st, MPG.me.sc || score, MPG.me.ft)}</em></span><span><i>${t('friend')} · ${fr}</i><em>${val(RV.st, RV.sc, RV.ft)}${RV.st === 'play' && !RV.gone ? '…' : ''}</em></span></div><small>${t(SPD ? 'mpSpeedRule' : 'mpScoreRule')}</small>`;
-  const rm = $('retryBtn'); rm.disabled = !o && !RV.gone;
+  $('speedRecs').hidden = true;
+  const all = standings(), done = MPG.result != null, me = all.find(e => e.me);
+  const head = !done ? t('mpStill') : me.place === 1 ? (all.filter(e => e.place === 1).length > 1 ? t('mpTie') : t('mpWin')) : t('mpPlace', ordinal(me.place));
+  const val = e => SPD && e.st === 'fin' ? fmtTime(e.ft) : String(e.sc);
+  box.className = !done ? 'wait' : me.place === 1 ? 'win' : 'lose';
+  const prize = !done ? t('mpPrizeRule', MP_MIN_ROWS) : MPG.paid > 0 ? t('mpPrize', MPG.paid) : MPG.paid === 0 ? t('mpNoPrize') : t('mpUnfair', MP_MIN_ROWS);
+  box.innerHTML = `<b>${done && me.place === 1 ? '🏆 ' : ''}${head}</b><ol class="stand">${all.map(e => `<li class="${e.me ? 'me' : ''}"><em>${done || e.st !== 'play' ? e.place : '·'}</em><i style="background:${e.col}"></i><span>${esc(e.me ? t('you') + ' (' + e.nick + ')' : e.nick)}</span><b>${val(e)}${e.st === 'play' ? '…' : e.st === 'fin' ? ' 🏁' : ''}</b></li>`).join('')}</ol><small class="${MPG.paid > 0 ? 'won' : ''}">${prize}</small><small>${t(SPD ? 'mpSpeedRule' : 'mpScoreRule')}</small>`;
+  $('retryBtn').disabled = !done;
 }
-function mpDropRival() {
-  if (RV.mesh) scene.remove(RV.mesh); if (RV.tag) { scene.remove(RV.tag); RV.tag.material.map.dispose(); RV.tag.material.dispose(); }
-  RV.mesh = RV.tag = null;
+function mpDropRivals() {
+  for (const R of RIV.values()) { if (R.mesh) scene.remove(R.mesh); if (R.tag) { scene.remove(R.tag); R.tag.material.map.dispose(); R.tag.material.dispose(); } }
+  RIV.clear();
 }
 function mpEndGame(keepRoom) { // leaving a game (or the room)
-  if (MPG) { mpDropRival(); MPG = null; $('rivalHud').hidden = true; applyWorld(); resetGame(); }
+  if (MPG) { mpDropRivals(); MPG = null; $('rivalHud').hidden = true; applyWorld(); resetGame(); }
   if (!keepRoom && MPL) mpCleanup();
 }
 function mpRematch() {
@@ -3430,40 +3520,41 @@ function mpRematch() {
   if (!MPL) return;
   MPL.view = 'room'; renderMp(); openOv('mpOv');
 }
-/* the 2-player screen */
+/* the multiplayer screen */
 function renderMp() {
   const el = $('mpBody'); if (!MPL) MPL = { view: 'home', err: '', typed: '' };
-  const v = MPL.view, err = MPL.err ? `<p class="mp-err">${MPL.err}</p>` : '';
+  const v = MPL.view, err = MPL.err ? `<p class="mp-err">${esc(MPL.err)}</p>` : '';
   let h = '';
   if (v === 'setup') h = `<p>${t('mpNotSet')}</p>`;
-  else if (v === 'home') h = `<p>${t('mpIntro')}</p>${err}<button class="btn green big" data-mp="make">${t('mpMake')}</button><button class="btn blue big" data-mp="join">${t('mpJoin')}</button>`;
+  else if (v === 'home') h = `<p>${t('mpIntro', MP_MAX)}</p><label class="mp-name"><small>${t('mpYourName')}</small><input id="mpNick" maxlength="12" autocomplete="off" autocapitalize="words" spellcheck="false" value="${esc(save.nick || '')}" placeholder="${esc(t('mpNameHint'))}"></label>${err}<button class="btn green big" data-mp="make">${t('mpMake')}</button><button class="btn blue big" data-mp="join">${t('mpJoin')}</button>`;
   else if (v === 'connecting') h = `<p class="mp-wait">${t('mpConnecting')}</p>`;
   else if (v === 'join') {
     const d = MPL.typed.padEnd(4, ' ').split('').map(c => `<i>${c.trim()}</i>`).join('');
     h = `<p>${t('mpEnter')}</p><div class="mp-code">${d}</div>${err}<div class="pad">${[1, 2, 3, 4, 5, 6, 7, 8, 9, '⌫', 0, '✓'].map(k => `<button class="btn ${k === '✓' ? 'green' : k === '⌫' ? 'orange' : 'blue'} sm" data-key="${k}" ${k === '✓' && MPL.typed.length < 4 ? 'disabled' : ''}>${k}</button>`).join('')}</div>`;
   } else if (v === 'room') {
-    const r = MPL.room || {}, fr = rivalInfo(), me = MPL.role === 'host' ? r.host : r.guest;
-    const who = (x, lbl) => `<div class="mp-pl ${x ? '' : 'empty'}"><i>${lbl}</i><b>${x ? skinById(x.skin).name : t('mpWaitFriend')}</b></div>`;
-    h = `<div class="mp-codebox"><small>${t('mpCode')}</small><div class="mp-code big">${MPL.code.split('').map(c => `<i>${c}</i>`).join('')}</div>${MPL.role === 'host' ? `<small>${t('mpTell')}</small>` : ''}</div>`;
-    h += `<div class="mp-pls">${who(me, t('you'))}${who(fr, t('friend'))}</div>`;
-    const pick = (MPL.role === 'host' ? MPL.pick : r.pick) || { mode: 'classic', world: 'meadow' };
-    if (fr) {
-      const modes = ['classic', 'arcade', 'speed'].map(m => `<button class="chip ${pick.mode === m ? 'on' : ''}" data-mode="${m}" ${MPL.role !== 'host' ? 'disabled' : ''}>${t(m === 'speed' ? 'speedRun' : m)}</button>`).join('');
-      const worlds = sharedWorlds().map(w => `<button class="chip ${pick.world === w ? 'on' : ''}" data-world="${w}" ${MPL.role !== 'host' ? 'disabled' : ''}>${WORLDS.find(x => x.id === w).name}</button>`).join('');
-      h += `<div class="mp-sec"><small>${t('mpMode')}</small><div class="chips">${modes}</div></div><div class="mp-sec"><small>${t('mpWorld')} · ${t('mpBoth')}</small><div class="chips">${worlds}</div></div>`;
-      h += `<p class="mp-rule">${t(pick.mode === 'speed' ? 'mpSpeedRule' : 'mpScoreRule')}${pick.mode === 'speed' ? ' (' + fmtTime((MPL.role === 'host' ? save.speedSecs : (r.go && r.go.secs) || save.speedSecs) * 1000).replace('.0', '') + ')' : ''}</p>`;
-      h += MPL.role === 'host' ? `<button class="btn green big" data-mp="start">${t('mpStart')}</button>` : `<p class="mp-wait">${t('mpWaitHost')}</p>`;
+    const r = MPL.room || {}, ps = roomPlayers(r), host = MPL.role === 'host';
+    h = `<div class="mp-codebox"><small>${t('mpCode')}</small><div class="mp-code big">${MPL.code.split('').map(c => `<i>${c}</i>`).join('')}</div>${host ? `<small>${t('mpTell')}</small>` : ''}</div>`;
+    h += `<div class="mp-pls">${ps.map(p => `<div class="mp-pl"><i style="background:${colorOf(p.uid, ps)}"></i><b>${esc(cleanNick(p.nick) || t('player'))}${p.uid === NET.link.uid ? ' · ' + t('you') : ''}</b><small>${esc(skinById(p.skin).name)}${p.uid === r.hostUid ? ' · ★' : ''}</small></div>`).join('')}</div><small class="mp-count">${t('mpCount', ps.length, MP_MAX)}</small>`;
+    const pick = (host ? MPL.pick : r.pick) || { mode: 'classic', world: 'meadow' };
+    if (ps.length >= 2) {
+      const modes = ['classic', 'arcade', 'speed'].map(m => `<button class="chip ${pick.mode === m ? 'on' : ''}" data-mode="${m}" ${!host ? 'disabled' : ''}>${t(m === 'speed' ? 'speedRun' : m)}</button>`).join('');
+      const worlds = anyWorlds().map(w => `<button class="chip ${pick.world === w ? 'on' : ''}" data-world="${w}" ${!host ? 'disabled' : ''}>${WORLDS.find(x => x.id === w).name}</button>`).join('');
+      h += `<div class="mp-sec"><small>${t('mpMode')}</small><div class="chips">${modes}</div></div><div class="mp-sec"><small>${t('mpWorld')} · ${t('mpAny')}</small><div class="chips">${worlds}</div></div>`;
+      h += `<p class="mp-rule">${t(pick.mode === 'speed' ? 'mpSpeedRule' : 'mpScoreRule')}${pick.mode === 'speed' ? ' (' + fmtTime((host ? save.speedSecs : (r.go && r.go.secs) || save.speedSecs) * 1000).replace('.0', '') + ')' : ''}<br>${t('mpPrizeRule', MP_MIN_ROWS)}</p>`;
+      const hostNick = (ps.find(p => p.uid === r.hostUid) || {}).nick;
+      h += host ? `<button class="btn green big" data-mp="start">${t('mpStart')}</button>` : `<p class="mp-wait">${t('mpWaitHost', esc(cleanNick(hostNick) || t('player')))}</p>`;
     } else h += `<p class="mp-wait">${t('mpWaitFriend')}</p>`;
   }
   el.innerHTML = h;
   $('mpBack').textContent = t(v === 'room' ? 'leave' : 'close');
-  const f = el.querySelector('button:not([disabled])'); if (f && (R1 || !TOUCH)) f.focus({ preventScroll: true });
+  const nk = $('mpNick'); if (nk) nk.addEventListener('change', () => { save.nick = cleanNick(nk.value); nk.value = save.nick; persist(); });
+  const f = el.querySelector('button:not([disabled])'); if (f && (R1 || !TOUCH) && v !== 'home') f.focus({ preventScroll: true });
 }
 $('mpBody').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || b.disabled || !MPL) return;
   sfx('ui');
   if (b.dataset.mp === 'make') mpMake();
-  else if (b.dataset.mp === 'join') { MPL.view = 'join'; MPL.err = ''; MPL.typed = ''; renderMp(); }
+  else if (b.dataset.mp === 'join') { if (!needNick()) return; MPL.view = 'join'; MPL.err = ''; MPL.typed = ''; renderMp(); }
   else if (b.dataset.mp === 'start') mpStart();
   else if (b.dataset.key !== undefined) {
     const k = b.dataset.key; MPL.err = '';
@@ -3476,6 +3567,7 @@ document.addEventListener('keydown', e => { // typing the code with a keyboard
   if (activeOv !== 'mpOv' || !MPL || MPL.view !== 'join') return;
   if (/^[0-9]$/.test(e.key) && MPL.typed.length < 4) { MPL.typed += e.key; MPL.err = ''; renderMp(); e.preventDefault(); }
   else if (e.key === 'Backspace') { MPL.typed = MPL.typed.slice(0, -1); renderMp(); e.preventDefault(); }
+  else if (e.key === 'Enter' && MPL.typed.length === 4) { mpJoin(); e.preventDefault(); }
 });
 $('mpBack').onclick = () => {
   sfx('ui');
@@ -3488,7 +3580,7 @@ $('vsBtn').onclick = openTwo;
 if (TEST) { // test mode: unlock every character, piece of gear and world
   save.owned = SKINS.map(x => x.id); save.gearOwned = GEAR.map(x => x.id); save.worlds = WORLDS.map(x => x.id);
   save.coins = Math.max(save.coins, 9999); save.gift = ''; persist();
-  window.__hop = { lanes: () => lanes.slice(0, 30).map(L => [L.type, ...(L.type === 'road' || L.type === 'river' ? L.items.map(v => Math.round(v.position.x)) : []), L.train ? (L.active ? Math.round(L.train.position.x) : L.warn ? 'w' : '-') : '', ...(L.pads ? L.pads.map(p => p.phase[0]) : [])]), gt: () => gt, state: () => state, rv: () => ({ lane: RV.lane, x: Math.round(RV.x), st: RV.st, sc: RV.sc }), me: () => ({ lane: P.lane, x: Math.round(P.x), score }), out: () => MPG && mpOutcome(), move: d => tryMove(d), kill: () => die('car') };
+  window.__hop = { lanes: () => lanes.slice(0, 30).map(L => [L.type, ...(L.type === 'road' || L.type === 'river' ? L.items.map(v => Math.round(v.position.x)) : []), L.train ? (L.active ? Math.round(L.train.position.x) : L.warn ? 'w' : '-') : '', ...(L.pads ? L.pads.map(p => p.phase[0]) : [])]), gt: () => gt, state: () => state, rv: () => [...RIV.values()].map(R => ({ nick: R.nick, lane: R.lane, x: Math.round(R.x), st: R.st, sc: R.sc })), stand: () => standings().map(e => [e.nick, e.place, e.sc, e.st]), paid: () => MPG && MPG.paid, me: () => ({ lane: P.lane, x: Math.round(P.x), score }), out: () => MPG && MPG.result, move: d => tryMove(d), showcase: () => { const g = new THREE.Group(); const a = SchoolBus(), b = SchoolBus({ snow: true, chains: true }), c = XmasTrain(); a.position.set(-60 * Z, 3 * LW, TOP.road * Z); b.position.set(60 * Z, 4 * LW, TOP.road * Z); c.position.set(-20 * Z, 6 * LW, TOP.rail * Z); g.add(a, b, c); scene.add(g); camT.y = 4.5 * LW; return 1; }, kill: () => die('timeout') };
   const b = document.createElement('div'); b.id = 'testBadge'; b.textContent = t('testMode'); document.body.appendChild(b);
 }
 applyLang(); applyWorld(); refreshTitle(); resetGame(); resize();

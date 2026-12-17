@@ -358,7 +358,9 @@ body:has(#timer:not([hidden])) #trainBanner{top:calc(122px + env(safe-area-inset
 .r1 #bests{line-height:1.15}.r1 #bests .spd{margin-top:0}.r1 #hero{height:78px;min-height:56px;max-height:80px}.r1 #title{padding-bottom:4px}
 /* 2 players */
 .btn.pink{--a:#ff8fc0;--b:#ff4f8b;--sh:#c22a63}
-#rivalHud{margin-top:4px;display:inline-block;background:#ff4f8b;color:#fff;font-size:14px;font-weight:700;padding:3px 10px;border-radius:12px;box-shadow:0 2px 0 #c22a63;max-width:62vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rivalHud{margin-top:4px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;max-width:60vw}
+#rivalHud span,#rivalHud .place{display:inline-block;color:#fff;font-size:13px;font-weight:700;padding:2px 9px;border-radius:10px;box-shadow:0 2px 0 rgba(0,0,0,.25);max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rivalHud .place{background:#21324d;font-size:14px}
 .card.mp p{margin:0;font-size:16px}
 .card.mp .btn.big{width:100%;max-width:280px}
 .mp-err{color:var(--red);font-weight:700}
@@ -393,7 +395,7 @@ body:has(#timer:not([hidden])) #trainBanner{top:calc(122px + env(safe-area-inset
 #mpResult .vs em{font-style:normal;font:26px "Lilita One"}
 #mpResult small{font-size:12px;color:#5b6b85}
 .btn[disabled]{filter:grayscale(.6);opacity:.6}
-.r1 #rivalHud{font-size:9px;padding:1px 6px;border-radius:8px}
+.r1 #rivalHud span{display:none}.r1 #rivalHud .place{font-size:9px;padding:1px 6px;border-radius:7px}
 .r1 .card.mp p{font-size:11px}
 .r1 .mp-code i{width:30px;height:36px;font-size:22px;border-radius:8px}
 .r1 .mp-code.big i{width:34px;height:40px;font-size:26px}
@@ -404,3 +406,26 @@ body:has(#timer:not([hidden])) #trainBanner{top:calc(122px + env(safe-area-inset
 .r1 .card.mp .btn.big{font-size:16px;min-height:34px;padding:4px}
 .r1 #mpResult{padding:5px;gap:3px}.r1 #mpResult>b{font-size:18px}.r1 #mpResult .vs em{font-size:16px}.r1 #mpResult .vs i,.r1 #mpResult small{font-size:9px}
 .r1 .t-menu .row:nth-child(2){flex-wrap:nowrap;gap:3px}.r1 .t-menu .row:nth-child(2) .btn.sm{font-size:10px;padding:4px 5px;min-height:26px;white-space:nowrap}.r1 .t-menu .row:nth-child(2) .btn.sm svg{display:none}
+
+.mp-name{display:flex;flex-direction:column;gap:4px;width:100%;max-width:280px;text-align:left}
+.mp-name small{color:#5b6b85;font-size:13px}
+.mp-name input{font:600 20px Fredoka,sans-serif;padding:10px 14px;border-radius:14px;border:0;box-shadow:inset 0 0 0 3px #bcd3ea;color:var(--ink);background:#fff;width:100%}
+.mp-name input:focus{outline:none;box-shadow:inset 0 0 0 3px #ff4f8b}
+.mp-pls{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}
+.mp-pl{position:relative;padding:6px 8px 6px 22px;text-align:left}
+.mp-pl>i{position:absolute;left:8px;top:50%;width:9px;height:9px;margin-top:-5px;border-radius:50%}
+.mp-pl small{font-size:11px;color:#5b6b85}
+.mp-pl b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mp-count{color:#5b6b85;font-size:12px}
+.stand{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;width:100%}
+.stand li{display:flex;align-items:center;gap:8px;background:#edf6ff;border-radius:10px;padding:5px 8px;text-align:left}
+.stand li.me{box-shadow:inset 0 0 0 2px #ff4f8b;background:#fff}
+.stand em{font:20px "Lilita One";font-style:normal;width:22px;text-align:center}
+.stand li>i{width:10px;height:10px;border-radius:50%;flex:none}
+.stand span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+.stand b{font:20px "Lilita One"}
+#mpResult small.won{color:#1f9e4d;font-weight:700;font-size:14px}
+.r1 .mp-name input{font-size:13px;padding:5px 8px;border-radius:9px}.r1 .mp-name small{font-size:9px}
+.r1 .mp-pls{gap:3px}.r1 .mp-pl{padding:2px 4px 2px 16px}.r1 .mp-pl>i{left:5px;width:7px;height:7px}.r1 .mp-pl small,.r1 .mp-count{font-size:8px}
+.r1 .stand li{padding:2px 5px;gap:4px}.r1 .stand em,.r1 .stand b{font-size:12px}.r1 .stand span{font-size:10px}
+.r1 .mp-rule{font-size:9px!important;line-height:1.25}
