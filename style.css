@@ -429,3 +429,10 @@ body:has(#timer:not([hidden])) #trainBanner{top:calc(122px + env(safe-area-inset
 .r1 .mp-pls{gap:3px}.r1 .mp-pl{padding:2px 4px 2px 16px}.r1 .mp-pl>i{left:5px;width:7px;height:7px}.r1 .mp-pl small,.r1 .mp-count{font-size:8px}
 .r1 .stand li{padding:2px 5px;gap:4px}.r1 .stand em,.r1 .stand b{font-size:12px}.r1 .stand span{font-size:10px}
 .r1 .mp-rule{font-size:9px!important;line-height:1.25}
+[data-world=cannery] #title{background:linear-gradient(#59616e,#8d96a3 58%,#c2c8d0)}
+[data-world=cannery] .h1{background:linear-gradient(#b7bcc5,#8d929b)}[data-world=cannery] .h2{background:linear-gradient(#a8adb6,#7d828c)}
+[data-world=cannery] .sun{background:radial-gradient(#fffbe8,#ffd66b 55%,#ffb02e);box-shadow:0 0 40px 10px rgba(255,214,107,.5);border-radius:8px}
+[data-world=cannery] .cloud{display:none}
+#edges{position:fixed;inset:0;pointer-events:none;z-index:12}
+#edges .edge{position:absolute;transform:translate(-50%,-50%);color:#fff;font:700 13px Fredoka,sans-serif;padding:3px 9px;border-radius:12px;box-shadow:0 2px 0 rgba(0,0,0,.3);white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis;opacity:.92}
+.r1 #edges .edge{font-size:9px;padding:1px 5px;border-radius:7px}

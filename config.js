@@ -34,6 +34,10 @@ window.GAME_CONFIG = {
   // place to win coins (stops people from getting free coins by standing still).
   prizeRows: 3,
 
+  // ---- Cannery world -------------------------------------------------
+  // How many rows from the start to the EXIT (40 to 600).
+  canneryRows: 150,
+
   // ---- Names ---------------------------------------------------------
   // Change any name on the right. Don't change the word on the left
   // (that's how the game knows which one it is).
@@ -159,6 +163,7 @@ window.GAME_CONFIG = {
     desert      : "Desert",
     space       : "Outer Space",
     rainforest  : "Tropical Rainforest",
+    cannery     : "Crossy Cannery",
   },
 
   // ---- Spanish names (shown when the game is set to Español) -------
@@ -248,6 +253,7 @@ window.GAME_CONFIG = {
     desert      : "Desierto",
     space       : "Espacio Exterior",
     rainforest  : "Selva Tropical",
+    cannery     : "Enlatadora Crossy",
     alligator   : "Caimán",
     yeti        : "Yeti",
     tiger       : "Tigre",

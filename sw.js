@@ -1,5 +1,5 @@
-// Offline support. When you upload an update, change the version below (hopper-v6 -> hopper-v7).
-const CACHE = 'hopper-v6';
+// Offline support. When you upload an update, change the version below (hopper-v8 -> hopper-v9).
+const CACHE = 'hopper-v8';
 const CORE = ['./', './index.html', './style.css', './script.js', './config.js', './firebase-config.js', './net.js', './music-data.js', './lib/three.min.js', './lib/midiplayer.js',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-192.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 self.addEventListener('install', e => {
@@ -11,8 +11,9 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
-  // newest copy first, saved copy when offline
-  e.respondWith(fetch(req).then(r => {
+  // newest copy first (always checked with the server), saved copy when offline
+  const own = req.url.startsWith(self.location.origin);
+  e.respondWith(fetch(req, own ? { cache: 'no-cache' } : undefined).then(r => {
     if (r.ok && (req.url.startsWith(self.location.origin) || /fonts\.(googleapis|gstatic)\.com/.test(req.url))) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return r;
   }).catch(() => caches.match(req).then(hit => hit || caches.match('./index.html'))));

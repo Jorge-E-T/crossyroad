@@ -96,6 +96,8 @@ const STR = {
     player: 'Player', mpYourName: 'Your nickname', mpNameHint: 'Type a name', mpNeedName: 'Type a nickname first.', mpLeftName: '{0} left the game', nameFin: '{0} crossed the finish!',
     mpAny: 'any world someone has (just for this game)', mpCount: '{0} of {1} players', mpPlace: '{0} place', placeOf: '{0} of {1}',
     mpPrizeRule: 'Prizes: 1st +30, 2nd +15, 3rd +5 coins, if everyone reaches {0} rows.', mpPrize: 'You won +{0} coins!', mpNoPrize: 'No coin prize for this place.', mpUnfair: 'No coin prizes: everyone must reach {0} rows.',
+    exitLine: 'EXIT in {0} rows', escaped: 'ESCAPED!', coinsGot: '{0} coins', escapeLine: 'Best escape: {0}',
+    mpExitRule: 'Reach the EXIT to win. If more than one player gets out, most coins wins. Everyone else is placed by rows.',
     records: 'Fastest times ({0})', go: 'GO!',
     skip: 'Skip', tutorial: 'Play the tutorial', tutStep: 'Lesson {0} of {1}', tutGood: 'Great!', tutDone: "You're ready. Go!",
     tut0T: 'Tap the screen to hop forward. Hop 3 times!', tut1T: 'Swipe left, then right, to move sideways.', tut2T: 'Swipe down to step back.',
@@ -118,10 +120,17 @@ const STR = {
     helpR1: ['<b>Scroll wheel</b> up hops forward, down hops back.', '<b>Side button</b> hops forward. <b>Hold it</b> to pause.', '<b>Swipe</b> the screen up, left or right too.'],
     helpT: ['<b>Tap</b> or <b>swipe up</b> to hop forward.', '<b>Swipe left or right</b> to step sideways, <b>down</b> to step back.'],
     helpK: ['<b>Arrow keys</b> or <b>WASD</b> to hop. <b>Space</b> hops forward. <b>Esc</b> pauses.'],
-    help: ['<b>Classic</b>: move any way. <b>Arcade</b>: forward only, and you step around trees by yourself.', 'Watch for the <b>flashing lights</b>: a train is coming.',
-      'Land on the <b>lily pads</b> to cross rivers. Don\'t ride them off the edge!', 'Wait too long and the <b>eagle</b> swoops in.',
-      'Grab <b>coins</b> to unlock characters, gear and <b>worlds</b>. Every 25 rows gives +5 coins.', 'Tap <b>Gift</b> once a day to pull the <b>prize machine</b> lever for coins, a character or gear.',
-      'Gear you wear (hats, glasses, capes...) shows on your character in the game.', 'Unlock <b>worlds</b> like Winter, Desert, Space and the Rainforest. In the rainforest you can ride the <b>canoes</b>.', 'In <b>Speed Run</b>, reach the finish banner before the clock runs out. Your fastest times are saved. Change the time in Settings.', 'Every character moves its own way: birds fly, people walk, cars roll, snails crawl, tigers pounce...'],
+    help: ['<b>Classic</b>: hop forward, sideways or back. <b>Arcade</b>: forward only, and you step around trees by yourself.',
+      'Get as far as you can without getting hit. <b>Flashing lights</b> mean a train is coming.',
+      'Cross water by landing on the <b>lily pads</b>, logs, ice or canoes, and don\'t let them carry you off the edge.',
+      'Don\'t stand still too long, or the <b>eagle</b> swoops in and grabs you.',
+      '<b>Speed Run</b>: reach the finish banner before the clock runs out. Change the time in Settings.',
+      'Collect <b>coins</b> (plus 5 more every 25 rows) to unlock characters, gear and worlds. Tap <b>Gift</b> once a day for a free prize.',
+      'Tap <b>World</b> to pick where you play. In <b>Outer Space</b>, stay out of craters and off launch pads when they flash.',
+      'In the <b>{can}</b>, find your way through the box maze to the green <b>EXIT</b>. Belts carry you sideways, <b>presses</b> slam shut after their lights flash, and the machine at the end shoots cans at you. There is no clock.',
+      '<b>Multiplayer</b>: type a nickname and tap <b>Make a game</b>, then tell friends the 4-digit code so they can join (up to 6). Everyone plays the same course on their own screen.',
+      'In Multiplayer, most rows wins. In Speed Run, the first one across the finish wins. In the {can}, players who reach the EXIT win, and the one with the most coins comes first. 1st, 2nd and 3rd win coins if everyone reaches {n} rows.',
+      'In Multiplayer, pausing does not stop the game, because the others keep playing.'],
   },
   es: {
     speedRun: 'Contrarreloj', speedSub: 'Gana al reloj', speedTime: 'Tiempo de Contrarreloj', finish: '¡META!', finishBanner: 'META', timesUp: '¡SIN TIEMPO!',
@@ -135,6 +144,8 @@ const STR = {
     player: 'Jugador', mpYourName: 'Tu apodo', mpNameHint: 'Escribe un nombre', mpNeedName: 'Primero escribe un apodo.', mpLeftName: '{0} salió de la partida', nameFin: '¡{0} cruzó la meta!',
     mpAny: 'cualquier mundo que alguien tenga (solo en esta partida)', mpCount: '{0} de {1} jugadores', mpPlace: '{0} lugar', placeOf: '{0} de {1}',
     mpPrizeRule: 'Premios: 1.º +30, 2.º +15, 3.º +5 monedas, si todos llegan a {0} filas.', mpPrize: '¡Ganaste +{0} monedas!', mpNoPrize: 'Este lugar no gana monedas.', mpUnfair: 'Sin premio de monedas: todos deben llegar a {0} filas.',
+    exitLine: 'SALIDA a {0} filas', escaped: '¡ESCAPASTE!', coinsGot: '{0} monedas', escapeLine: 'Mejor escape: {0}',
+    mpExitRule: 'Llega a la SALIDA para ganar. Si sale más de un jugador, gana quien tenga más monedas. Los demás se ordenan por filas.',
     records: 'Mejores tiempos ({0})', go: '¡YA!',
     skip: 'Saltar', tutorial: 'Jugar el tutorial', tutStep: 'Lección {0} de {1}', tutGood: '¡Muy bien!', tutDone: '¡Ya estás listo! ¡Vamos!',
     tut0T: 'Toca la pantalla para saltar hacia adelante. ¡Salta 3 veces!', tut1T: 'Desliza a la izquierda y luego a la derecha para moverte de lado.', tut2T: 'Desliza hacia abajo para retroceder.',
@@ -157,10 +168,17 @@ const STR = {
     helpR1: ['<b>Rueda</b> hacia arriba: saltas adelante; hacia abajo: saltas atrás.', '<b>Botón lateral</b>: saltas adelante. <b>Mantenlo presionado</b> para pausar.', 'También puedes <b>deslizar</b> la pantalla arriba, a la izquierda o a la derecha.'],
     helpT: ['<b>Toca</b> o <b>desliza hacia arriba</b> para saltar adelante.', '<b>Desliza a la izquierda o derecha</b> para moverte de lado, <b>hacia abajo</b> para retroceder.'],
     helpK: ['<b>Flechas</b> o <b>WASD</b> para saltar. <b>Espacio</b> salta adelante. <b>Esc</b> pausa.'],
-    help: ['<b>Clásico</b>: muévete en cualquier dirección. <b>Arcade</b>: solo adelante, y esquivas los árboles solo.', 'Atento a las <b>luces que parpadean</b>: viene un tren.',
-      'Salta sobre los <b>nenúfares</b> para cruzar los ríos. ¡No dejes que te saquen de la pantalla!', 'Si tardas mucho, llega el <b>águila</b>.',
-      'Junta <b>monedas</b> para desbloquear personajes, accesorios y <b>mundos</b>. Cada 25 filas ganas +5 monedas.', 'Toca <b>Regalo</b> una vez al día para jalar la palanca de la <b>máquina de premios</b> y ganar monedas, un personaje o un accesorio.',
-      'Los accesorios que usas (sombreros, lentes, capas...) se ven en tu personaje durante el juego.', 'Desbloquea <b>mundos</b> como Invierno, Desierto, Espacio y la Selva. En la selva puedes subirte a las <b>canoas</b>.', 'En <b>Contrarreloj</b>, llega a la meta antes de que se acabe el tiempo. Se guardan tus mejores tiempos. Cambia el tiempo en Ajustes.', 'Cada personaje se mueve a su manera: las aves vuelan, las personas caminan, los coches ruedan, los caracoles se arrastran, los tigres saltan al ataque...'],
+    help: ['<b>Clásico</b>: salta adelante, de lado o hacia atrás. <b>Arcade</b>: solo adelante, y esquivas los árboles solo.',
+      'Llega lo más lejos que puedas sin que te golpeen. Las <b>luces que parpadean</b> avisan que viene un tren.',
+      'Cruza el agua saltando sobre los <b>nenúfares</b>, troncos, hielo o canoas, y no dejes que te saquen por la orilla.',
+      'No te quedes quieto mucho tiempo o el <b>águila</b> bajará a atraparte.',
+      '<b>Contrarreloj</b>: llega a la meta antes de que se acabe el tiempo. Cambia el tiempo en Ajustes.',
+      'Junta <b>monedas</b> (y 5 más cada 25 filas) para desbloquear personajes, accesorios y mundos. Toca <b>Regalo</b> una vez al día para un premio gratis.',
+      'Toca <b>Mundo</b> para elegir dónde juegas. En el <b>Espacio Exterior</b>, no caigas en los cráteres y aléjate de las plataformas cuando parpadeen.',
+      'En la <b>{can}</b>, encuentra el camino por el laberinto de cajas hasta la <b>SALIDA</b> verde. Las bandas te llevan de lado, las <b>prensas</b> se cierran después de que parpadean sus luces y la máquina del final te dispara latas. No hay reloj.',
+      '<b>Multijugador</b>: escribe un apodo y toca <b>Crear partida</b>, luego diles a tus amigos el código de 4 números para que se unan (hasta 6). Todos juegan el mismo recorrido en su propia pantalla.',
+      'En Multijugador gana quien avance más filas. En Contrarreloj gana el primero en cruzar la meta. En la {can}, ganan quienes lleguen a la SALIDA, y el que tenga más monedas queda primero. El 1.º, 2.º y 3.º ganan monedas si todos llegan a {n} filas.',
+      'En Multijugador, pausar no detiene el juego, porque los demás siguen jugando.'],
   },
 };
 // Spanish names. You can change these in config.js (namesEs).
@@ -177,13 +195,13 @@ const ES_NAMES = {
   chef: 'Gorro de Chef', gradcap: 'Birrete', santahat: 'Gorro de Santa', halo: 'Aureola', sombrero: 'Sombrero Mexicano', pilgrim: 'Sombrero de Peregrino',
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
-  rainforest: 'Selva Tropical', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  rainforest: 'Selva Tropical', cannery: 'Enlatadora Crossy', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
   clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
   nutcracker: 'Cascanueces', gummy: 'Osito de Goma', pinata: 'Piñata', meerkat: 'Suricata', riverboatmouse: 'Ratón Capitán', elf: 'Duende Navideño',
   spaceman: 'Astronauta', ronaldduck: 'Ronald Duck', chipmunk: 'Ardilla Listada', turtle: 'Tortuga', peacock: 'Pavo Real', windup: 'Llave de Cuerda', flowerpot: 'Sombrero Maceta',
 };
-const ES_DESC = { meadow: 'Carreteras, vías de tren y ríos con nenúfares', winter: 'Nieve, trenes árticos, quitanieves y bloques de hielo', desert: 'Cactus, camiones cisterna y largos trenes de carga', space: 'Buggies lunares, transbordadores, cráteres y cohetes', rainforest: 'Palmeras, jeeps, trenes de troncos, canoas y un volcán' };
+const ES_DESC = { meadow: 'Carreteras, vías de tren y ríos con nenúfares', winter: 'Nieve, trenes árticos, quitanieves y bloques de hielo', desert: 'Cactus, camiones cisterna y largos trenes de carga', space: 'Buggies lunares, transbordadores, cráteres y cohetes', rainforest: 'Palmeras, jeeps, trenes de troncos, canoas y un volcán', cannery: 'Un laberinto de cajas con bandas transportadoras, prensas, montacargas y una máquina que dispara latas en la SALIDA' };
 const isEs = () => save.lang === 'es';
 function t(k, ...a) { let s = (STR[save.lang] || STR.en)[k]; if (s === undefined) s = STR.en[k]; if (typeof s === 'string') a.forEach((v, i) => { s = s.replace('{' + i + '}', v); }); return s; }
 function label(id, en) { return isEs() ? ((CFG.namesEs && CFG.namesEs[id]) || ES_NAMES[id] || en) : ((CFG.names && CFG.names[id]) || en); }
@@ -262,6 +280,8 @@ const SONGS = {
     mel: ['4---3-2-', '0---1-2-', '3-4-5-3-', '4-------', '7---5-4-', '5---4-2-', '3-2-1-2-', '0-------'], drums: 'k-c-s-c-k-c-s-cc' },
   desert: { bpm: 104, root: 50, scale: PDOM, lead: 'square', vib: 1, bass: 'drone', arp: 0, chords: [0, 0, 1, 0, 6, 6, 1, 0],
     mel: ['0-1-2=1-', '0---4---', '5-4-2-1-', '0-------', '4-5-6=5-', '4-2-1---', '2-1-0-1-', '0-------'], drums: 't--e-t-et-e-t-e-' },
+  cannery: { bpm: 126, root: 50, scale: MIN, lead: 'square', bass: 'pump', arp: 8, chords: [0, 0, 5, 3, 0, 0, 6, 4],
+    mel: ['0-0-4-0-', '7-6-4---', '0-0-4-0-', '3-4-2---', '5-5-4-5-', '7---6-4-', '0-2-3-4-', '7-------'], drums: 'k-hsk-h-k-hsk-hh' },
   space: { bpm: 116, root: 45, scale: MIN, lead: 'triangle', bass: 'pulse', arp: 16, pad: 1, chords: [0, 5, 2, 6, 0, 5, 2, 4],
     mel: ['4-------', '2---0---', '4-5-4-2-', '1-------', '4-------', '7---6---', '4-5-6-7-', '8-------'], drums: 'k---h-k-s---h-h-' },
 };
@@ -336,7 +356,7 @@ function startMidi() {
 
 /* ================= three.js setup ================= */
 const Z = 2, U = 42, LW = U * Z, COLS = 17, MID = 8, HALF_U = U * COLS / 2, HALF = HALF_U * Z;
-const TOP = { grass: 3, road: 0, rail: 1, river: -3, crater: 3, rocket: 1, lava: -3 };
+const TOP = { grass: 3, road: 0, rail: 1, river: -3, crater: 3, rocket: 1, lava: -3, wall: 3, belt: 3, press: 3, exit: 3, backwall: 3 };
 const HOP_MS = 165, JUMP = 20, EAGLE_MS = 10000, WARN_MS = 1700, AHEAD = 22, BEHIND = 13;
 const colX = c => (c - MID) * LW;
 const colOf = x => clamp(Math.round(x / LW) + MID, 0, COLS - 1);
@@ -1926,12 +1946,161 @@ function waterCanvas(cols) {
 
 /* ================= worlds ================= */
 // Rename worlds in config.js. Prices are the last number on each line.
+/* ================= Cannery world: models ================= */
+const CAN_COLS = [0xe63946, 0x2b8ff0, 0x3ccf6e, 0xffc233, 0xff7a1f, 0x8e5cf7];
+function canMesh(r, h, col) { // a food can: silver ends and a colored label
+  const g = new THREE.Group();
+  upright(cyl(r, h, 12), 0xc9ced6, 0, 0, h / 2, g);
+  upright(cyl(r + 0.15, h * 0.62, 12), col, 0, 0, h / 2, g, { ns: 1 });
+  return g;
+}
+function Crate(k) { // k 0: cardboard boxes, 1: wooden crate, 2: shrink-wrapped pallet of cans, 3: drums
+  const c = new THREE.Group();
+  if (k === 3) { for (const [x, y] of [[-8, -8], [8, -8], [-8, 8], [8, 8]]) { upright(cyl(7.5, 22, 14), [0x2b6fe0, 0x2b6fe0, 0xe63946, 0x3a3d44][(x + y + 32) % 4], x, y, 11, c); upright(cyl(7.7, 1.2, 14), 0x1d1d26, x, y, 15, c, { ns: 1 }); } return c; }
+  box(c, 36, 36, 4, 0xb07a44, 0, 0, 2); box(c, 36, 6, 2, 0x8a5a2e, 0, -14, 1, { ns: 1 }); box(c, 36, 6, 2, 0x8a5a2e, 0, 14, 1, { ns: 1 });
+  if (k === 0) {
+    box(c, 34, 34, 14, 0xc99a62, 0, 0, 11); box(c, 34.4, 4, 14.2, 0xe8d3a8, 0, 0, 11, { ns: 1 });
+    box(c, 26, 26, 12, 0xd2a66e, 2, -1, 24); box(c, 4, 26.4, 12.2, 0xe8d3a8, 2, -1, 24, { ns: 1 });
+  } else if (k === 1) {
+    box(c, 34, 34, 26, 0xc8934e, 0, 0, 17);
+    for (const z of [8, 17, 26]) box(c, 34.6, 34.6, 2.4, 0x9a6a32, 0, 0, z, { ns: 1 });
+    box(c, 34.8, 34.8, 1, 0x7a5228, 0, 0, 30.2, { ns: 1 });
+  } else {
+    for (const x of [-11, 0, 11]) for (const y of [-11, 0, 11]) for (const z of [4, 14]) { const m = canMesh(4.8, 9.4, CAN_COLS[(x + y * 3 + z) & 3 ? Math.abs(x + y + z) % 6 : 0]); m.position.set(x * Z, y * Z, z * Z); c.add(m); }
+    box(c, 35, 35, 20, 0xdff3ff, 0, 0, 14, { ns: 1, m: { transparent: true, opacity: 0.28 } });
+  }
+  return c;
+}
+function WallCrate() { // tall stacked boxes for maze walls
+  const c = new THREE.Group(), k = rand();
+  box(c, 40, 40, 4, 0x8a5a2e, 0, 0, 2);
+  const cols = [0xc99a62, 0xb98a54, 0xd2a66e];
+  box(c, 39, 39, 18, cols[Math.floor(rand() * 3)], 0, 0, 13); box(c, 39.4, 5, 18.2, 0xe8d3a8, 0, 0, 13, { ns: 1 });
+  if (k < 0.75) { box(c, 37, 37, 16, cols[Math.floor(rand() * 3)], (rand() - 0.5) * 2, (rand() - 0.5) * 2, 30); box(c, 5, 37.4, 16.2, 0xe8d3a8, 0, 0, 30, { ns: 1 }); }
+  if (k < 0.3) box(c, 28, 28, 12, cols[Math.floor(rand() * 3)], (rand() - 0.5) * 6, (rand() - 0.5) * 6, 44);
+  if (rand() < 0.4) box(c, 10, 0.6, 7, 0xffffff, 6, -20, 14, { ns: 1 }); // shipping label
+  return c;
+}
+function Forklift() { // front (forks) points +x
+  const t = new THREE.Group(), Y = 0xffbf1a;
+  box(t, 34, 22, 12, Y, -6, 0, 10); box(t, 12, 24, 14, 0x3a3d44, -22, 0, 11); // body + counterweight
+  box(t, 10, 14, 4, 0x1d1d26, -6, 0, 18); box(t, 3, 14, 10, 0x1d1d26, -11, 0, 23); // seat
+  for (const x of [-16, 6]) for (const y of [-10, 10]) box(t, 2, 2, 28, 0x2a2c33, x, y, 30);
+  box(t, 26, 24, 2, 0x2a2c33, -5, 0, 44.5);
+  box(t, 4, 4, 3, 0xff8c1a, -12, 0, 47, { m: { emissive: 0xc05a00 }, ns: 1 });  // beacon
+  for (const y of [-8, 8]) box(t, 3, 3, 40, 0x4a4f5a, 13, y, 22);                // mast
+  box(t, 3, 20, 3, 0x4a4f5a, 13, 0, 40);
+  for (const y of [-6, 6]) box(t, 22, 3, 1.6, 0x2a2c33, 25, y, 5);                // forks
+  box(t, 22, 22, 3, 0xb07a44, 25, 0, 7.5);                                        // pallet
+  box(t, 20, 20, 14, 0xc99a62, 25, 0, 16); box(t, 20.4, 4, 14.2, 0xe8d3a8, 25, 0, 16, { ns: 1 });
+  wheels(t, [4, -18], [-11, 11], 9);
+  t.userData.len = 60 * Z; t.userData.kind = 'forklift';
+  return t;
+}
+function Agv(cart) { // automated guided vehicle: a low robot cart (front points +x)
+  const t = new THREE.Group();
+  box(t, 40, 26, 7, 0xd7dce3, 0, 0, 6.5); box(t, 40.4, 26.4, 1.6, 0x2b8ff0, 0, 0, 7, { m: { emissive: 0x0d3a80 }, ns: 1 });
+  for (const x of [-21, 21]) for (let k = 0; k < 4; k++) box(t, 1.4, 6, 5, k % 2 ? 0x1d1d26 : 0xffc233, x, -9 + k * 6, 6.5, { ns: 1 }); // bumpers
+  upright(cyl(3, 3, 12), 0x1d1d26, 15, 0, 11.5, t); upright(cyl(2, 1.2, 10), 0x5ad7ff, 15, 0, 13.6, t, { m: { emissive: 0x1a7aa8 }, ns: 1 }); // lidar
+  box(t, 30, 22, 2, 0x8a939f, -3, 0, 11);
+  for (const x of [-12, -3, 6]) for (const y of [-6, 6]) { const m = canMesh(4.2, 8, CAN_COLS[(x + y + 30) % 6]); m.position.set(x * Z, y * Z, 12 * Z); t.add(m); }
+  for (const x of [-14, 14]) for (const y of [-13.5, 13.5]) box(t, 6, 2, 4, 0x23252b, x, y, 2);
+  let len = 44;
+  if (cart) for (let i = 0; i < cart; i++) { // carts full of cases
+    const mid = -34 - i * 34;
+    box(t, 6, 3, 2, 0x4a4f5a, mid + 17, 0, 5);
+    box(t, 30, 24, 3, 0x6b7280, mid, 0, 6); box(t, 30, 1.5, 8, 0x6b7280, mid, -12, 11); box(t, 30, 1.5, 8, 0x6b7280, mid, 12, 11);
+    for (const x of [-7, 7]) box(t, 12, 20, 10, [0xc99a62, 0xd2a66e][(i + (x > 0)) % 2], mid + x, 0, 12.5);
+    for (const x of [-11, 11]) for (const y of [-12, 12]) box(t, 5, 2, 5, 0x23252b, mid + x, y, 2.5);
+    len += 34;
+  }
+  t.userData.len = len * Z; t.userData.kind = 'agv';
+  if (cart) { const off = (len / 2 - 22) * Z; t.children.forEach(c => { c.position.x += off; }); } // keep the whole train centred
+  return t;
+}
+function PressUnit() { // side stamping press: it sits between two big blocks, and the rams slam in from the left and right
+  const p = new THREE.Group(), heads = [];
+  const lm = new THREE.MeshLambertMaterial({ color: 0x553300, emissive: 0 });
+  for (const s of [-1, 1]) {
+    const x = s * 42;
+    box(p, 40, 38, 36, 0x5a6270, x, 0, 18); box(p, 40.4, 38.4, 4, 0xffc233, x, 0, 3);
+    for (let k = 0; k < 5; k++) box(p, 3, 38.6, 4, 0x1d1d26, x - 14 + k * 7, 0, 3, { ns: 1 });
+    box(p, 30, 30, 6, 0x4a4f5a, x, 0, 39); box(p, 6, 6, 8, 0x8a939f, x + s * 6, 0, 45);         // cylinder on top
+    box(p, 6, 6, 4, 0, x, -12, 44, { mat: lm, ns: 1 }); box(p, 6, 6, 4, 0, x, 12, 44, { mat: lm, ns: 1 }); // warning lights
+    box(p, 1, 20, 10, 0x2a2c33, x - s * 20.2, 0, 16, { ns: 1 });                                // slot the ram comes out of
+    const h = new THREE.Group(); box(h, 21, 28, 20, 0x9aa3b1, 0, 0, 0); box(h, 1, 28.4, 20.4, 0xe63946, -s * 10.6, 0, 0, { ns: 1 });
+    h.position.set(s * 31.5 * Z, 0, 14 * Z); p.add(h); heads.push(h);
+  }
+  for (let k = 0; k < 6; k++) { const st = box(p, 5, 38, 0.4, k % 2 ? 0x1d1d26 : 0xffc233, -13 + k * 5.2, 0, 0.2, { ns: 1 }); st.rotation.z = 0.5; st.scale.y = 0.95; } // hazard floor
+  p.userData.heads = heads; p.userData.lm = lm;
+  return p;
+}
+function RollingCan() { // a giant can rolling sideways (boss area)
+  const g = new THREE.Group(), col = CAN_COLS[Math.floor(rand() * 6)];
+  const r = new THREE.Group(); g.add(r);
+  const b = new THREE.Mesh(cyl(10, 26, 16), mat(0xc9ced6)); b.castShadow = true; r.add(b);
+  const l = new THREE.Mesh(cyl(10.2, 16, 16), mat(col)); r.add(l);
+  const st = new THREE.Mesh(cyl(10.3, 2, 16), mat(0xffffff)); r.add(st);
+  r.position.z = 10 * Z; g.userData.roll = r; g.userData.len = 21 * Z; g.userData.kind = 'canned';
+  return g;
+}
+let EXIT_TEX = null;
+function exitTex() {
+  if (EXIT_TEX) return EXIT_TEX;
+  const c = document.createElement('canvas'); c.width = 128; c.height = 64; const x = c.getContext('2d');
+  x.fillStyle = '#18a84a'; x.fillRect(0, 0, 128, 64); x.strokeStyle = '#fff'; x.lineWidth = 5; x.strokeRect(4, 4, 120, 56);
+  x.fillStyle = '#fff'; x.font = 'bold 34px Arial, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('EXIT', 64, 34);
+  return (EXIT_TEX = new THREE.CanvasTexture(c));
+}
+function CanCannon() { // the boss: a can-shooting machine
+  const b = new THREE.Group();
+  box(b, 90, 50, 20, 0x3a3f4a, 0, 0, 10); box(b, 92, 52, 3, 0xffc233, 0, 0, 2);
+  for (let k = 0; k < 10; k++) box(b, 6, 52.4, 3, 0x1d1d26, -42 + k * 9.4, 0, 2, { ns: 1 });
+  box(b, 60, 36, 26, 0x5a6270, 0, 4, 33);
+  box(b, 46, 30, 18, 0x8a939f, 0, 8, 55); // hopper
+  for (let i = 0; i < 14; i++) { const m = canMesh(4, 8, CAN_COLS[i % 6]); m.position.set((-18 + (i % 5) * 9) * Z, (0 + Math.floor(i / 5) * 9) * Z, 62 * Z); m.rotation.x = (i % 3) * 0.6; b.add(m); }
+  const eyes = new THREE.MeshLambertMaterial({ color: 0x661111, emissive: 0 });
+  for (const x of [-16, 16]) box(b, 9, 2, 6, 0, x, -14.5, 38, { mat: eyes, ns: 1 });
+  const tur = new THREE.Group(); tur.position.set(0, -10 * Z, 26 * Z); b.add(tur);
+  const barrel = new THREE.Mesh(cyl(7, 34, 16), mat(0x2a2c33)); barrel.position.y = -17 * Z; tur.add(barrel);
+  const ring = new THREE.Mesh(cyl(8, 3, 16), mat(0xe63946)); ring.position.y = -33 * Z; tur.add(ring);
+  box(tur, 18, 18, 14, 0x4a4f5a, 0, 0, 0);
+  for (const x of [-38, 38]) { const g = new THREE.Mesh(cyl(9, 4, 10), mat(0x9aa3b1)); g.rotation.z = PI / 2; g.position.set(x * Z, 4 * Z, 30 * Z); b.add(g); b.userData.gears = (b.userData.gears || []).concat(g); }
+  b.userData.tur = tur; b.userData.eyes = eyes;
+  return b;
+}
+function Drone() { // Cannery "too slow" grabber: flies in like the eagle
+  const e = new THREE.Group();
+  box(e, 18, 18, 8, 0x4a4f5a, 0, 0, 0); box(e, 18.4, 18.4, 2, 0xffc233, 0, 0, 2);
+  box(e, 6, 2, 4, 0xff2a2a, 0, 9.4, 0, { m: { emissive: 0xaa0000 }, ns: 1 });
+  const rot = [];
+  for (const [x, y] of [[-16, -16], [16, -16], [-16, 16], [16, 16]]) { const a = box(e, 3, 3, 2, 0x2a2c33, x / 2, y / 2, 2); a.scale.set(1, 1, 1); box(e, 4, 4, 3, 0x2a2c33, x, y, 3); const r = box(e, 20, 2.4, 0.6, 0xc9ced6, x, y, 5, { ns: 1 }); rot.push(r); }
+  box(e, 2, 2, 8, 0x8a939f, 0, 0, -8);
+  const wl = new THREE.Group(), wr = new THREE.Group();
+  box(wl, 2, 4, 12, 0x8a939f, 0, 0, -6); box(wl, 6, 4, 2, 0x8a939f, 2, 0, -12);
+  box(wr, 2, 4, 12, 0x8a939f, 0, 0, -6); box(wr, 6, 4, 2, 0x8a939f, -2, 0, -12);
+  wl.position.set(-5 * Z, 0, -10 * Z); wr.position.set(5 * Z, 0, -10 * Z); e.add(wl, wr); e.userData.w = [wl, wr]; e.userData.rot = rot;
+  e.visible = false;
+  return e;
+}
+let BELT_TEX = null;
+function beltCanvas() {
+  if (BELT_TEX) return BELT_TEX;
+  const c = document.createElement('canvas'); c.width = 64; c.height = 64; const x = c.getContext('2d');
+  x.fillStyle = '#2a2d35'; x.fillRect(0, 0, 64, 64);
+  for (let i = 0; i < 4; i++) { x.fillStyle = i % 2 ? '#30343d' : '#262931'; x.fillRect(i * 16, 0, 16, 64); }
+  x.strokeStyle = '#4a505c'; x.lineWidth = 2; for (let i = 0; i < 4; i++) { x.beginPath(); x.moveTo(i * 16 + 1, 0); x.lineTo(i * 16 + 1, 64); x.stroke(); }
+  x.fillStyle = '#ffc233'; x.beginPath(); x.moveTo(40, 20); x.lineTo(54, 32); x.lineTo(40, 44); x.lineTo(44, 32); x.fill(); // arrow ">"
+  return (BELT_TEX = c);
+}
+
 const WORLDS = [
   ['meadow', 'Meadow', 'Roads, train tracks and lily pad rivers', 0],
   ['winter', 'Winter Wonderland', 'Snow, arctic trains, snow plows and ice chunks', 200],
   ['desert', 'Desert', 'Cacti, oil tankers and long freight trains', 300],
   ['space', 'Outer Space', 'Moon buggies, shuttles, craters and rockets', 500],
   ['rainforest', 'Tropical Rainforest', 'Palm trees, jeeps, log trains, canoes and a volcano', 400],
+  ['cannery', 'Crossy Cannery', 'A box maze with conveyor belts, stamping presses, forklifts and a can-shooting machine at the EXIT', 100],
 ].map(([id, name, desc, cost]) => ({ id, en: name, get name() { return label(this.id, this.en); }, de: desc, get desc() { return isEs() ? ES_DESC[this.id] || this.de : this.de; }, cost }));
 const THEME = {
   meadow: {
@@ -1964,6 +2133,14 @@ THEME.rainforest = {
   obstacle: k => k === 3 ? MossRock() : PalmTree(k), car: Jeep, truck: () => rand() < 0.35 ? SchoolBus() : Truck4x4(), train: JungleTrain, floater: Canoe, particles: 'rain', volcano: true,
   why: { car: ['SPLAT!', 'A jeep got you'], truck: ['SPLAT!', 'Run over by a 4x4 truck'], train: ['CHOO CHOO!', 'Hit by the jungle train'], swept: ['WHOOSH!', 'The canoe carried you away'] },
 };
+THEME.cannery = {
+  sky: 0x4a5160, hemi: [0xf4f6fa, 0x6a707c, 0.7], sun: [0xfff6e6, 0.62], grass: [0xb7bcc5, 0xaeb3bc, 0x7d828c, 0x747983], dirt: [0x6b7079, 0x575b63],
+  road: [0x585e6c, 0x4c5260], rail: [0x5a6270, 0x4c5462], sleeper: 0x3a3d44, flowers: [0xe63946, 0x2b8ff0, 0xffc233, 0x3ccf6e],
+  obstacle: k => Crate(k), car: () => rand() < 0.55 ? Forklift() : Agv(0), truck: () => Agv(1 + Math.floor(rand() * 2)), train: () => Agv(2), floater: null, claw: true, cannery: true,
+  why: { eagle: ['GRABBED!', 'Too slow! The grabber drone got you'] },
+};
+const CAN_LEN = () => { const q = TEST && /[?&]canrows=(\d+)/.exec(location.search); return q ? +q[1] : clamp((CFG.canneryRows | 0) || 150, 40, 600); }; // rows from the start to the EXIT
+let BOSS = null;
 let WID = 'meadow', W = THEME.meadow;
 
 /* falling snow (winter) and floating space dust */
@@ -1992,6 +2169,17 @@ function updateParticles(dt) {
 
 /* ================= lanes ================= */
 let lanes = [], deco = [], maxLane = 0;
+function canType(i) { // Cannery rows. A box wall is never next to another wall, and every other row is open from side to side, so the maze can always be solved.
+  if (i < 3) return 'grass';
+  if (SPD && SPD.exit && i >= SPD.goal - 10) return ['grass', 'road', 'grass', 'road', 'road', 'grass', 'road', 'grass', 'road', 'grass'][i - (SPD.goal - 10)]; // boss area: rolling cans between open rows
+  const p = lanes[i - 1] && lanes[i - 1].type, p2 = lanes[i - 2] && lanes[i - 2].type, block = p === 'wall' || p === 'press', block2 = p2 === 'wall' || p2 === 'press';
+  const w = [['wall', block ? 0 : block2 ? 16 : 28], ['grass', 9], ['road', 20], ['belt', p === 'belt' ? 4 : 13], ['press', i > 5 && !block ? (block2 ? 9 : 16) : 0]];
+  let s = w.reduce((a, b) => a + b[1], 0) * rand(), t = 'grass';
+  for (const [k, v] of w) { if ((s -= v) < 0) { t = k; break; } }
+  if (t === 'road' && p === 'road' && p2 === 'road') t = 'grass';
+  if (SPD && SPD.exit && i === SPD.goal - 11 && (t === 'wall' || t === 'press')) t = 'grass';
+  return t;
+}
 function pickType(i) {
   if (i < 3) return 'grass';
   const d = Math.min(i / 120, 1), p = lanes[i - 1] && lanes[i - 1].type, p2 = lanes[i - 2] && lanes[i - 2].type;
@@ -2020,11 +2208,12 @@ function addCoin(L, avoid) {
 function obstacleKind() { const r = rand(); return r < 0.15 ? 3 : r < 0.45 ? 1 : r < 0.62 ? 2 : 0; }
 function makeLane(i) {
   rnd = MPG ? mulberry(seedOf(MPG.seed, i + 5000)) : Math.random;
-  const type = i < 0 && W.volcano && i >= -2 ? 'lava' : i < 0 || TUT || (SPD && i >= SPD.goal) ? 'grass' : pickType(i);
+  const ex = SPD && SPD.exit;
+  const type = i < 0 && W.volcano && i >= -2 ? 'lava' : ex && i === SPD.goal ? 'exit' : ex && i > SPD.goal ? 'backwall' : i < 0 || TUT || (SPD && i >= SPD.goal) ? 'grass' : W.cannery ? canType(i) : pickType(i);
   const L = { i, type, top: TOP[type], g: new THREE.Group(), occ: new Set(), coins: new Map(), items: [], on: true };
   L.g.position.y = i * LW;
   const d = Math.min(Math.max(i, 0) / 120, 1), G = W.grass;
-  if (type === 'grass' || type === 'crater') {
+  if (type === 'grass' || type === 'crater' || type === 'wall') {
     ground(L, i & 1 ? G[0] : G[1], i & 1 ? G[2] : G[3]);
     let n, allowed = c => true;
     if (i < 0) { n = 6 + Math.floor(rand() * 5); if (W.volcano || W.base) { n = 4; allowed = c => Math.abs(c - MID) > 5; } }
@@ -2033,6 +2222,23 @@ function makeLane(i) {
     else n = mode === 'arcade' ? 1 + Math.floor(rand() * 3) : 2 + Math.floor(rand() * (3 + 2 * d));
     if (TUT && i >= 0) allowed = c => c < MID - 3 || c > MID + 3;
     if (SPD && i >= SPD.goal) { n = i === SPD.goal ? 0 : 3; allowed = c => Math.abs(c - MID) > 4; }
+    if (W.cannery && i >= 0 && !TUT) {
+      n = 0; // open factory floor: nothing in the way
+      if (SPD && SPD.exit && i >= SPD.goal - 9 && i <= SPD.goal - 2) { n = 3 + Math.floor(rand() * 2); allowed = c => c > 0 && c < COLS - 1; } // crates to hide behind (rows are never closed off)
+      if (type === 'wall') { // a row of stacked boxes with 1 to 3 gaps; gaps tend to be far from the last wall's gaps so you zig-zag
+        let prev = null; for (let k = 1; k <= 5; k++) { const q = lanes[i - k]; if (q && q.gaps) { prev = q.gaps; break; } }
+        const gaps = new Set(), ng = 1 + (rand() < 0.55 ? 1 : 0) + (rand() < 0.2 ? 1 : 0);
+        for (let g = 0, tries = 0; g < ng && tries < 40; tries++) {
+          const c = 1 + Math.floor(rand() * (COLS - 2));
+          if (gaps.has(c) || (prev && tries < 25 && [...prev].some(x => Math.abs(x - c) < 5))) continue;
+          gaps.add(c); if (rand() < 0.35 && c + 1 < COLS) gaps.add(c + 1); g++;
+        }
+        if (!gaps.size) gaps.add(MID);
+        L.gaps = gaps;
+        for (let c = 0; c < COLS; c++) if (!gaps.has(c)) { L.occ.add(c); const o = WallCrate(); o.position.set(colX(c), 0, L.top * Z); L.g.add(o); }
+        for (const c of gaps) box(L.g, 30, 30, 0.4, 0xffc233, colX(c) / Z, 0, L.top + 0.2, { ns: 1, m: { transparent: true, opacity: 0.35 } });
+      }
+    }
     if (type === 'crater') { // space: holes you can fall into
       L.holes = new Set(); const nh = 2 + Math.floor(rand() * (2 + 2 * d));
       for (let k = 0, tries = 0; k < nh && tries < 40; tries++) { const c = 1 + Math.floor(rand() * (COLS - 2)); if (L.holes.has(c)) continue; L.holes.add(c); k++; const cr = Crater(); cr.position.set(colX(c), 0, L.top * Z); L.g.add(cr); }
@@ -2058,7 +2264,9 @@ function makeLane(i) {
     L.dir = rand() < 0.5 ? 1 : -1;
     const truck = rand() < 0.3, n = truck ? 2 : 2 + (rand() < 0.4 + 0.3 * d ? 1 : 0);
     L.speed = (truck ? 0.09 : 0.11 + rand() * 0.09) * (1 + 0.7 * d);
-    const proto = truck ? W.truck : W.car, items = [];
+    const bossRow = W.cannery && SPD && SPD.exit && i >= SPD.goal - 10;
+    if (bossRow) L.speed = 0.13 + rand() * 0.06;
+    const proto = bossRow ? RollingCan : truck ? W.truck : W.car, items = [];
     for (let k = 0; k < n; k++) { const v = proto(); if (L.dir < 0) v.rotation.z = PI; items.push(v); L.g.add(v); }
     L.wrap = (HALF_U + 160) * Z + items[0].userData.len / 2;
     const span = 2 * L.wrap / n, off = rand() * span;
@@ -2108,6 +2316,58 @@ function makeLane(i) {
       L.pads.push(pd);
     }
     addCoin(L);
+  } else if (type === 'belt') { // conveyor belt: you can stand on it, but it carries you sideways
+    ground(L, 0x5a6270, 0x4c5462);
+    const tex = new THREE.CanvasTexture(beltCanvas()); tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(24, 1);
+    L.tex = tex; L.waterMat = new THREE.MeshLambertMaterial({ map: tex });
+    const w = new THREE.Mesh(new THREE.PlaneGeometry((HALF_U * 2 + 1640) * Z, (U - 8) * Z), L.waterMat); w.position.z = (L.top + 0.3) * Z; w.receiveShadow = true; L.g.add(w); L.water = w;
+    for (const y of [-1, 1]) { box(L.g, HALF_U * 2 + 1640, 3, 3, 0xffc233, 0, y * (U / 2 - 2.5), L.top + 1.5, { rs: 1 }); for (let x = -740; x <= 740; x += 60) box(L.g, 4, 4, 6, 0x3a3d44, x, y * (U / 2 - 2.5), L.top - 1, { ns: 1 }); }
+    L.dir = rand() < 0.5 ? 1 : -1; L.speed = (0.035 + rand() * 0.03) * (1 + 0.3 * d);
+    tex.repeat.x = L.dir > 0 ? 24 : -24;
+    for (let k = 0; k < 7; k++) { const m = canMesh(5, 10, CAN_COLS[Math.floor(rand() * 6)]); m.position.set((rand() - 0.5) * 1600, (rand() - 0.5) * 18 * Z, (L.top + 0.4) * Z); L.g.add(m); L.items.push(m); }
+    addCoin(L);
+  } else if (type === 'press') { // a wall of machines; the only ways through are stamping presses you have to time
+    ground(L, 0x9aa0aa, 0x7d828c);
+    L.pads = [];
+    let prev = null; for (let k = 1; k <= 5; k++) { const q = lanes[i - k]; if (q && q.gaps) { prev = q.gaps; break; } }
+    const cols = [], np = 1 + (rand() < 0.6 ? 1 : 0) + (rand() < 0.25 ? 1 : 0);
+    for (let tries = 0; cols.length < np && tries < 60; tries++) {
+      const c = 1 + Math.floor(rand() * (COLS - 2));
+      if (cols.some(x => Math.abs(x - c) < 3) || (prev && tries < 35 && [...prev].some(x => Math.abs(x - c) < 4))) continue;
+      cols.push(c);
+    }
+    if (!cols.length) cols.push(MID);
+    L.gaps = new Set(cols);
+    const housing = new Set(); cols.forEach(c => { housing.add(c - 1); housing.add(c + 1); });
+    for (let c = 0; c < COLS; c++) {
+      if (L.gaps.has(c)) continue;
+      L.occ.add(c);
+      if (!housing.has(c)) { box(L.g, 42, 38, 30, c % 2 ? 0x646c7a : 0x5a6270, colX(c) / Z, 0, L.top + 15); box(L.g, 42.4, 38.4, 4, 0xffc233, colX(c) / Z, 0, L.top + 3); box(L.g, 16, 1, 8, 0x2a2c33, colX(c) / Z, -19.2, L.top + 18, { ns: 1 }); }
+    }
+    for (const c of cols) {
+      const u = PressUnit(); u.position.set(colX(c), 0, L.top * Z); L.g.add(u);
+      const prng = MPG ? mulberry(seedOf(MPG.seed, i, c, 11)) : Math.random;
+      L.pads.push({ c, u, rng: prng, t: 600 + prng() * 4000, bt: 0 });
+    }
+  } else if (type === 'exit') { // the end: machines all along the row, and a doorway of green EXIT tiles
+    ground(L, 0x8d929b, 0x747983);
+    const st = rand() < 0.5 ? 1 + Math.floor(rand() * 3) : COLS - 4 - Math.floor(rand() * 3);
+    L.exits = new Set([st, st + 1, st + 2]);
+    for (let c = 0; c < COLS; c++) {
+      if (L.exits.has(c)) { const tl = new THREE.Mesh(new THREE.PlaneGeometry(36 * Z, 30 * Z), new THREE.MeshLambertMaterial({ map: exitTex(), emissive: 0x0a4a20 })); tl.position.set(colX(c), 0, (L.top + 0.3) * Z); L.g.add(tl); continue; }
+      L.occ.add(c);
+      box(L.g, 42, 36, 34, c % 2 ? 0x5a6270 : 0x646c7a, colX(c) / Z, 0, L.top + 17); box(L.g, 42.4, 36.4, 4, 0xffc233, colX(c) / Z, 0, L.top + 3);
+      box(L.g, 14, 1, 8, 0x1d1d26, colX(c) / Z, -18.2, L.top + 22, { ns: 1 }); box(L.g, 4, 1.2, 4, c % 3 ? 0x3ccf6e : 0xff2a2a, colX(c) / Z + 4, -18.4, L.top + 22, { ns: 1, m: { emissive: c % 3 ? 0x0a5a20 : 0x5a0000 } });
+    }
+    const mx = colX(st + 1) / Z;
+    for (const x of [mx - 60, mx + 60]) box(L.g, 4, 4, 50, 0x2a2c33, x, 6, L.top + 25);
+    const sign = new THREE.Mesh(new THREE.PlaneGeometry(100 * Z, 34 * Z), new THREE.MeshLambertMaterial({ map: exitTex(), emissive: 0x16803a, side: THREE.DoubleSide }));
+    sign.rotation.x = PI / 2; sign.position.set(mx * Z, 6 * Z, (L.top + 64) * Z); L.g.add(sign); L.sign = sign;
+    for (const x of [mx - 60, mx + 60]) box(L.g, 6, 6, 4, 0x3ccf6e, x, 6, L.top + 52, { m: { emissive: 0x16803a }, ns: 1 });
+  } else if (type === 'backwall') { // the boss's floor, then the factory wall behind it
+    ground(L, 0x5a5f6a, 0x4c5260);
+    if (i >= SPD.goal + 4) { box(L.g, HALF_U * 2 + 200, 30, 70, 0x6b7280, 0, 4, L.top + 35); for (let x = -HALF_U; x <= HALF_U; x += 84) box(L.g, 8, 31, 70, 0x5a6270, x, 4, L.top + 35, { ns: 1 }); }
+    else for (let x = -HALF_U + 20; x <= HALF_U; x += 70) box(L.g, 30, 4, 0.4, 0xffc233, x, 0, L.top + 0.2, { ns: 1 });
   } else { // river
     const tex = new THREE.CanvasTexture(waterCanvas(W.water));
     tex.wrapS = THREE.RepeatWrapping; tex.repeat.set(12, 1);
@@ -2131,7 +2391,7 @@ function dropLane(L) {
   L.on = false; scene.remove(L.g);
   if (L.tex) { L.tex.dispose(); L.waterMat.dispose(); L.water.geometry.dispose(); }
   if (L.lightMat) L.lightMat.dispose();
-  if (L.pads) for (const p of L.pads) p.ring.dispose();
+  if (L.pads) for (const p of L.pads) { if (p.ring) p.ring.dispose(); if (p.u) p.u.userData.lm.dispose(); }
 }
 function ensureLanes() {
   while (lanes.length <= maxLane + AHEAD) lanes.push(makeLane(lanes.length));
@@ -2145,7 +2405,7 @@ function applyWorld() {
   sun.color.setHex(W.sun[0]); sun.intensity = W.sun[1];
   setParticles(W.particles);
   if (eagle) scene.remove(eagle);
-  eagle = W.ufo ? Ufo() : Eagle(); scene.add(eagle);
+  eagle = W.ufo ? Ufo() : W.claw ? Drone() : Eagle(); scene.add(eagle);
   document.documentElement.dataset.world = WID;
 }
 let eagle = null;
@@ -2167,6 +2427,8 @@ function resetGame() {
   if (VOL.v) { scene.remove(VOL.v); VOL.v = null; }
   if (W.base) { VOL.v = SpaceStation(); VOL.v.scale.setScalar(1.3); VOL.v.position.set(2.5 * LW, -6.2 * LW, TOP.grass * Z); scene.add(VOL.v); }
   if (W.volcano) { VOL.v = Volcano(); VOL.v.scale.setScalar(1.5); VOL.v.position.set(2.5 * LW, -6.2 * LW, TOP.grass * Z); scene.add(VOL.v); VOL.next = gt + 2500; }
+  if (BOSS) { scene.remove(BOSS.m); for (const sh of BOSS.shots) { scene.remove(sh.m); if (sh.mk) scene.remove(sh.mk); } BOSS = null; }
+  if (SPD && SPD.exit) { BOSS = { m: CanCannon(), next: 0, shots: [] }; BOSS.m.position.set(0, (SPD.goal + 2.2) * LW, TOP.backwall * Z); BOSS.m.scale.setScalar(1.35); scene.add(BOSS.m); }
   ensureLanes();
   Object.assign(P, { lane: 0, col: MID, x: 0, y: 0, z: TOP.grass * Z, face: 0, faceT: 0, hop: null, pad: null, landT: -1e9 });
   setCharacter();
@@ -2180,12 +2442,15 @@ function resetGame() {
 function startGame(m) {
   if (!save.tutDone && !TUT && !MPG) { startTutorial(m); return; }
   initAudio(); sfx('start');
-  mode = m;
   const secs = MPG ? MPG.secs : save.speedSecs;
+  const can = (MPG ? MPG.world : save.world) === 'cannery';
+  if (can && m === 'arcade') m = 'classic'; // a maze needs sideways moves
+  mode = m;
   SPD = m === 'speed' ? { secs, goal: speedGoal(secs), start: 3000, go: false, cd: 0, tick: 0 } : null;
+  if (can) SPD = { secs: m === 'speed' ? secs : 0, clock: m === 'speed', exit: true, goal: CAN_LEN(), start: m === 'speed' || MPG ? 3000 : 0, go: !(m === 'speed' || MPG), cd: 0, tick: 0 };
   const gq = TEST && /[?&]goal=(\d+)/.exec(location.search); if (SPD && gq) SPD.goal = +gq[1]; // test only: short course
   applyWorld(); resetGame();
-  $('timer').hidden = !SPD;
+  $('timer').hidden = !SPD || SPD.clock === false;
   save.runs++; persist();
   state = 'play';
   $('title').hidden = true; $('hud').hidden = false; closeOv();
@@ -2328,8 +2593,8 @@ function land() {
     if (!best || bd > 17 * Z + 12) { die('drown'); return; }
     P.pad = best; P.padOff = clamp(P.x - best.position.x, -7 * Z, 7 * Z); sfx('pad');
   } else { P.col = h.tcol; if (L.holes && L.holes.has(P.col)) { die('crater'); if (state !== 'play') return; } }
-  if (SPD && !SPD.done && P.lane >= SPD.goal) { speedFinish(); return; }
-  if (h.dir === 'up' || h.dir === 'down') { laneEnter = gt; setDanger(false); warnShown = false; }
+  if (SPD && !SPD.done && P.lane >= SPD.goal) { score = Math.max(score, P.lane); $('score').textContent = score; speedFinish(); return; }
+  if (h.dir === 'up' || h.dir === 'down' || W.cannery) { laneEnter = gt; setDanger(false); warnShown = false; } // in the Cannery maze, sideways moves count as moving too
   if (MPG) mpSend({ l: P.lane, x: Math.round(P.x), sc: Math.max(score, P.lane) });
   if (P.lane > score) {
     score = P.lane;
@@ -2346,7 +2611,7 @@ function land() {
     L.coins.delete(P.col);
     const wp = new THREE.Vector3(); coin.getWorldPosition(wp); L.g.remove(coin); coin.position.copy(wp); scene.add(coin);
     FX.push({ m: coin, vx: 0, vy: 0, vz: 0.55, g: 0.0016, t: 0, life: 420, spin: 1 });
-    save.coins++; runCoins++; sfx('coin'); vib(12); updateHUD();
+    save.coins++; runCoins++; sfx('coin'); vib(12); updateHUD(); if (MPG) mpSend({ cn: runCoins });
   }
   if (queued) { const q = queued; queued = null; tryMove(q); }
 }
@@ -2438,6 +2703,7 @@ function speedTick() { // countdown, clock and time-out
     if (left !== SPD.cd && left > 0) { SPD.cd = left; toast(String(left)); sfx('beep'); }
     if (gt >= SPD.start) { SPD.go = true; toast(t('go')); sfx('start'); vib(40); }
   }
+  if (SPD.clock === false) return; // the Cannery has no clock
   const rem = SPD.secs * 1000 - Math.max(0, gt - SPD.start), el = $('timer');
   el.textContent = fmtTime(rem); el.classList.toggle('low', SPD.go && rem < 10000);
   if (SPD.go && rem < 10000 && Math.ceil(rem / 1000) !== SPD.tick) { SPD.tick = Math.ceil(rem / 1000); sfx('warn'); }
@@ -2447,7 +2713,7 @@ function speedFinish() {
   SPD.done = true; SPD.time = gt - SPD.start;
   const key = WID + '_' + SPD.secs, prev = save.speedBest[key];
   SPD.newRec = !prev || SPD.time < prev; if (SPD.newRec) save.speedBest[key] = SPD.time;
-  if (MPG) mpSend({ st: 'fin', sc: Math.max(score, P.lane), ft: Math.round(SPD.time), l: P.lane });
+  if (MPG) mpSend({ st: 'fin', sc: Math.max(score, P.lane), ft: Math.round(SPD.time), l: P.lane, cn: runCoins });
   state = 'dying'; death = { kind: 'finish', t: 0 }; P.hop = null; queued = null; setDanger(false);
   stopMusic(); sfx('best'); setTimeout(() => sfx('gift'), 350); vib([30, 40, 30, 40, 80]);
   for (let i = 0; i < 40; i++) particle(P.x + (rand() - 0.5) * 200, P.y + (rand() - 0.5) * 60, P.z + 60, [0xef476f, 0xffd23f, 0x3ccf6e, 0x3a86ff, 0x8e5cf7][i % 5], 0.35, 0.6, 1400, 0.6);
@@ -2458,16 +2724,19 @@ function speedFinish() {
 const WHY = {
   car: ['SPLAT!', 'A car got you'], truck: ['SPLAT!', 'Flattened by a truck'], train: ['CHOO CHOO!', 'Hit by a train'],
   drown: ['SPLASH!', 'You fell in the river'], swept: ['WHOOSH!', 'The lily pad carried you away'], eagle: ['SNATCHED!', 'Too slow! The eagle got you'],
-  crater: ['THUD!', 'You fell into a crater'], rocket: ['BLAST OFF!', 'A rocket launched right under you'], beaten: ['BEATEN!', 'Your friend crossed the finish first'], bus: ['SPLAT!', 'The wheels of the bus ran over you'],
+  crater: ['THUD!', 'You fell into a crater'], rocket: ['BLAST OFF!', 'A rocket launched right under you'], beaten: ['BEATEN!', 'Your friend crossed the finish first'], bus: ['SPLAT!', 'The wheels on the bus ran over you'],
+  forklift: ['SPLAT!', 'A forklift got you'], agv: ['BONK!', 'A robot cart ran into you'], stamp: ['STAMPED!', 'Flattened by a stamping press'], belt: ['WHOOSH!', 'The conveyor belt carried you away'], canned: ['CLONK!', 'Hit by a flying can'],
 };
 const WHY_ES = {
   car: ['¡PLAF!', 'Te atropelló un coche'], truck: ['¡PLAF!', 'Te aplastó un camión'], train: ['¡CHUU CHUU!', 'Te arrolló un tren'],
   drown: ['¡SPLASH!', 'Te caíste al río'], swept: ['¡FIUU!', 'El nenúfar te llevó lejos'], eagle: ['¡ATRAPADO!', '¡Muy lento! El águila te atrapó'],
   crater: ['¡PUM!', 'Te caíste en un cráter'], rocket: ['¡DESPEGUE!', 'Un cohete despegó justo debajo de ti'], beaten: ['¡TE GANARON!', 'Tu amigo cruzó la meta primero'], bus: ['¡PLAF!', 'Las ruedas del autobús te pasaron por encima'],
+  forklift: ['¡PLAF!', 'Te atropelló un montacargas'], agv: ['¡BONK!', 'Un carrito robot chocó contigo'], stamp: ['¡PRENSADO!', 'Te aplastó una prensa'], belt: ['¡FIUU!', 'La banda transportadora te llevó lejos'], canned: ['¡CLONK!', 'Te golpeó una lata voladora'],
 };
 const WORLD_WHY_ES = {
   winter: { truck: ['¡PLAF!', 'Te arrolló una quitanieves'], drown: ['¡SPLASH!', 'Te caíste al agua helada'], swept: ['¡FIUU!', 'El bloque de hielo te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló el Expreso Copo de Nieve'] },
   desert: { truck: ['¡PLAF!', 'Te aplastó un camión cisterna'], swept: ['¡FIUU!', 'El tronco te llevó lejos'], train: ['¡CHUU CHUU!', 'Te arrolló un tren de carga'] },
+  cannery: { eagle: ['¡ATRAPADO!', '¡Muy lento! El dron con garra te atrapó'] },
   rainforest: { car: ['¡PLAF!', 'Te atropelló un jeep'], truck: ['¡PLAF!', 'Te aplastó una camioneta 4x4'], train: ['¡CHUU CHUU!', 'Te arrolló el tren de la selva'], swept: ['¡FIUU!', 'La canoa te llevó lejos'] },
   space: { car: ['¡PLAF!', 'Te atropelló un buggy lunar'], truck: ['¡PLAF!', 'Te aplastó un rover lunar'], train: ['¡ZUUM!', 'Te golpeó un transbordador espacial'], eagle: ['¡ABDUCIDO!', '¡Muy lento! Un OVNI te llevó'] },
 };
@@ -2480,11 +2749,11 @@ function die(kind, o = {}) {
   P.hop = null; queued = null; setDanger(false); $('trainBanner').classList.remove('on');
   stopMusic(); persist();
   const col = skinById(save.skin).col;
-  if (kind === 'car' || kind === 'truck' || kind === 'bus' || kind === 'train') {
+  if (kind === 'car' || kind === 'truck' || kind === 'bus' || kind === 'train' || kind === 'forklift' || kind === 'agv' || kind === 'canned' || kind === 'stamp') {
     sfx('splat'); vib([40, 30, 100]);
     for (let i = 0; i < 16; i++) particle(P.x, P.y, P.z + 20, i % 3 ? col : 0xff5d7a, 0.35, 0.5, 900, 0.7);
     if (kind === 'train') { death.vx = o.dir * 1.2; death.vz = 0.9; sfx('horn'); }
-  } else if (kind === 'drown' || kind === 'swept') {
+  } else if (kind === 'drown' || kind === 'swept' || kind === 'belt') {
     sfx('splash'); vib([30, 40, 30]);
     for (let i = 0; i < 18; i++) particle(P.x, P.y, P.z + 4, i % 2 ? 0xffffff : 0x8fd8ff, 0.25, 0.6, 800, 0.8);
   } else if (kind === 'beaten') {
@@ -2497,19 +2766,22 @@ function die(kind, o = {}) {
   } else if (kind === 'eagle') {
     vib([80, 60, 80]); eagle.visible = true; death.pz = P.z;
     if (W.ufo) { sfx('ufoArrive'); death.sx = P.x - 520; death.sy = P.y + 420; death.sz = 520; }
-    else { sfx('screech'); death.sx = P.x + 300; death.sy = P.y + 820; death.sz = 560; }
+    else { sfx(W.claw ? 'zoom' : 'screech'); death.sx = P.x + 300; death.sy = P.y + 820; death.sz = 560; }
   }
 }
 function updateDeath(dt) {
   const d = death; if (!d) return;
   d.t += dt;
   const rig = P.mesh.userData.rig;
-  if (d.kind === 'car' || d.kind === 'truck' || d.kind === 'bus') {
+  if (d.kind === 'stamp') {
+    rig.scale.x = Math.max(0.15, 1 - d.t / 60); rig.scale.y = rig.scale.z = Math.min(1.35, 1 + d.t / 160);
+    P.z = lanes[P.lane].top * Z + 0.5;
+  } else if (d.kind === 'car' || d.kind === 'truck' || d.kind === 'bus' || d.kind === 'forklift' || d.kind === 'agv' || d.kind === 'canned') {
     rig.scale.z = Math.max(0.12, 1 - d.t / 70); rig.scale.x = rig.scale.y = Math.min(1.4, 1 + d.t / 160);
     P.z = lanes[P.lane].top * Z + 0.5;
   } else if (d.kind === 'train') {
     P.x += d.vx * dt; P.z += d.vz * dt; d.vz -= 0.0018 * dt; P.mesh.rotation.x += 0.02 * dt; P.mesh.rotation.y += 0.013 * dt;
-  } else if (d.kind === 'drown' || d.kind === 'swept') {
+  } else if (d.kind === 'drown' || d.kind === 'swept' || d.kind === 'belt') {
     P.z -= 0.07 * dt; P.mesh.visible = d.t < 450;
   } else if (d.kind === 'finish') {
     P.z = lanes[P.lane].top * Z + Math.abs(Math.sin(d.t * 0.012)) * 22; P.mesh.rotation.z = P.face + d.t * 0.006;
@@ -2549,7 +2821,7 @@ function updateDeath(dt) {
       eagle.position.set(lerp(d.sx, P.x, e), lerp(d.sy, ty, e), lerp(d.sz, tz, e)); eagle.rotation.z = PI;
       d.gx = P.x;
     } else {
-      if (!d.grab) { d.grab = 1; sfx('screech'); vib([60, 30, 60]); }
+      if (!d.grab) { d.grab = 1; sfx(W.claw ? 'bump' : 'screech'); vib([60, 30, 60]); }
       const k = Math.min((d.t - T1) / 1500, 1);
       eagle.rotation.z = PI;
       eagle.position.set(d.gx + (d.gx - d.sx) * 1.6 * k, ty + (ty - d.sy) * 1.6 * k, tz + 120 * k);
@@ -2577,15 +2849,72 @@ function updateFx(dt) {
   }
 }
 
+/* Cannery: press timing. One cycle: warning 1000 ms, slam 250, closed 300, open again 400, then a pause. */
+const PRESS = { warn: 1000, slam: 250, hold: 300, back: 400 }, PRESS_T = 1950;
+function pressStep(L, pd) {
+  while (gt > pd.t + PRESS_T) pd.t += PRESS_T + 1400 + pd.rng() * 4200;
+  const k = gt - pd.t, u = pd.u.userData;
+  let open = 1; // 1 = rams pulled back, 0 = closed
+  if (k >= PRESS.warn && k < PRESS.warn + PRESS.slam) open = 1 - (k - PRESS.warn) / PRESS.slam;
+  else if (k >= PRESS.warn + PRESS.slam && k < PRESS.warn + PRESS.slam + PRESS.hold) open = 0;
+  else if (k >= PRESS.warn + PRESS.slam + PRESS.hold && k < PRESS_T) open = (k - PRESS.warn - PRESS.slam - PRESS.hold) / PRESS.back;
+  u.heads.forEach((h, j) => { h.position.x = (j ? 1 : -1) * (10.5 + 21 * open) * Z; });
+  const warn = k >= 0 && k < PRESS.warn;
+  u.lm.emissive.setHex(warn ? (Math.floor(k / 120) % 2 ? 0xffa21f : 0x552200) : open < 1 ? 0xff2020 : 0x000000);
+  if (warn && state === 'play' && Math.abs(L.i - P.lane) <= 1 && gt - pd.bt > 330) { pd.bt = gt; sfx('beep'); }
+  if (k >= PRESS.warn + PRESS.slam - 40 && k < PRESS.warn + PRESS.slam && !pd.thud) { pd.thud = 1; if (Math.abs(L.i - P.lane) <= 3 && state === 'play') { sfx('bump'); if (Math.abs(L.i - P.lane) <= 1) camShake = Math.max(camShake, 0.5); } }
+  if (k < PRESS.warn) pd.thud = 0;
+  pd.deadly = k >= PRESS.warn + PRESS.slam * 0.55 && k < PRESS.warn + PRESS.slam + PRESS.hold;
+}
+function updateBoss(dt) { // the can cannon at the EXIT aims at you and fires
+  if (!BOSS) return;
+  const b = BOSS.m, ud = b.userData, active = state === 'play' && SPD && P.lane >= SPD.goal - 12;
+  for (const g of ud.gears) g.rotation.y += dt * 0.004;
+  const bx = b.position.x, by = b.position.y - 22 * Z;
+  if (active && gt > BOSS.next) {
+    BOSS.next = gt + 650 + Math.random() * 450;
+    const mk = new THREE.Mesh(new THREE.RingGeometry(9 * Z, 13 * Z, 20), new THREE.MeshBasicMaterial({ color: 0xff2a2a, transparent: true, opacity: 0.8, depthWrite: false }));
+    mk.position.set(P.x, P.y, P.z + 0.6 * Z); scene.add(mk);
+    BOSS.shots.push({ ph: 'aim', t: gt, tx: P.x, ty: P.y, mk });
+    sfx('beep');
+  }
+  let aimX = P.x, aimY = P.y;
+  for (let i = BOSS.shots.length - 1; i >= 0; i--) {
+    const sh = BOSS.shots[i];
+    if (sh.ph === 'aim') {
+      aimX = sh.tx; aimY = sh.ty;
+      sh.mk.material.opacity = 0.35 + 0.5 * (Math.floor((gt - sh.t) / 90) % 2);
+      if (gt - sh.t > 600) {
+        sh.ph = 'fly'; scene.remove(sh.mk); sh.mk = null;
+        const dx = sh.tx - bx, dy = sh.ty - by, l = Math.hypot(dx, dy) || 1, a0 = Math.atan2(dy, dx);
+        const fan = Math.random() < 0.35 ? [-0.13, 0, 0.13] : [0];
+        sh.vx = Math.cos(a0 + fan[0]) * 0.4; sh.vy = Math.sin(a0 + fan[0]) * 0.4; sh.d = 0;
+        sh.m = canMesh(5, 10, CAN_COLS[Math.floor(Math.random() * 6)]); sh.m.position.set(bx, by, (TOP.grass + 26) * Z); scene.add(sh.m);
+        for (const f of fan.slice(1)) { const m = canMesh(5, 10, CAN_COLS[Math.floor(Math.random() * 6)]); m.position.set(bx, by, (TOP.grass + 26) * Z); scene.add(m); BOSS.shots.push({ ph: 'fly', vx: Math.cos(a0 + f) * 0.4, vy: Math.sin(a0 + f) * 0.4, d: 0, m }); }
+        sfx('zoom'); ud.tur.position.y = -6 * Z;
+      }
+    } else {
+      sh.m.position.x += sh.vx * dt; sh.m.position.y += sh.vy * dt; sh.d += 0.4 * dt;
+      sh.m.position.z = Math.max((TOP.grass + 8) * Z, (TOP.grass + 26) * Z - sh.d * 0.12);
+      sh.m.rotation.x += dt * 0.02; sh.m.rotation.y += dt * 0.013;
+      if (state === 'play' && Math.abs(sh.m.position.x - P.x) < 13 * Z && Math.abs(sh.m.position.y - P.y) < 15 * Z && P.z < sh.m.position.z + 20 * Z) { die('canned'); }
+      if (sh.d > 18 * LW) { scene.remove(sh.m); BOSS.shots.splice(i, 1); }
+    }
+  }
+  ud.tur.position.y += (-10 * Z - ud.tur.position.y) * Math.min(1, dt * 0.01);
+  ud.tur.rotation.z += (Math.atan2(aimX - bx, -(aimY - by)) * -1 - ud.tur.rotation.z) * Math.min(1, dt * 0.012);
+  ud.eyes.emissive.setHex(active ? (Math.floor(gt / 200) % 2 ? 0xff2020 : 0x660000) : 0x220000);
+}
+
 /* ================= per-frame world update ================= */
 function updateWorld(dt) {
   let banner = '';
   for (const L of deco) if (L.on && L.type === 'lava') { L.tex.offset.x -= L.dir * 0.00012 * dt; L.tex.offset.y = Math.sin(gt * 0.001 + L.i) * 0.05; for (const c of L.items) { c.position.x += L.dir * L.speed * dt; if (Math.abs(c.position.x) > 760 * Z) c.position.x = -c.position.x * 0.98; } if (rand() < 0.04) particle((rand() - 0.5) * 900, L.i * LW + (rand() - 0.5) * 60, (L.top + 1) * Z, W.base ? (rand() < 0.5 ? 0x7af0ff : 0xffffff) : rand() < 0.5 ? 0xff7a1f : 0xffd23f, 0.05, 0.25, 600, 0.5); }
-  updateParticles(dt);
+  updateParticles(dt); updateBoss(dt);
   for (const L of lanes) {
     if (!L.on) continue;
     if (L.type === 'road') {
-      for (const v of L.items) { v.position.x += L.dir * L.speed * dt; if (L.dir > 0 && v.position.x > L.wrap) v.position.x -= 2 * L.wrap; else if (L.dir < 0 && v.position.x < -L.wrap) v.position.x += 2 * L.wrap; }
+      for (const v of L.items) { v.position.x += L.dir * L.speed * dt; if (v.userData.roll) v.userData.roll.rotation.y += L.speed * dt / (10 * Z); if (L.dir > 0 && v.position.x > L.wrap) v.position.x -= 2 * L.wrap; else if (L.dir < 0 && v.position.x < -L.wrap) v.position.x += 2 * L.wrap; }
     } else if (L.type === 'river') {
       for (const p of L.items) {
         p.position.x += L.dir * L.speed * dt;
@@ -2640,6 +2969,9 @@ function updateWorld(dt) {
       }
     }
     if (L.banner) L.banner.userData.cloth.rotation.y = Math.sin(gt * 0.003) * 0.03;
+    if (L.type === 'belt') { L.tex.offset.x -= L.speed * dt / ((HALF_U * 2 + 1640) * Z / 24); for (const m of L.items) { m.position.x += L.dir * L.speed * dt; if (Math.abs(m.position.x) > 800 * Z) m.position.x = -Math.sign(m.position.x) * 790 * Z; } }
+    if (L.type === 'press') for (const pd of L.pads) pressStep(L, pd);
+    if (L.sign) L.sign.material.emissive.setHex(Math.floor(gt / 400) % 2 ? 0x22b04e : 0x0e6a2e);
     if (L.tumble) { const t = L.tumble; t.position.x += L.tdir * 0.07 * dt; if (Math.abs(t.position.x) > HALF + 500) t.position.x = -L.tdir * (HALF + 480); t.rotation.y += L.tdir * 0.006 * dt; t.position.z = (L.top + 8) * Z + Math.abs(Math.sin(gt * 0.006 + L.i)) * 10; }
     for (const c of L.coins.values()) { c.rotation.z += dt * 0.004; c.position.z = (L.top + 10) * Z + Math.sin(gt * 0.005 + L.i) * 2; }
   }
@@ -2676,6 +3008,9 @@ function updatePlayer(dt) {
         if (Math.abs(P.x) > HALF + LW * 0.4) die('swept');
         else P.col = colOf(P.x);
         if (!L) P.pad = null;
+      } else if (lanes[P.lane] && lanes[P.lane].type === 'belt' && state === 'play') { // the conveyor carries you
+        const L = lanes[P.lane]; P.x += L.dir * L.speed * dt;
+        if (Math.abs(P.x) > HALF + LW * 0.2) die('belt'); else P.col = clamp(colOf(P.x), 0, COLS - 1);
       }
     }
     // collisions: the lane the body is in right now
@@ -2684,6 +3019,7 @@ function updatePlayer(dt) {
     if (L && state === 'play') {
       const half = 7 * Z;
       if (L.type === 'road') for (const v of L.items) { if (Math.abs(v.position.x - P.x) < v.userData.len / 2 + half - 4) { die(v.userData.kind || L.kind); break; } }
+      if (L.type === 'press') for (const pd of L.pads) if (pd.deadly && Math.abs(P.x - colX(pd.c)) < LW * 0.42) { die('stamp'); break; }
       if (L.type === 'rocket') for (const pd of L.pads) if (pd.phase === 'launch' && gt - pd.lt < 500 && Math.abs(P.x - colX(pd.c)) < LW * 0.55) die('rocket');
       if (L.type === 'rail' && L.active) {
         const t = L.train, a = L.dir > 0 ? t.position.x + t.userData.back : t.position.x - t.userData.front, b = L.dir > 0 ? t.position.x + t.userData.front : t.position.x - t.userData.back;
@@ -2805,11 +3141,12 @@ function buildName() {
     $('gameName').appendChild(w);
   }
 }
-function updateHUD() { $('coins').textContent = save.coins; $('best').textContent = SPD ? t('goalLine', SPD.goal, Math.max(0, SPD.goal - score)) : t('best') + ' ' + save.best[mode]; }
+function updateHUD() { $('coins').textContent = save.coins; $('best').textContent = SPD && SPD.exit ? t('exitLine', Math.max(0, SPD.goal - score)) : SPD ? t('goalLine', SPD.goal, Math.max(0, SPD.goal - score)) : t('best') + ' ' + save.best[mode]; }
 function refreshTitle() {
   $('tCoins').textContent = save.coins;
-  { const sb = save.speedBest[WID + '_' + save.speedSecs];
-    $('bests').innerHTML = '<span>' + t('bestLine', save.best.classic, save.best.arcade) + '</span><span class="spd">' + t('speedLine', fmtTime(save.speedSecs * 1000).replace('.0', ''), sb ? fmtTime(sb) : '—') + '</span>'; }
+  { const cw = save.world === 'cannery', sb = save.speedBest[save.world + '_' + (cw ? 0 : save.speedSecs)];
+    $('bests').innerHTML = '<span>' + t('bestLine', save.best.classic, save.best.arcade) + '</span><span class="spd">' + (cw ? t('escapeLine', sb ? fmtTime(sb) : '—') : t('speedLine', fmtTime(save.speedSecs * 1000).replace('.0', ''), sb ? fmtTime(sb) : '—')) + '</span>';
+    $('arcadeBtn').hidden = cw; }
   $('giftBadge').hidden = save.gift === today() && !TEST;
   const wd = WORLDS.find(x => x.id === save.world); $('worldName').textContent = wd ? wd.name : '';
   document.documentElement.dataset.world = save.world;
@@ -2872,11 +3209,12 @@ function fillOver() {
   $('lScore').textContent = t(SPD ? 'time' : 'score'); $('lBest').textContent = t('best');
   if (SPD) {
     const fin = SPD.done, best = save.speedBest[WID + '_' + SPD.secs];
-    $('overTitle').textContent = death && death.kind === 'beaten' ? why('beaten')[0] : t(fin ? 'finish' : 'timesUp');
-    $('overWhy').textContent = fin ? t('yourTime', fmtTime(SPD.time)) : death && death.kind !== 'timeout' ? why(death.kind)[1] + ' · ' + t('reachedOf', score, SPD.goal) : t('reachedOf', score, SPD.goal);
+    const dk = death ? death.kind : 'timeout';
+    $('overTitle').textContent = fin ? t(SPD.exit ? 'escaped' : 'finish') : dk === 'timeout' ? t('timesUp') : why(dk)[0];
+    $('overWhy').textContent = fin ? t('yourTime', fmtTime(SPD.time)) + (SPD.exit ? ' · ' + t('coinsGot', runCoins) : '') : dk !== 'timeout' ? why(dk)[1] + ' · ' + t('reachedOf', score, SPD.goal) : t('reachedOf', score, SPD.goal);
     $('oScore').textContent = fin ? fmtTime(SPD.time) : '—'; $('oBest').textContent = best ? fmtTime(best) : '—';
     $('newBest').textContent = t('newRecord'); $('newBest').hidden = !(fin && SPD.newRec);
-    $('speedRecs').hidden = false;
+    $('speedRecs').hidden = !!SPD.exit;
     $('speedRecs').innerHTML = '<b>' + t('records', fmtTime(SPD.secs * 1000).replace('.0', '')) + '</b>' + WORLDS.map(w => { const v = save.speedBest[w.id + '_' + SPD.secs]; return `<span class="${w.id === WID ? 'cur' : ''}"><i>${w.name}</i><em>${v ? fmtTime(v) : '—'}</em></span>`; }).join('');
   } else {
     const [a, b] = why(death ? death.kind : 'car');
@@ -3132,7 +3470,8 @@ function fillHelp() {
   if (TOUCH && !R1) li.push(...t('helpT'));
   if (!TOUCH) li.push(...t('helpK'));
   li.push(...t('help'));
-  $('helpList').innerHTML = li.map(x => '<li>' + x + '</li>').join('');
+  const can = WORLDS.find(w => w.id === 'cannery').name;
+  $('helpList').innerHTML = li.map(x => '<li>' + x.replace(/\{can\}/g, can).replace('{n}', MP_MIN_ROWS) + '</li>').join('');
 }
 
 /* Speed Run time setting (60 to 300 seconds) */
@@ -3424,13 +3763,13 @@ function mpRival(R, v) {
     if (R.mesh && f !== undefined) R.mesh.rotation.z = f;
     R.lane = v.l;
   }
-  R.tx = v.x; R.sc = Math.max(R.sc, v.sc || 0);
+  R.tx = v.x; R.sc = Math.max(R.sc, v.sc || 0); R.cn = v.cn || 0;
   if (v.st && v.st !== R.st) { R.st = v.st; R.ft = v.ft || 0; if (v.st === 'fin') toast(t('nameFin', R.nick)); }
   mpHud();
 }
 function updateRival(dt) {
   if (mpQueued && performance.now() - mpSendT > 90 && MPG.me) { mpSendT = performance.now(); mpQueued = null; NET.link.set(mpRoomPath() + '/p/' + NET.link.uid, MPG.me).catch(() => {}); }
-  if (P.pad && state === 'play' && performance.now() - mpSendT > 220) mpSend({ x: Math.round(P.x) }); // riding a log: keep the others' view in step
+  if ((P.pad || (lanes[P.lane] && lanes[P.lane].type === 'belt')) && state === 'play' && performance.now() - mpSendT > 220) mpSend({ x: Math.round(P.x) }); // riding a log: keep the others' view in step
   for (const R of RIV.values()) {
     if (!R.mesh) continue;
     const ud = R.mesh.userData, L = laneAt(R.lane);
@@ -3440,7 +3779,7 @@ function updateRival(dt) {
       if (k >= 1) { R.hop = null; ud.rig.rotation.z = 0; }
     } else {
       settle(ud);
-      if (L && L.type === 'river' && R.st === 'play') R.tx += L.dir * L.speed * dt; // drifting on a log
+      if (L && (L.type === 'river' || L.type === 'belt') && R.st === 'play') R.tx += L.dir * L.speed * dt; // drifting on a log or belt
       R.x += (R.tx - R.x) * Math.min(1, dt * 0.012);
       R.y = R.lane * LW; R.z = (L ? L.top : TOP.grass) * Z + (L && L.type === 'river' ? 1.5 * Z : 0);
     }
@@ -3453,7 +3792,19 @@ function updateRival(dt) {
     else if (R.st === 'fin') R.mesh.rotation.z += dt * 0.006;
     R.tag.position.set(R.x, R.y, R.z + 44 * Z);
     animExtras(ud, gt);
+    edgeTag(R);
   }
+}
+const EDGE_V = new THREE.Vector3();
+function edgeTag(R) { // a friend off the screen gets a tag on the edge pointing at them
+  if (!R.edge) { R.edge = document.createElement('div'); R.edge.className = 'edge'; R.edge.style.background = R.col; $('edges').appendChild(R.edge); }
+  EDGE_V.set(R.x, R.y, R.z + 20 * Z).project(camera);
+  const off = Math.abs(EDGE_V.x) > 1 || Math.abs(EDGE_V.y) > 0.86, show = off && R.st !== 'out' && state !== 'title';
+  R.edge.hidden = !show; if (!show) return;
+  const d = R.lane - P.lane, up = EDGE_V.y > 0.86 || (Math.abs(EDGE_V.y) <= 0.86 && d >= 0);
+  const x = clamp(EDGE_V.x, -0.8, 0.8), y = clamp(EDGE_V.y, -0.78, 0.74);
+  R.edge.textContent = (Math.abs(EDGE_V.y) > 0.86 ? (up ? '▲ ' : '▼ ') : EDGE_V.x < 0 ? '◀ ' : '▶ ') + R.nick + ' ' + (d > 0 ? '+' + d : d < 0 ? '−' + -d : '=') + (R.st === 'fin' ? ' 🏁' : '');
+  R.edge.style.left = ((x + 1) / 2 * 100) + '%'; R.edge.style.top = ((1 - y) / 2 * 100) + '%';
 }
 function mpTick() { // countdown before a multiplayer Classic or Arcade game
   if (!MPG || SPD || MPG.go || state !== 'play') return;
@@ -3465,11 +3816,12 @@ function mpTick() { // countdown before a multiplayer Classic or Arcade game
 function standings() { // everyone, best first, with places (ties share a place)
   if (!MPG) return [];
   const me = MPG.me || { st: 'play', sc: 0 };
-  const all = [{ uid: NET.link.uid, nick: myNick(), col: colorOf(NET.link.uid, MPG.players), st: me.st, sc: Math.max(me.sc || 0, score), ft: me.ft || 0, me: true }]
-    .concat([...RIV.values()].map(R => ({ uid: R.uid, nick: R.nick, col: R.col, st: R.st, sc: R.sc, ft: R.ft, gone: R.gone })));
-  const key = e => SPD && e.st === 'fin' ? -1e9 + e.ft : -e.sc;
-  all.sort((a, b) => key(a) - key(b));
-  all.forEach((e, i) => { e.place = i && key(all[i - 1]) === key(e) ? all[i - 1].place : i + 1; });
+  const all = [{ uid: NET.link.uid, nick: myNick(), col: colorOf(NET.link.uid, MPG.players), st: me.st, sc: Math.max(me.sc || 0, score), ft: me.ft || 0, cn: runCoins, me: true }]
+    .concat([...RIV.values()].map(R => ({ uid: R.uid, nick: R.nick, col: R.col, st: R.st, sc: R.sc, ft: R.ft, cn: R.cn || 0, gone: R.gone })));
+  // finishers first (Cannery: most coins, then fastest; Speed Run: fastest), then everyone else by rows
+  const cmp = (a, b) => { const fa = !!SPD && a.st === 'fin', fb = !!SPD && b.st === 'fin'; if (fa !== fb) return fa ? -1 : 1; if (fa) return SPD.exit ? (b.cn - a.cn) || (a.ft - b.ft) : a.ft - b.ft; return b.sc - a.sc; };
+  all.sort(cmp);
+  all.forEach((e, i) => { e.place = i && cmp(all[i - 1], e) === 0 ? all[i - 1].place : i + 1; });
   return all;
 }
 function mpCheckEnd() {
@@ -3501,14 +3853,14 @@ function fillMpOver() {
   $('speedRecs').hidden = true;
   const all = standings(), done = MPG.result != null, me = all.find(e => e.me);
   const head = !done ? t('mpStill') : me.place === 1 ? (all.filter(e => e.place === 1).length > 1 ? t('mpTie') : t('mpWin')) : t('mpPlace', ordinal(me.place));
-  const val = e => SPD && e.st === 'fin' ? fmtTime(e.ft) : String(e.sc);
+  const val = e => SPD && e.st === 'fin' ? (SPD.exit ? '🪙' + e.cn + ' · ' : '') + fmtTime(e.ft) : String(e.sc);
   box.className = !done ? 'wait' : me.place === 1 ? 'win' : 'lose';
   const prize = !done ? t('mpPrizeRule', MP_MIN_ROWS) : MPG.paid > 0 ? t('mpPrize', MPG.paid) : MPG.paid === 0 ? t('mpNoPrize') : t('mpUnfair', MP_MIN_ROWS);
-  box.innerHTML = `<b>${done && me.place === 1 ? '🏆 ' : ''}${head}</b><ol class="stand">${all.map(e => `<li class="${e.me ? 'me' : ''}"><em>${done || e.st !== 'play' ? e.place : '·'}</em><i style="background:${e.col}"></i><span>${esc(e.me ? t('you') + ' (' + e.nick + ')' : e.nick)}</span><b>${val(e)}${e.st === 'play' ? '…' : e.st === 'fin' ? ' 🏁' : ''}</b></li>`).join('')}</ol><small class="${MPG.paid > 0 ? 'won' : ''}">${prize}</small><small>${t(SPD ? 'mpSpeedRule' : 'mpScoreRule')}</small>`;
+  box.innerHTML = `<b>${done && me.place === 1 ? '🏆 ' : ''}${head}</b><ol class="stand">${all.map(e => `<li class="${e.me ? 'me' : ''}"><em>${done || e.st !== 'play' ? e.place : '·'}</em><i style="background:${e.col}"></i><span>${esc(e.me ? t('you') + ' (' + e.nick + ')' : e.nick)}</span><b>${val(e)}${e.st === 'play' ? '…' : e.st === 'fin' ? ' 🏁' : ''}</b></li>`).join('')}</ol><small class="${MPG.paid > 0 ? 'won' : ''}">${prize}</small><small>${t(SPD && SPD.exit ? 'mpExitRule' : SPD ? 'mpSpeedRule' : 'mpScoreRule')}</small>`;
   $('retryBtn').disabled = !done;
 }
 function mpDropRivals() {
-  for (const R of RIV.values()) { if (R.mesh) scene.remove(R.mesh); if (R.tag) { scene.remove(R.tag); R.tag.material.map.dispose(); R.tag.material.dispose(); } }
+  for (const R of RIV.values()) { if (R.edge) R.edge.remove(); if (R.mesh) scene.remove(R.mesh); if (R.tag) { scene.remove(R.tag); R.tag.material.map.dispose(); R.tag.material.dispose(); } }
   RIV.clear();
 }
 function mpEndGame(keepRoom) { // leaving a game (or the room)
@@ -3537,10 +3889,10 @@ function renderMp() {
     h += `<div class="mp-pls">${ps.map(p => `<div class="mp-pl"><i style="background:${colorOf(p.uid, ps)}"></i><b>${esc(cleanNick(p.nick) || t('player'))}${p.uid === NET.link.uid ? ' · ' + t('you') : ''}</b><small>${esc(skinById(p.skin).name)}${p.uid === r.hostUid ? ' · ★' : ''}</small></div>`).join('')}</div><small class="mp-count">${t('mpCount', ps.length, MP_MAX)}</small>`;
     const pick = (host ? MPL.pick : r.pick) || { mode: 'classic', world: 'meadow' };
     if (ps.length >= 2) {
-      const modes = ['classic', 'arcade', 'speed'].map(m => `<button class="chip ${pick.mode === m ? 'on' : ''}" data-mode="${m}" ${!host ? 'disabled' : ''}>${t(m === 'speed' ? 'speedRun' : m)}</button>`).join('');
+      const modes = ['classic', 'arcade', 'speed'].filter(m => !(m === 'arcade' && pick.world === 'cannery')).map(m => `<button class="chip ${pick.mode === m ? 'on' : ''}" data-mode="${m}" ${!host ? 'disabled' : ''}>${t(m === 'speed' ? 'speedRun' : m)}</button>`).join('');
       const worlds = anyWorlds().map(w => `<button class="chip ${pick.world === w ? 'on' : ''}" data-world="${w}" ${!host ? 'disabled' : ''}>${WORLDS.find(x => x.id === w).name}</button>`).join('');
       h += `<div class="mp-sec"><small>${t('mpMode')}</small><div class="chips">${modes}</div></div><div class="mp-sec"><small>${t('mpWorld')} · ${t('mpAny')}</small><div class="chips">${worlds}</div></div>`;
-      h += `<p class="mp-rule">${t(pick.mode === 'speed' ? 'mpSpeedRule' : 'mpScoreRule')}${pick.mode === 'speed' ? ' (' + fmtTime((host ? save.speedSecs : (r.go && r.go.secs) || save.speedSecs) * 1000).replace('.0', '') + ')' : ''}<br>${t('mpPrizeRule', MP_MIN_ROWS)}</p>`;
+      h += `<p class="mp-rule">${t(pick.world === 'cannery' ? 'mpExitRule' : pick.mode === 'speed' ? 'mpSpeedRule' : 'mpScoreRule')}${pick.mode === 'speed' ? ' (' + fmtTime((host ? save.speedSecs : (r.go && r.go.secs) || save.speedSecs) * 1000).replace('.0', '') + ')' : ''}<br>${t('mpPrizeRule', MP_MIN_ROWS)}</p>`;
       const hostNick = (ps.find(p => p.uid === r.hostUid) || {}).nick;
       h += host ? `<button class="btn green big" data-mp="start">${t('mpStart')}</button>` : `<p class="mp-wait">${t('mpWaitHost', esc(cleanNick(hostNick) || t('player')))}</p>`;
     } else h += `<p class="mp-wait">${t('mpWaitFriend')}</p>`;
@@ -3561,7 +3913,7 @@ $('mpBody').addEventListener('click', e => {
     if (k === '⌫') MPL.typed = MPL.typed.slice(0, -1); else if (k === '✓') { mpJoin(); return; } else if (MPL.typed.length < 4) MPL.typed += k;
     renderMp(); const again = $('mpBody').querySelector(`[data-key="${k}"]`); if (again && (R1 || !TOUCH)) again.focus({ preventScroll: true });
   } else if (b.dataset.mode && MPL.role === 'host') { MPL.pick.mode = b.dataset.mode; NET.link.set(mpRoomPath() + '/pick', MPL.pick).catch(() => {}); renderMp(); }
-  else if (b.dataset.world && MPL.role === 'host') { MPL.pick.world = b.dataset.world; NET.link.set(mpRoomPath() + '/pick', MPL.pick).catch(() => {}); renderMp(); }
+  else if (b.dataset.world && MPL.role === 'host') { MPL.pick.world = b.dataset.world; if (MPL.pick.world === 'cannery' && MPL.pick.mode === 'arcade') MPL.pick.mode = 'classic'; NET.link.set(mpRoomPath() + '/pick', MPL.pick).catch(() => {}); renderMp(); }
 });
 document.addEventListener('keydown', e => { // typing the code with a keyboard
   if (activeOv !== 'mpOv' || !MPL || MPL.view !== 'join') return;
@@ -3577,10 +3929,32 @@ $('mpBack').onclick = () => {
 };
 $('vsBtn').onclick = openTwo;
 
+function mazePath(l0, c0) { // breadth-first search over rows and columns, boxes block (test helper)
+  const goal = SPD.goal, key = (l, c) => l * 100 + c, prev = new Map([[key(l0, c0), null]]), q = [[l0, c0]];
+  while (q.length) {
+    const [l, c] = q.shift();
+    if (l === goal) { const out = []; let k = key(l, c); while (k !== null) { out.unshift([Math.floor(k / 100), k % 100]); k = prev.get(k); } return out; }
+    for (const [dl, dc] of [[1, 0], [0, -1], [0, 1], [-1, 0]]) {
+      const nl = l + dl, nc = c + dc, L = lanes[nl];
+      if (!L || nl < 0 || nc < 0 || nc >= COLS || blocked(L, nc) || prev.has(key(nl, nc))) continue;
+      prev.set(key(nl, nc), key(l, c)); q.push([nl, nc]);
+    }
+  }
+  return null;
+}
 if (TEST) { // test mode: unlock every character, piece of gear and world
   save.owned = SKINS.map(x => x.id); save.gearOwned = GEAR.map(x => x.id); save.worlds = WORLDS.map(x => x.id);
   save.coins = Math.max(save.coins, 9999); save.gift = ''; persist();
-  window.__hop = { lanes: () => lanes.slice(0, 30).map(L => [L.type, ...(L.type === 'road' || L.type === 'river' ? L.items.map(v => Math.round(v.position.x)) : []), L.train ? (L.active ? Math.round(L.train.position.x) : L.warn ? 'w' : '-') : '', ...(L.pads ? L.pads.map(p => p.phase[0]) : [])]), gt: () => gt, state: () => state, rv: () => [...RIV.values()].map(R => ({ nick: R.nick, lane: R.lane, x: Math.round(R.x), st: R.st, sc: R.sc })), stand: () => standings().map(e => [e.nick, e.place, e.sc, e.st]), paid: () => MPG && MPG.paid, me: () => ({ lane: P.lane, x: Math.round(P.x), score }), out: () => MPG && MPG.result, move: d => tryMove(d), showcase: () => { const g = new THREE.Group(); const a = SchoolBus(), b = SchoolBus({ snow: true, chains: true }), c = XmasTrain(); a.position.set(-60 * Z, 3 * LW, TOP.road * Z); b.position.set(60 * Z, 4 * LW, TOP.road * Z); c.position.set(-20 * Z, 6 * LW, TOP.rail * Z); g.add(a, b, c); scene.add(g); camT.y = 4.5 * LW; return 1; }, kill: () => die('timeout') };
+  window.__hop = { lanes: () => lanes.slice(0, 30).map(L => [L.type, ...(L.type === 'road' || L.type === 'river' ? L.items.map(v => Math.round(v.position.x)) : []), L.train ? (L.active ? Math.round(L.train.position.x) : L.warn ? 'w' : '-') : '', ...(L.pads ? L.pads.map(p => (p.phase || 'p')[0]) : [])]), gt: () => gt, state: () => state, rv: () => [...RIV.values()].map(R => ({ nick: R.nick, lane: R.lane, x: Math.round(R.x), st: R.st, sc: R.sc })), stand: () => standings().map(e => [e.nick, e.place, e.sc, e.st]), paid: () => MPG && MPG.paid, me: () => ({ lane: P.lane, x: Math.round(P.x), score }), out: () => MPG && MPG.result, move: d => tryMove(d),
+    solve: () => { // test: walk the whole Cannery maze on paper (boxes only) and find the way to the EXIT
+      if (!SPD || !SPD.exit) return null;
+      while (lanes.length <= SPD.goal + 1) lanes.push(makeLane(lanes.length));
+      return mazePath(0, MID) ? 'ok' : 'STUCK';
+    },
+    next: () => { while (lanes.length <= SPD.goal + 1) lanes.push(makeLane(lanes.length)); const p = mazePath(P.lane, colOf(P.x)); return p && p[1] ? (p[1][0] > P.lane ? 'up' : p[1][0] < P.lane ? 'down' : p[1][1] > colOf(P.x) ? 'right' : 'left') : null; },
+    regen: () => { resetGame(); return __hop.solve(); },
+    dbg: () => ({ hop: P.hop ? [Math.round(gt - P.hop.t0), P.hop.tl, P.hop.dir] : null, q: queued, st: state, gt: Math.round(gt), type: lanes[P.lane].type, nextType: lanes[P.lane + 1].type, nextOcc: lanes[P.lane + 1].occ.has(colOf(P.x)), col: colOf(P.x), pcol: P.col, go: SPD && SPD.go, max: maxLane, death: death && death.kind }),
+    stats: () => { const c = {}; for (const L of lanes) c[L.type] = (c[L.type] || 0) + 1; return c; }, showcase: () => { const g = new THREE.Group(); const a = SchoolBus(), b = SchoolBus({ snow: true, chains: true }), c = XmasTrain(); a.position.set(-60 * Z, 3 * LW, TOP.road * Z); b.position.set(60 * Z, 4 * LW, TOP.road * Z); c.position.set(-20 * Z, 6 * LW, TOP.rail * Z); g.add(a, b, c); scene.add(g); camT.y = 4.5 * LW; return 1; }, kill: () => die('timeout') };
   const b = document.createElement('div'); b.id = 'testBadge'; b.textContent = t('testMode'); document.body.appendChild(b);
 }
 applyLang(); applyWorld(); refreshTitle(); resetGame(); resize();
