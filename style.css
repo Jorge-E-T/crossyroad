@@ -447,3 +447,16 @@ body:has(#timer:not([hidden])) #trainBanner{top:calc(122px + env(safe-area-inset
 [data-world=workshop] .cloud{display:none}
 html[lang=es]:not(.r1) #speedBtn>span{font-size:.64em;white-space:nowrap}
 .r1 #speedBtn>span{white-space:nowrap}
+#flash{position:fixed;inset:0;background:#fffbe6;pointer-events:none;opacity:0;z-index:30}
+#flash.on{animation:flash .45s ease-out}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+[data-world=savanna] #title{background:linear-gradient(#f6b96a,#f8d79a 55%,#f3e2b8)}
+[data-world=savanna] .h1{background:linear-gradient(#d9c25a,#b39a40)}[data-world=savanna] .h2{background:linear-gradient(#c9b04a,#a8903a)}
+[data-world=savanna] .sun{background:radial-gradient(#fff6d0,#ffb347 55%,#ff7a1f);box-shadow:0 0 60px 20px rgba(255,150,60,.45)}
+[data-world=venice] #title{background:linear-gradient(#7ec0ea,#b8e0f6 58%,#e8d8c0)}
+[data-world=venice] .h1{background:linear-gradient(#3aa39a,#2f8e88)}[data-world=venice] .h2{background:linear-gradient(#d9cfbd,#b8ae9a)}
+[data-world=pyramid] #title{background:linear-gradient(#1e140c,#4a3420 55%,#8a6a3a)}
+[data-world=pyramid] .h1{background:linear-gradient(#d9bf86,#b39a62)}[data-world=pyramid] .h2{background:linear-gradient(#c9a56a,#a8905a)}
+[data-world=pyramid] .sun{background:radial-gradient(#fff3c4,#ffb02e 55%,#d0700a);box-shadow:0 0 40px 12px rgba(255,170,60,.45)}
+[data-world=pyramid] .cloud{display:none}
+[data-world=pyramid] #worldName,[data-world=pyramid] #bests{color:#f6e2b8}
