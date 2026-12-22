@@ -154,6 +154,7 @@ window.GAME_CONFIG = {
     mermaid       : "Little Mermaid",
     mariachi      : "Mariachi",
     junior        : "Junior",
+    bubi          : "Bubi",
 
     // Gear (worn by your character in the game)
     tophat      : "Top Hat",
@@ -418,6 +419,7 @@ window.GAME_CONFIG = {
     mermaid       : "La Sirenita",
     mariachi      : "Mariachi",
     junior        : "Junior",
+    bubi          : "Bubi",
     gondolier     : "Sombrero de Gondolero",
     carnival      : "Máscara de Carnaval",
     pharaoh       : "Tocado de Faraón",

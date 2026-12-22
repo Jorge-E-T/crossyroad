@@ -201,7 +201,7 @@ const ES_NAMES = {
   chef: 'Gorro de Chef', gradcap: 'Birrete', santahat: 'Gorro de Santa', halo: 'Aureola', sombrero: 'Sombrero Mexicano', pilgrim: 'Sombrero de Peregrino',
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
-  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
   clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
   nutcracker: 'Cascanueces', gummy: 'Osito de Goma', pinata: 'Piñata', meerkat: 'Suricata', riverboatmouse: 'Ratón Capitán', elf: 'Duende Navideño',
@@ -1115,6 +1115,24 @@ function Junior() { // Junior: messy brown hair, black glasses, a blue tee with 
   box(g, 1.4, 0.5, 0.6, K, 0, 4.6, 21.6, { ns: 1 }); box(g, 3, 0.5, 0.6, 0xa0523a, 0, 4.6, 17.8, { ns: 1 });
   return A(r, [0, 0, 27.5, 10, 9], [4.6, 21.2, 10], [0, 16, 9, 8], [0, 11, 12, 8, 10], [-4.4, 11, 12]);
 }
+function Bubi() { // Bubi: long dark brown hair, a black jacket over a plaid top, a black skirt and black shoes; a shop-a-holic
+  const r = rigged(), g = r.userData.rig, Sk = 0xf0c08a, Hr = 0x4a2a16, K = 0x1d1d26;
+  leg(r, -2.4, 0, 6, Sk, K, 3, 4.8); leg(r, 2.4, 0, 6, Sk, K, 3, 4.8);
+  box(g, 12.4, 9, 4.6, K, 0, 0, 7.6);                                                                                    // black skirt
+  box(g, 12, 8, 8.4, K, 0, 0, 13.6); box(g, 5, 8.4, 7.6, 0x8a8a90, 0, 0, 13.6, { ns: 1 });                               // jacket, plaid top
+  for (const [x, z] of [[-1.3, 11], [1.3, 12.6], [-1.3, 14.2], [1.3, 15.8], [1.3, 11], [-1.3, 12.6], [1.3, 14.2], [-1.3, 15.8]]) box(g, 1.3, 0.6, 1.3, (x + z) % 2 > 0 ? 0x3a3a40 : 0xc8c8d0, x, 4.3, z, { ns: 1 });
+  for (const k of [-1, 1]) { box(g, 3, 3, 9, K, k * 7.5, 0, 12.5); box(g, 2.6, 2.6, 2, Sk, k * 7.5, 0, 7.2); }
+  box(g, 10, 9, 9, Sk, 0, 0, 22); for (const k of [-1, 1]) box(g, 1.2, 2.4, 3, Sk, k * 5.4, 0, 22);
+  frontEyes(g, 2.3, 4.6, 22.6, 0.85); for (const k of [-1, 1]) box(g, 3, 0.5, 0.8, 0x2a1a10, k * 2.4, 4.6, 24.8, { ns: 1 });
+  box(g, 2.6, 0.5, 1, 0xc0605a, 0, 4.6, 19.4, { ns: 1 });
+  box(g, 11, 10, 3, Hr, 0, -0.2, 27.6); box(g, 11.2, 3, 19, Hr, 0, -4.6, 18.5);                                          // long straight hair down her back
+  for (const k of [-1, 1]) { box(g, 2.2, 8, 17, Hr, k * 5.7, -0.6, 18.8); box(g, 1.8, 1.8, 13, Hr, k * 4.6, 4.2, 20.5); } // and framing her face
+  const bags = new THREE.Group(); bags.visible = false; g.add(bags);                                                    // her shopping bags
+  for (const [x, y, c, w, h] of [[11, -1, 0xff5d9e, 7, 9.5], [-11, -1, 0x2ec4b6, 7, 9.5], [15, -4, 0xffc233, 6, 8], [-15, -4, 0x9b5de5, 6, 8]]) {
+    box(bags, w, 3.4, h, c, x, y, h / 2 + 1); box(bags, w + 0.2, 3.6, 1, 0xffffff, x, y, h + 0.6, { ns: 1 }); const hd = box(bags, w * 0.6, 0.5, 2.6, K, x, y, h + 2.4, { ns: 1 }); hd.userData.h = 1; }
+  r.userData.bags = bags;
+  return A(r, [0, 0, 28.5, 10, 9], [4.6, 22.6, 10], [0, 17, 9, 8], [0, 12, 12, 8, 10], [-4.4, 12, 12]);
+}
 function Snowman() {
   const r = rigged(), g = r.userData.rig;
   box(g, 15, 15, 10, 0xffffff, 0, 0, 5); box(g, 12, 12, 8, 0xffffff, 0, 0, 14); box(g, 10, 10, 8, 0xffffff, 0, 0, 22);
@@ -1857,7 +1875,7 @@ const SKINS = [
   ['hamster', 'Hamster in a Ball', 110, HamsterBall, 0xe0a060], ['goldengoose', 'Golden Goose', 250, GoldenGoose, 0xffc81f],
   ['octopus', 'Octopus', 90, Octopus, 0x9b5de5], ['trex', 'Baby T-Rex', 120, BabyTRex, 0x8b5a2b], ['cowpoke', 'Cowboy', 100, CowboyBuddy, 0xb5793a], ['parrot', 'Parrot', 90, Parrot, 0xe63946],
   ['poodle', 'French Poodle', 100, Poodle, 0xffffff], ['horseknight', 'Knight on a Horse', 150, HorseKnight, 0x9ea7b0], ['seaturtle', 'Sea Turtle', 120, SeaTurtle, 0x3a7a5a],
-  ['narwhal', 'Narwhal', 110, Narwhal, 0x8aa8c8], ['sloth', 'Sloth', 90, Sloth, 0x9a7a5a], ['bee', 'Bee', 80, Bee, 0xffd23f], ['mermaid', 'Mermaid', 130, Mermaid, 0x2ec4b6], ['mariachi', 'Mariachi', 120, Mariachi, 0x1d1d26], ['junior', 'Junior', 100, Junior, 0x1e4fc0],
+  ['narwhal', 'Narwhal', 110, Narwhal, 0x8aa8c8], ['sloth', 'Sloth', 90, Sloth, 0x9a7a5a], ['bee', 'Bee', 80, Bee, 0xffd23f], ['mermaid', 'Mermaid', 130, Mermaid, 0x2ec4b6], ['mariachi', 'Mariachi', 120, Mariachi, 0x1d1d26], ['junior', 'Junior', 100, Junior, 0x1e4fc0], ['bubi', 'Bubi', 100, Bubi, 0x4a2a16],
   // secret characters: you can only win these from the prize machine or the mystery egg
   ['flea', 'Flea', 0, Flea, 0x6b4528, 1], ['wizard', 'Evil Wizard', 0, EvilWizard, 0x3b1f5c, 1], ['gingerbread', 'Gingerbread Man', 0, Gingerbread, 0xc07a3a, 1],
 ].map(([id, name, cost, build, col, secret]) => ({ id, en: name, get name() { return label(this.id, this.en); }, cost, build, col, secret: !!secret }));
@@ -5574,7 +5592,7 @@ const MOVE = {
   cow: 'stomp', bull: 'stomp', dino: 'stomp', polarbear: 'stomp', yeti: 'stomp', elephant: 'stomp',
   bunny: 'bounce', frog: 'bounce', kangaroo: 'bounce', flea: 'bounce',
   santa: 'walk', frankenstein: 'walk', leprechaun: 'walk', clown: 'walk', gingerbread: 'walk', captain: 'walk', elf: 'walk', koala: 'walk',
-  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', junior: 'walk', snail: 'crawl', turtle: 'plod',
+  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', junior: 'walk', bubi: 'walk', snail: 'crawl', turtle: 'plod',
   fox: 'pounce', cat: 'pounce', tiger: 'pounce',
   capybara: 'scurry', beaver: 'scurry', monkey: 'scurry', squirrel: 'scurry', meerkat: 'scurry', chipmunk: 'scurry', crab: 'scuttle',
   alligator: 'slither', axolotl: 'slither', fish: 'flop', whale: 'flop',
@@ -6380,6 +6398,7 @@ function voice(n) {
     bubble: () => { T(500, 0.06, { to: 900 }); T(600, 0.06, { to: 1000, when: 0.09 }); },
     spit: () => T(900, 0.12, { type: 'square', to: 200 }),
     mariachi: () => { [0, 4, 7, 12, 7, 12].forEach((n, k) => T(392 * Math.pow(2, n / 12), 0.12, { type: 'square', when: k * 0.13, v: 0.05 })); },
+    kaching: () => { T(1318, 0.08, { type: 'square', v: 0.05 }); T(1760, 0.22, { type: 'square', v: 0.05, when: 0.09 }); T(2637, 0.12, { type: 'triangle', v: 0.04, when: 0.1 }); },
     fart: () => { [0, 0.07, 0.15, 0.26].forEach((w, k) => T(92 - k * 9, 0.09 + k * 0.02, { type: 'sawtooth', to: 62, v: 0.08, when: w })); },
     poof: () => T(320, 0.18, { type: 'sawtooth', to: 70, v: 0.05 }),
     buzz: () => T(200, 0.7, { type: 'sawtooth', to: 240, v: 0.035 }),
@@ -6525,6 +6544,7 @@ const TRAITS = {
   sloth: TR(c => { const k = Math.min(1, Math.sin(c.k * PI) * 2.2); c.rig.rotation.y = PI * k; c.rig.position.z = 30 * k * Z; if (c.ud.branch) c.ud.branch.visible = k > 0.6; }, { sym: ['Zzz', '#9a7a5a'], dur: 3200, move: c => { if (c.ud.branch) c.ud.branch.visible = false; } }), // falls asleep hanging upside down
   bee: TR(c => { const a = c.k * PI * 4; c.rig.position.x = Math.sin(a) * 5 * Z; c.rig.position.y = (1 - Math.cos(a)) * 3 * Z; ACT.flap(c); }, { say: 'buzz', dur: 1800 }), // buzzes in a loop
   mariachi: TR(c => { if (c.ud.strum) c.ud.strum.rotation.y = Math.sin(c.t * 0.05) * 0.6; ACT.hop(c, 1.5); if (Math.random() < 0.12) { const m = trailNote(Math.floor(Math.random() * 4)); m.scale.setScalar(1.6); c.root.updateMatrixWorld(); const w = new THREE.Vector3(0, 6 * Z, 16 * Z); c.rig.localToWorld(w); m.position.copy(w); scene.add(m); FXS.push({ m, t: 0, life: 1200, vz: 0.025, vx: (Math.random() - 0.5) * 0.02 }); } }, { say: 'mariachi', sym: ['¡AY, AY, AY!', '#d62828'], dur: 2200 }), // strums the guitar and sings
+  bubi: TR(c => { const b = c.ud.bags; if (b) { b.visible = c.k > 0.05 && c.k < 0.95; b.position.z = Math.abs(Math.sin(c.k * PI * 4)) * 1.6 * Z; b.rotation.z = Math.sin(c.t * 0.012) * 0.08; } ACT.hop(c, 2); if (c.k > 0.3 && c.k < 0.34) puff(c, 0, 0, 30, 0xffd23f, 6, 0.2, 0.25, 700, 0.8); }, { say: 'kaching', sym: ['SHOP!', '#ff5d9e'], dur: 1900 }), // pulls out her shopping bags
   junior: TR(c => { ACT.squat(c, 0.12); if (c.k > 0.2 && c.k < 0.6 && Math.random() < 0.7) puff(c, (Math.random() - 0.5) * 6, -8, 8, Math.random() < 0.6 ? 0x9ab84a : 0xc8d870, 2, 0.1, 0.06, 1400, 2.6); }, { say: 'fart', sym: ['PFFT!', '#7da24a'], dur: 1500 }), // he's gassy
   mermaid: TR(c => { if (c.ud.tail) c.ud.tail.rotation.x = Math.sin(c.k * PI * 4) * 0.5; if (c.k > 0.45 && c.k < 0.6) puff(c, 0, -6, 4, Math.random() < 0.5 ? 0xffffff : 0x8fd8ff, 1, 0.15, 0.3, 700, 0.8); }, { say: 'bubble', sym: ['SPLASH!', '#2ec4b6'] }), // flips her tail
   goldengoose: TR(c => { ACT.flap(c); if (Math.random() < 0.4) puff(c, 0, 0, 20, 0xffd23f, 1, 0.2, 0.2, 700, 0.7); }, { say: 'honk', sym: ['★', '#ffc81f'] }), // golden sparkles
