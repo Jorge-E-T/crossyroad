@@ -5456,6 +5456,7 @@ function setCharacter() {
   scene.add(P.mesh);
 }
 function resetGame() {
+  MET.done = false; if (MET.m) { scene.remove(MET.m); MET.m = null; }
   GG.n = 0; GG.shell = false; GG.shellT = -1e9;
   for (const sl of SLIME) { scene.remove(sl.m); sl.m.material.dispose(); } SLIME.length = 0;
   for (const L of lanes.concat(deco)) dropLane(L);
@@ -5959,6 +5960,20 @@ function updateDeath(dt) {
 
 /* ================= particles ================= */
 const FX = [], PGEO = new THREE.BoxGeometry(3 * Z, 3 * Z, 3 * Z);
+const MET = { done: false, m: null, t: 0, trail: [] }, METGEO = new THREE.BoxGeometry(1, 1, 1);
+function updateMeteor(dt) { // Dinosaur Valley: at row 50 a meteor streaks across the sky (just to look at)
+  if (WID === 'dinovalley' && state === 'play' && !MET.done && score >= 50) {
+    MET.done = true; MET.t = 0; const m = new THREE.Group(); MET.m = m; scene.add(m);
+    box(m, 14, 14, 14, 0x5a4038, 0, 0, 0, { ns: 1 }); box(m, 10, 16, 10, 0xff7a1a, 0, 0, 0, { ns: 1, m: { emissive: 0xff5a00 } }); box(m, 18, 10, 10, 0xffd23f, 3, 0, 0, { ns: 1, m: { emissive: 0xffaa00 } });
+    m.scale.setScalar(1.5); MET.a = new THREE.Vector3(P.x - 480 * Z, P.y + 5 * LW, 140 * Z); MET.b = new THREE.Vector3(P.x + 480 * Z, P.y + 1.5 * LW, 70 * Z); }
+  if (MET.m) { MET.t += dt; const k = MET.t / 2600, m = MET.m;
+    if (k >= 1 || state !== 'play' && state !== 'dying') { scene.remove(m); MET.m = null; }
+    else { m.position.lerpVectors(MET.a, MET.b, k); m.rotation.set(MET.t * 0.004, MET.t * 0.003, 0);
+      for (let i = 0; i < 2; i++) { const c = [0xffffff, 0xffe066, 0xff9f1c, 0xff5a1a][Math.floor(Math.random() * 4)], t = new THREE.Mesh(METGEO, new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0.95, depthWrite: false }));
+        t.position.copy(m.position).add(new THREE.Vector3((Math.random() - 0.5) * 8 * Z, (Math.random() - 0.5) * 8 * Z, (Math.random() - 0.5) * 8 * Z)); t.scale.setScalar((9 + Math.random() * 8) * Z); scene.add(t); MET.trail.push({ t, life: 900 + Math.random() * 400, age: 0 }); } } }
+  for (let i = MET.trail.length - 1; i >= 0; i--) { const q = MET.trail[i]; q.age += dt; const f = 1 - q.age / q.life;
+    if (f <= 0) { scene.remove(q.t); q.t.material.dispose(); MET.trail.splice(i, 1); continue; } q.t.material.opacity = f * 0.95; q.t.scale.multiplyScalar(0.985); q.t.position.z -= 0.004 * dt; }
+}
 function particle(x, y, z, color, spd, up, life, size, g = 0.0018) {
   const m = new THREE.Mesh(PGEO, mat(color)); m.position.set(x, y, z); m.scale.setScalar(size * (0.6 + rand() * 0.6));
   scene.add(m); FX.push({ m, vx: (rand() - 0.5) * spd, vy: (rand() - 0.5) * spd, vz: up * (0.4 + rand() * 0.6), g, t: 0, life: life * (0.7 + rand() * 0.6) });
@@ -6134,7 +6149,7 @@ function updateFire(dt) {
 function updateWorld(dt) {
   let banner = '';
   for (const L of deco) if (L.on && L.type === 'lava') { L.tex.offset.x -= L.dir * 0.00012 * dt; L.tex.offset.y = Math.sin(gt * 0.001 + L.i) * 0.05; for (const c of L.items) { c.position.x += L.dir * L.speed * dt; if (Math.abs(c.position.x) > 760 * Z) c.position.x = -c.position.x * 0.98; } if (rand() < 0.04) particle((rand() - 0.5) * 900, L.i * LW + (rand() - 0.5) * 60, (L.top + 1) * Z, W.base ? (rand() < 0.5 ? 0x7af0ff : 0xffffff) : rand() < 0.5 ? 0xff7a1f : 0xffd23f, 0.05, 0.25, 600, 0.5); }
-  updateParticles(dt); updateBoss(dt); updateFire(dt); updateFade(dt);
+  updateParticles(dt); updateBoss(dt); updateFire(dt); updateFade(dt); updateMeteor(dt);
   for (const L of lanes) {
     if (!L.on) continue;
     if (L.type === 'road') {
@@ -7552,6 +7567,7 @@ if (TEST) { // test mode: unlock every character, piece of gear and world
     udKeys: () => Object.keys(P.mesh.userData).join(','),
     strideDbg: () => { const out = []; for (const L of lanes) if (L.on && L.type === 'road') for (const v of L.items) if (v.userData.stride) out.push([L.i, v.userData.kind, +v.userData.stride[0].rotation.y.toFixed(2), v.userData.stride[0].parent === v || v.userData.stride[0].parent.parent === v]); return out.slice(0, 6); },
     trainShow: () => { const L = lanes.find(L => L.on && L.type === 'rail' && L.i > P.lane && L.i < P.lane + 5); if (!L) return 0; L.warn = false; L.active = true; L.train.visible = true; L.train.position.x = colX(4) * L.dir; L.next = gt + 1e9; return L.i; },
+    meteor: () => { score = 50; MET.done = false; return 1; },
     skin: id => { save.skin = id; setCharacter(); return !!P.mesh; },
     killAs: k => { save.god = false; die(k); return state; },
     pscreen: () => { const v = P.mesh.position.clone(); v.z += 14 * Z; v.project(camera); return [(v.x + 1) / 2 * innerWidth, (1 - v.y) / 2 * innerHeight]; },
