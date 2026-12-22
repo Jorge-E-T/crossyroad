@@ -263,8 +263,8 @@ svg{width:22px;height:22px;fill:currentColor;flex:none}
 .world.sel{border-color:var(--yellow);background:#fffbe6}
 .world img{width:100%;max-width:150px;aspect-ratio:1;object-fit:contain}
 .world.locked img{filter:grayscale(.8) opacity(.6)}
-.world b{font:20px "Lilita One"}
-.world small{font-size:13px;opacity:.75;min-height:34px}
+.world b{font:20px "Lilita One";line-height:22px;min-height:44px;display:flex;align-items:center;justify-content:center} /* every world card the same height */
+.world small{font-size:13px;line-height:16px;opacity:.75;height:48px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
 .world .btn{width:100%;font-size:16px;min-height:38px;padding:6px 8px}
 .world .btn .coin{width:16px;height:16px}
 .char .secret{font-size:12px;color:#8e5cf7;font-weight:700}

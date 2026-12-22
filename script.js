@@ -201,7 +201,7 @@ const ES_NAMES = {
   chef: 'Gorro de Chef', gradcap: 'Birrete', santahat: 'Gorro de Santa', halo: 'Aureola', sombrero: 'Sombrero Mexicano', pilgrim: 'Sombrero de Peregrino',
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
-  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
   clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
   nutcracker: 'Cascanueces', gummy: 'Osito de Goma', pinata: 'Piñata', meerkat: 'Suricata', riverboatmouse: 'Ratón Capitán', elf: 'Duende Navideño',
@@ -210,7 +210,7 @@ const ES_NAMES = {
   werewolf: 'Hombre Lobo', lagoon: 'Monstruo de la Laguna', dracula: 'Drácula', mummy: 'Momia', toaster: 'Tostadora',
   gondolier: 'Sombrero de Gondolero', carnival: 'Máscara de Carnaval', pharaoh: 'Tocado de Faraón', camera: 'Cámara de Turista', binoculars: 'Binoculares', bandana: 'Pañuelo',
 };
-const ES_DESC = { dinovalley: 'Manadas de triceratops y raptores, un T. rex a la carga, ríos de lava con balsas de roca y pterodáctilos', midway: 'Carritos chocones, una montaña rusa, un río lento con botes de cisne y una feria llena de luces', candy: 'Autos de gominola, camiones de pastel, un tren de ositos de goma y un río de chocolate con balsas de galleta', nyc: 'Sube desde el Battery por Wall Street, Chinatown, Little Italy, Washington Square, el Flatiron, el Empire State, Times Square y el Rockefeller Center, y luego cruza todo Central Park', meadow: 'Carreteras, vías de tren y ríos con nenúfares', winter: 'Nieve, trenes árticos, quitanieves y bloques de hielo', desert: 'Cactus, camiones cisterna y largos trenes de carga', space: 'Buggies lunares, transbordadores, cráteres y cohetes', rainforest: 'Palmeras, jeeps, trenes de troncos, canoas y un volcán', cannery: 'Un laberinto de cajas con bandas transportadoras, prensas, montacargas y una máquina que dispara latas en la SALIDA', mansion: 'Un laberinto tenebroso de libreros con fantasmas, trampillas, armaduras con hachas y un órgano en la SALIDA', workshop: 'Un laberinto de bloques y regalos con soldaditos, trenes de juguete, mazos y una caja sorpresa en la SALIDA', savanna: 'Camiones de safari, estampidas de elefantes, trenes de pasajeros, piedras para cruzar e incendios por rayos', venice: 'Canales con góndolas y puentes, Vespas, multitudes de turistas y un tren de alta velocidad', pyramid: 'Un laberinto de muros con jeroglíficos, rocas rodantes, momias, enjambres de escarabajos, pozos ocultos, un río de los muertos y un faraón en la SALIDA' };
+const ES_DESC = { meadow: 'Carreteras, vías de tren y ríos con nenúfares', winter: 'Quitanieves, trenes árticos y hielo flotante', desert: 'Cactus, camiones cisterna y trenes de carga', space: 'Buggies lunares, naves, cráteres y cohetes', rainforest: 'Jeeps, trenes de troncos, canoas y un volcán', savanna: 'Safaris, estampidas de elefantes e incendios', venice: 'Canales, góndolas, Vespas y un tren bala', cannery: 'Laberinto de cajas, bandas, prensas y montacargas', mansion: 'Laberinto tenebroso de fantasmas y trampillas', pyramid: 'Tumba laberinto con rocas, momias y escarabajos', workshop: 'Laberinto de juguetes con soldaditos y trenes', dinovalley: 'Manadas de dinosaurios, un T. rex y ríos de lava', midway: 'Carritos chocones, montaña rusa y botes de cisne', candy: 'Autos de gominola, tren de gomitas y río de chocolate', nyc: 'Desde el Battery hasta Harlem, cruzando Manhattan' };
 const isEs = () => save.lang === 'es';
 function t(k, ...a) { let s = (STR[save.lang] || STR.en)[k]; if (s === undefined) s = STR.en[k]; if (typeof s === 'string') a.forEach((v, i) => { s = s.replace('{' + i + '}', v); }); return s; }
 function label(id, en) { return isEs() ? ((CFG.namesEs && CFG.namesEs[id]) || ES_NAMES[id] || en) : ((CFG.names && CFG.names[id]) || en); }
@@ -1100,6 +1100,21 @@ function Mariachi() { // a mariachi in a black charro suit with silver buttons, 
   const arm = new THREE.Group(); arm.position.set(-2 * Z, 6 * Z, 13 * Z); g.add(arm); box(arm, 2.6, 2.6, 6, Sk, 0, 0, -3); r.userData.strum = arm;
   return A(r, [0, 0, 24.5, 9, 9], [4.6, 22, 9], [0, 15.6, 9, 8.6], [0, 11, 12, 8, 10], [-4.5, 11, 12]);
 }
+function Junior() { // Junior: messy brown hair, black glasses, a blue tee with a yellow badge, dark pants and white sneakers
+  const r = rigged(), g = r.userData.rig, Sk = 0xf2c9a0, Hr = 0x5a3418, Bl = 0x1e4fc0, K = 0x1d1d26;
+  leg(r, -2.6, 0, 6, 0x2a2a32, 0xffffff, 3.6, 5.4); leg(r, 2.6, 0, 6, 0x2a2a32, 0xffffff, 3.6, 5.4);
+  box(g, 12, 8, 10, Bl, 0, 0, 11); box(g, 12.4, 8.4, 1.4, 0x2a2a32, 0, 0, 6.4, { ns: 1 });
+  box(g, 5, 0.5, 5, 0xffc233, 0, 4.2, 12, { ns: 1 }); box(g, 3.6, 0.6, 3.6, 0xd62828, 0, 4.3, 12, { ns: 1 });            // the badge on his tee
+  const z1 = box(g, 1, 0.7, 2.6, 0xffffff, 0.4, 4.5, 12.6, { ns: 1 }); z1.rotation.y = 0.5; const z2 = box(g, 1, 0.7, 2.6, 0xffffff, -0.4, 4.5, 11.2, { ns: 1 }); z2.rotation.y = 0.5;
+  for (const k of [-1, 1]) { box(g, 3.2, 3.2, 4, Bl, k * 7.6, 0, 14.4); box(g, 2.8, 2.8, 6, Sk, k * 7.6, 0, 9.4); }
+  box(g, 10, 9, 9, Sk, 0, 0, 20.5); for (const k of [-1, 1]) box(g, 1.2, 2.4, 3, Sk, k * 5.4, 0, 20.5);
+  box(g, 11, 10, 3, Hr, 0, -0.5, 26); box(g, 10.6, 3, 7, Hr, 0, -4.4, 22.5); box(g, 10.4, 2, 2.6, Hr, 0, 4.4, 24.4);         // messy brown hair
+  for (const [x, y, z, w] of [[-3.5, 1, 28, 3], [0, -1, 28.6, 3.4], [3.4, 2, 27.8, 3], [-5.3, -2, 24, 1.6], [5.3, -2, 24, 1.6], [1.6, 3.6, 26.6, 2.6]]) box(g, w, w, 2.4, Hr, x, y, z);
+  for (const k of [-1, 1]) { box(g, 3.8, 0.5, 3.4, K, k * 2.5, 4.6, 21.2, { ns: 1 }); box(g, 2.6, 0.6, 2.2, 0xffffff, k * 2.5, 4.75, 21.2, { ns: 1 }); box(g, 1, 0.7, 1.3, K, k * 2.3, 4.85, 21, { ns: 1 }); // thick black glasses
+    box(g, 0.5, 4, 0.6, K, k * 4.6, 2.6, 22, { ns: 1 }); box(g, 2.6, 0.5, 0.8, 0x3a2410, k * 2.5, 4.6, 23.6, { ns: 1 }); }
+  box(g, 1.4, 0.5, 0.6, K, 0, 4.6, 21.6, { ns: 1 }); box(g, 3, 0.5, 0.6, 0xa0523a, 0, 4.6, 17.8, { ns: 1 });
+  return A(r, [0, 0, 27.5, 10, 9], [4.6, 21.2, 10], [0, 16, 9, 8], [0, 11, 12, 8, 10], [-4.4, 11, 12]);
+}
 function Snowman() {
   const r = rigged(), g = r.userData.rig;
   box(g, 15, 15, 10, 0xffffff, 0, 0, 5); box(g, 12, 12, 8, 0xffffff, 0, 0, 14); box(g, 10, 10, 8, 0xffffff, 0, 0, 22);
@@ -1842,7 +1857,7 @@ const SKINS = [
   ['hamster', 'Hamster in a Ball', 110, HamsterBall, 0xe0a060], ['goldengoose', 'Golden Goose', 250, GoldenGoose, 0xffc81f],
   ['octopus', 'Octopus', 90, Octopus, 0x9b5de5], ['trex', 'Baby T-Rex', 120, BabyTRex, 0x8b5a2b], ['cowpoke', 'Cowboy', 100, CowboyBuddy, 0xb5793a], ['parrot', 'Parrot', 90, Parrot, 0xe63946],
   ['poodle', 'French Poodle', 100, Poodle, 0xffffff], ['horseknight', 'Knight on a Horse', 150, HorseKnight, 0x9ea7b0], ['seaturtle', 'Sea Turtle', 120, SeaTurtle, 0x3a7a5a],
-  ['narwhal', 'Narwhal', 110, Narwhal, 0x8aa8c8], ['sloth', 'Sloth', 90, Sloth, 0x9a7a5a], ['bee', 'Bee', 80, Bee, 0xffd23f], ['mermaid', 'Mermaid', 130, Mermaid, 0x2ec4b6], ['mariachi', 'Mariachi', 120, Mariachi, 0x1d1d26],
+  ['narwhal', 'Narwhal', 110, Narwhal, 0x8aa8c8], ['sloth', 'Sloth', 90, Sloth, 0x9a7a5a], ['bee', 'Bee', 80, Bee, 0xffd23f], ['mermaid', 'Mermaid', 130, Mermaid, 0x2ec4b6], ['mariachi', 'Mariachi', 120, Mariachi, 0x1d1d26], ['junior', 'Junior', 100, Junior, 0x1e4fc0],
   // secret characters: you can only win these from the prize machine or the mystery egg
   ['flea', 'Flea', 0, Flea, 0x6b4528, 1], ['wizard', 'Evil Wizard', 0, EvilWizard, 0x3b1f5c, 1], ['gingerbread', 'Gingerbread Man', 0, Gingerbread, 0xc07a3a, 1],
 ].map(([id, name, cost, build, col, secret]) => ({ id, en: name, get name() { return label(this.id, this.en); }, cost, build, col, secret: !!secret }));
@@ -3673,21 +3688,21 @@ function Falcon() { // Pyramid "too slow" grabber
 }
 
 const WORLDS = [
-  ['meadow', 'Meadow', 'Roads, train tracks and lily pad rivers', 0],
-  ['winter', 'Winter Wonderland', 'Snow, arctic trains, snow plows and ice chunks', 200],
+  ['meadow', 'Meadow', 'Busy roads, train tracks and lily pad rivers', 0],
+  ['winter', 'Winter Wonderland', 'Snow plows, arctic trains and floating ice', 200],
   ['desert', 'Desert', 'Cacti, oil tankers and long freight trains', 300],
   ['space', 'Outer Space', 'Moon buggies, shuttles, craters and rockets', 500],
-  ['rainforest', 'Tropical Rainforest', 'Palm trees, jeeps, log trains, canoes and a volcano', 400],
-  ['savanna', 'African Savanna', 'Safari trucks, elephant stampedes, passenger trains, stepping stones and lightning wildfires', 250],
-  ['venice', 'Venice', 'Canals with gondolas and bridges, Vespas, crowds of tourists and a high-speed train', 300],
-  ['cannery', 'Crossy Cannery', 'A box maze with conveyor belts, stamping presses, forklifts and a can-shooting machine at the EXIT', 100],
-  ['mansion', 'Haunted Mansion', 'A spooky maze of bookcases with ghosts, trapdoors, axe-swinging armor and a pipe organ at the EXIT', 100],
-  ['pyramid', "Pharaoh's Pyramid", 'A maze of hieroglyph walls with rolling boulders, mummies, scarab swarms, hidden pits, a river of the dead and a pharaoh at the EXIT', 100],
-  ['workshop', 'Toy Workshop', 'A maze of toy blocks and presents with marching soldiers, toy trains, mallets and a jack-in-the-box at the EXIT', 100],
-  ['dinovalley', 'Dinosaur Valley', 'Triceratops and raptor herds, a charging T. rex, lava rivers with rock rafts and pterodactyls', 350],
-  ['midway', 'Carnival', 'Bumper cars, a roller coaster, a lazy river with swan boats and a midway full of lights', 300],
-  ['candy', 'Candy Kingdom', 'Jelly bean cars, cake trucks, a gummy train and a chocolate river with cookie rafts', 300],
-  ['nyc', 'Escape from New York', 'Head uptown from the Battery past Wall Street, Chinatown, Little Italy, Washington Square, the Flatiron, the Empire State Building, Times Square and Rockefeller Center, then all the way through Central Park', 500],
+  ['rainforest', 'Tropical Rainforest', 'Jeeps, log trains, canoes and a smoking volcano', 400],
+  ['savanna', 'African Savanna', 'Safari trucks, elephant stampedes and wildfires', 250],
+  ['venice', 'Venice', 'Canals, gondolas, Vespas and a high-speed train', 300],
+  ['cannery', 'Crossy Cannery', 'A box maze of conveyors, presses and forklifts', 100],
+  ['mansion', 'Haunted Mansion', 'A spooky maze of ghosts, trapdoors and armor', 100],
+  ['pyramid', "Pharaoh's Pyramid", 'A tomb maze of boulders, mummies and scarabs', 100],
+  ['workshop', 'Toy Workshop', 'A toy maze of soldiers, trains and mallets', 100],
+  ['dinovalley', 'Dinosaur Valley', 'Dinosaur herds, a charging T. rex and lava rivers', 350],
+  ['midway', 'Carnival', 'Bumper cars, a roller coaster and swan boats', 300],
+  ['candy', 'Candy Kingdom', 'Jelly bean cars, a gummy train and a chocolate river', 300],
+  ['nyc', 'Escape from New York', 'From the Battery uptown, all the way to Harlem', 500],
 ].map(([id, name, desc, cost]) => ({ id, en: name, get name() { return label(this.id, this.en); }, de: desc, get desc() { return isEs() ? ES_DESC[this.id] || this.de : this.de; }, cost }));
 const THEME = {
   meadow: {
@@ -5559,7 +5574,7 @@ const MOVE = {
   cow: 'stomp', bull: 'stomp', dino: 'stomp', polarbear: 'stomp', yeti: 'stomp', elephant: 'stomp',
   bunny: 'bounce', frog: 'bounce', kangaroo: 'bounce', flea: 'bounce',
   santa: 'walk', frankenstein: 'walk', leprechaun: 'walk', clown: 'walk', gingerbread: 'walk', captain: 'walk', elf: 'walk', koala: 'walk',
-  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', snail: 'crawl', turtle: 'plod',
+  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', junior: 'walk', snail: 'crawl', turtle: 'plod',
   fox: 'pounce', cat: 'pounce', tiger: 'pounce',
   capybara: 'scurry', beaver: 'scurry', monkey: 'scurry', squirrel: 'scurry', meerkat: 'scurry', chipmunk: 'scurry', crab: 'scuttle',
   alligator: 'slither', axolotl: 'slither', fish: 'flop', whale: 'flop',
@@ -6024,20 +6039,22 @@ function updateMeteor(dt) { // Dinosaur Valley: now and then a meteor streaks ac
     if (!MET.next) MET.next = gt + 9000 + Math.random() * 18000;
     if (!MET.m && gt > MET.next) {
       MET.next = gt + 14000 + Math.random() * 30000; MET.t = 0; MET.dur = 1800 + Math.random() * 1600;
-      const pal = [[0x5a4038, 0xff7a1a, 0xffd23f, [0xffffff, 0xffe066, 0xff9f1c, 0xff5a1a]], [0x3a4048, 0x5ad7ff, 0xe8f6ff, [0xffffff, 0xb3e6ff, 0x5ad7ff, 0x8a7aff]], [0x3a4a30, 0x7dff8a, 0xe0ffb0, [0xffffff, 0xd0ff9a, 0x7dff8a, 0x3ccf6e]], [0x4a3030, 0xff3d3d, 0xffb3a0, [0xffffff, 0xffd0c0, 0xff7a5a, 0xff3d3d]]][Math.random() < 0.55 ? 0 : 1 + Math.floor(Math.random() * 3)];
-      const m = new THREE.Group(); MET.m = m; MET.pal = pal[3]; scene.add(m);
-      box(m, 14, 14, 14, pal[0], 0, 0, 0, { ns: 1 }); box(m, 10, 16, 10, pal[1], 0, 0, 0, { ns: 1, m: { emissive: pal[1] } }); box(m, 18, 10, 10, pal[2], 3, 0, 0, { ns: 1, m: { emissive: pal[2] } });
-      if (Math.random() < 0.5) box(m, 8, 8, 8, pal[0], -6, 5, 4, { ns: 1 });
+      const m = new THREE.Group(), rock = new THREE.Group(); MET.m = m; MET.rock = rock; m.add(rock); scene.add(m);
+      const n = 3 + Math.floor(Math.random() * 3); for (let i = 0; i < n; i++) { const w = 7 + Math.random() * 6; box(rock, w, w * (0.8 + Math.random() * 0.4), w * (0.8 + Math.random() * 0.4), [0x3a3230, 0x4a3e38, 0x2e2826][i % 3], (Math.random() - 0.5) * 7, (Math.random() - 0.5) * 7, (Math.random() - 0.5) * 7, { ns: 1 }); } // a lumpy charred rock
+      for (let i = 0; i < 4; i++) box(rock, 3, 3, 3, 0xff6a1a, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 12, { ns: 1, m: { emissive: 0xff4a00 } }); // glowing cracks
+      const glow = new THREE.Mesh(new THREE.SphereGeometry(12 * Z, 12, 10), new THREE.MeshBasicMaterial({ color: 0xffb84a, transparent: true, opacity: 0.5, depthWrite: false, blending: THREE.AdditiveBlending })); m.add(glow); MET.glow = glow; // the white-hot head
+      m.add(new THREE.Mesh(new THREE.SphereGeometry(7 * Z, 10, 8), new THREE.MeshBasicMaterial({ color: 0xfffbe8, transparent: true, opacity: 0.8, depthWrite: false })));
       m.scale.setScalar(0.9 + Math.random() * 1.1); const d = Math.random() < 0.5 ? 1 : -1;
       MET.a = new THREE.Vector3(P.x - d * 480 * Z, P.y + (4 + Math.random() * 2.5) * LW, (120 + Math.random() * 50) * Z);
       MET.b = new THREE.Vector3(P.x + d * 480 * Z, P.y + (0.5 + Math.random() * 2) * LW, (50 + Math.random() * 40) * Z); } }
   if (MET.m) { MET.t += dt; const k = MET.t / MET.dur, m = MET.m;
     if (k >= 1 || state !== 'play' && state !== 'dying') { scene.remove(m); MET.m = null; }
-    else { m.position.lerpVectors(MET.a, MET.b, k); m.rotation.set(MET.t * 0.004, MET.t * 0.003, 0);
-      for (let i = 0; i < 2; i++) { const c = MET.pal[Math.floor(Math.random() * 4)], t = new THREE.Mesh(METGEO, new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0.95, depthWrite: false }));
-        t.position.copy(m.position).add(new THREE.Vector3((Math.random() - 0.5) * 8 * Z, (Math.random() - 0.5) * 8 * Z, (Math.random() - 0.5) * 8 * Z)); t.scale.setScalar((9 + Math.random() * 8) * Z * m.scale.x); scene.add(t); MET.trail.push({ t, life: 900 + Math.random() * 400, age: 0 }); } } }
+    else { m.position.lerpVectors(MET.a, MET.b, k); MET.rock.rotation.set(MET.t * 0.004, MET.t * 0.003, 0); MET.glow.scale.setScalar(1 + Math.sin(MET.t * 0.03) * 0.12);
+      for (let i = 0; i < 3; i++) { const t = new THREE.Mesh(METGEO, new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.95, depthWrite: false }));
+        t.position.copy(m.position).add(new THREE.Vector3((Math.random() - 0.5) * 6 * Z, (Math.random() - 0.5) * 6 * Z, (Math.random() - 0.5) * 6 * Z)); t.scale.setScalar((7 + Math.random() * 6) * Z * m.scale.x); scene.add(t); MET.trail.push({ t, life: 1100 + Math.random() * 600, age: 0, s0: t.scale.x }); } } }
   for (let i = MET.trail.length - 1; i >= 0; i--) { const q = MET.trail[i]; q.age += dt; const f = 1 - q.age / q.life;
-    if (f <= 0) { scene.remove(q.t); q.t.material.dispose(); MET.trail.splice(i, 1); continue; } q.t.material.opacity = f * 0.95; q.t.scale.multiplyScalar(0.985); q.t.position.z -= 0.004 * dt; }
+    if (f <= 0) { scene.remove(q.t); q.t.material.dispose(); MET.trail.splice(i, 1); continue; } const a = q.age / q.life; // the tail cools: white, yellow, orange, red, then grey smoke that spreads out
+    q.t.material.color.setHex(a < 0.1 ? 0xffffff : a < 0.25 ? 0xffe066 : a < 0.42 ? 0xff9f1c : a < 0.6 ? 0xe04a1a : 0x6a625e); q.t.material.opacity = (a < 0.6 ? 0.95 : 0.55) * f; q.t.scale.setScalar(q.s0 * (a < 0.6 ? 1 - a * 0.6 : 0.64 + (a - 0.6) * 2)); q.t.position.z += (a > 0.6 ? 0.004 : -0.002) * dt; }
 }
 function particle(x, y, z, color, spd, up, life, size, g = 0.0018) {
   const m = new THREE.Mesh(PGEO, mat(color)); m.position.set(x, y, z); m.scale.setScalar(size * (0.6 + rand() * 0.6));
@@ -6363,6 +6380,7 @@ function voice(n) {
     bubble: () => { T(500, 0.06, { to: 900 }); T(600, 0.06, { to: 1000, when: 0.09 }); },
     spit: () => T(900, 0.12, { type: 'square', to: 200 }),
     mariachi: () => { [0, 4, 7, 12, 7, 12].forEach((n, k) => T(392 * Math.pow(2, n / 12), 0.12, { type: 'square', when: k * 0.13, v: 0.05 })); },
+    fart: () => { [0, 0.07, 0.15, 0.26].forEach((w, k) => T(92 - k * 9, 0.09 + k * 0.02, { type: 'sawtooth', to: 62, v: 0.08, when: w })); },
     poof: () => T(320, 0.18, { type: 'sawtooth', to: 70, v: 0.05 }),
     buzz: () => T(200, 0.7, { type: 'sawtooth', to: 240, v: 0.035 }),
     pop: () => { for (let k = 0; k < 4; k++) T(700 + k * 90, 0.04, { type: 'square', to: 260, when: k * 0.09 }); },
@@ -6507,6 +6525,7 @@ const TRAITS = {
   sloth: TR(c => { const k = Math.min(1, Math.sin(c.k * PI) * 2.2); c.rig.rotation.y = PI * k; c.rig.position.z = 30 * k * Z; if (c.ud.branch) c.ud.branch.visible = k > 0.6; }, { sym: ['Zzz', '#9a7a5a'], dur: 3200, move: c => { if (c.ud.branch) c.ud.branch.visible = false; } }), // falls asleep hanging upside down
   bee: TR(c => { const a = c.k * PI * 4; c.rig.position.x = Math.sin(a) * 5 * Z; c.rig.position.y = (1 - Math.cos(a)) * 3 * Z; ACT.flap(c); }, { say: 'buzz', dur: 1800 }), // buzzes in a loop
   mariachi: TR(c => { if (c.ud.strum) c.ud.strum.rotation.y = Math.sin(c.t * 0.05) * 0.6; ACT.hop(c, 1.5); if (Math.random() < 0.12) { const m = trailNote(Math.floor(Math.random() * 4)); m.scale.setScalar(1.6); c.root.updateMatrixWorld(); const w = new THREE.Vector3(0, 6 * Z, 16 * Z); c.rig.localToWorld(w); m.position.copy(w); scene.add(m); FXS.push({ m, t: 0, life: 1200, vz: 0.025, vx: (Math.random() - 0.5) * 0.02 }); } }, { say: 'mariachi', sym: ['¡AY, AY, AY!', '#d62828'], dur: 2200 }), // strums the guitar and sings
+  junior: TR(c => { ACT.squat(c, 0.12); if (c.k > 0.2 && c.k < 0.6 && Math.random() < 0.7) puff(c, (Math.random() - 0.5) * 6, -8, 8, Math.random() < 0.6 ? 0x9ab84a : 0xc8d870, 2, 0.1, 0.06, 1400, 2.6); }, { say: 'fart', sym: ['PFFT!', '#7da24a'], dur: 1500 }), // he's gassy
   mermaid: TR(c => { if (c.ud.tail) c.ud.tail.rotation.x = Math.sin(c.k * PI * 4) * 0.5; if (c.k > 0.45 && c.k < 0.6) puff(c, 0, -6, 4, Math.random() < 0.5 ? 0xffffff : 0x8fd8ff, 1, 0.15, 0.3, 700, 0.8); }, { say: 'bubble', sym: ['SPLASH!', '#2ec4b6'] }), // flips her tail
   goldengoose: TR(c => { ACT.flap(c); if (Math.random() < 0.4) puff(c, 0, 0, 20, 0xffd23f, 1, 0.2, 0.2, 700, 0.7); }, { say: 'honk', sym: ['★', '#ffc81f'] }), // golden sparkles
 };
