@@ -5718,7 +5718,6 @@ function tryMove(dir) {
   if (P.hop.style === 'crawl') slime(P.x, P.y, tx, tl * LW, Math.min(P.z, P.hop.tz));
   if (save.gear.trail === 'moneytrail') coinTrail(P.x, P.y, tx, tl * LW, Math.min(P.z, P.hop.tz));
   else if (save.gear.trail) trailFx(save.gear.trail, P.x, P.y, tx, tl * LW, Math.min(P.z, P.hop.tz));
-  if (save.skin === 'goldengoose' && state === 'play' && ++GG.n % 5 === 0) gooseCoin(tl, colOf(tx)); // the Golden Goose lays a coin every 5 hops
   if (save.skin === 'policecar') sfx('chirp');
   P.pad = null;
   if (dir === 'up') { maxLane = Math.max(maxLane, tl); ensureLanes(); }
@@ -5753,6 +5752,7 @@ function land() {
   if (h.dir === 'up' || h.dir === 'down' || W.maze) { laneEnter = gt; setDanger(false); warnShown = false; } // in the Cannery maze, sideways moves count as moving too
   if (MPG) mpSend({ l: P.lane, x: Math.round(P.x), sc: Math.max(score, P.lane) });
   if (P.lane > score) {
+    if (save.skin === 'goldengoose' && state === 'play') { GG.n += P.lane - score; if (GG.n >= 22) { GG.n -= 22; gooseCoin(P.lane, P.col); } } // the Golden Goose lays a coin every 22 new rows forward (going back and forth earns nothing)
     score = P.lane;
     const el = $('score'); el.textContent = score; el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
     if (score > save.best[mode]) {
@@ -7657,6 +7657,7 @@ if (TEST) { // test mode: unlock every character, piece of gear and world
       return bad; },
     batCheck: () => { const m = buildCharacter('dracula', []), ud = m.userData; ud.still = 0; for (let t = 0; t < 1500; t += 16) runTrait(m, ud, t, false, false); const a = [ud.isBat, ud.rig.visible, ud.bat.visible]; runTrait(m, ud, 1600, true, false); return [a, [ud.isBat, ud.rig.visible, ud.bat.visible]]; },
     shakeVal: () => +camShake.toFixed(3),
+    ggDbg: () => JSON.stringify({ n: GG.n, score, coinsBehind: lanes.reduce((a, L) => a + L.coins.size, 0) }),
     skin: id => { save.skin = id; setCharacter(); return !!P.mesh; },
     killAs: k => { save.god = false; die(k); return state; },
     pscreen: () => { const v = P.mesh.position.clone(); v.z += 14 * Z; v.project(camera); return [(v.x + 1) / 2 * innerWidth, (1 - v.y) / 2 * innerHeight]; },
