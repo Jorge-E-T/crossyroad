@@ -143,7 +143,7 @@ window.GAME_CONFIG = {
     goldengoose   : "Golden Goose",
     octopus       : "Octopus",
     trex          : "Baby T-Rex",
-    cowboy        : "Cowboy",
+    cowpoke       : "Cowboy",
     parrot        : "Parrot",
     poodle        : "French Poodle",
     horseknight   : "Knight on a Horse",
@@ -152,6 +152,7 @@ window.GAME_CONFIG = {
     sloth         : "Sloth",
     bee           : "Bee",
     mermaid       : "Little Mermaid",
+    mariachi      : "Mariachi",
 
     // Gear (worn by your character in the game)
     tophat      : "Top Hat",
@@ -227,6 +228,7 @@ window.GAME_CONFIG = {
     hearttrail    : "Hearts Trail",
     startrail     : "Sparkle Stars Trail",
     petaltrail    : "Flower Petals Trail",
+    charro        : "Charro Hat",
 
     // Worlds
     meadow      : "Meadow",
@@ -300,7 +302,7 @@ window.GAME_CONFIG = {
     tophat      : "Sombrero de Copa",
     partyhat    : "Gorro de Fiesta",
     crown       : "Corona",
-    cowboy      : "Sombrero Vaquero",
+    cowboy      : "Sombrero de Vaquero",
     cap         : "Gorra",
     beanie      : "Gorro de Invierno",
     viking      : "Casco Vikingo",
@@ -404,7 +406,7 @@ window.GAME_CONFIG = {
     goldengoose   : "Ganso Dorado",
     octopus       : "Pulpo",
     trex          : "Bebé T-Rex",
-    cowboy        : "Vaquero",
+    cowpoke       : "Vaquero",
     parrot        : "Loro",
     poodle        : "Caniche Francés",
     horseknight   : "Caballero a Caballo",
@@ -413,6 +415,7 @@ window.GAME_CONFIG = {
     sloth         : "Perezoso",
     bee           : "Abeja",
     mermaid       : "La Sirenita",
+    mariachi      : "Mariachi",
     gondolier     : "Sombrero de Gondolero",
     carnival      : "Máscara de Carnaval",
     pharaoh       : "Tocado de Faraón",
@@ -442,5 +445,6 @@ window.GAME_CONFIG = {
     hearttrail    : "Rastro de Corazones",
     startrail     : "Rastro de Estrellas",
     petaltrail    : "Rastro de Pétalos",
+    charro        : "Sombrero de Charro",
   },
 };
