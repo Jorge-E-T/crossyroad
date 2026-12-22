@@ -460,3 +460,8 @@ html[lang=es]:not(.r1) #speedBtn>span{font-size:.64em;white-space:nowrap}
 [data-world=pyramid] .sun{background:radial-gradient(#fff3c4,#ffb02e 55%,#d0700a);box-shadow:0 0 40px 12px rgba(255,170,60,.45)}
 [data-world=pyramid] .cloud{display:none}
 [data-world=pyramid] #worldName,[data-world=pyramid] #bests{color:#f6e2b8}
+[data-world=nyc] #title{background:linear-gradient(#1a2740,#3a5a8a 55%,#e8a25a)}
+[data-world=nyc] .h1{background:linear-gradient(#5a6270,#3a404c)}[data-world=nyc] .h2{background:linear-gradient(#4a505c,#2a2f38)}
+[data-world=nyc] .sun{background:radial-gradient(#fff3c4,#ffb02e 55%,#e8701a);box-shadow:0 0 40px 12px rgba(255,170,60,.45)}
+[data-world=nyc] .cloud{opacity:.5}
+[data-world=nyc] #worldName,[data-world=nyc] #bests{color:#ffe9b0}
