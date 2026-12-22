@@ -155,6 +155,9 @@ window.GAME_CONFIG = {
     mariachi      : "Mariachi",
     junior        : "Junior",
     bubi          : "Bubi",
+    doubledecker  : "Double Decker Bus",
+    phonebox      : "Red Phone Box",
+    royalguard    : "Royal Guard",
 
     // Gear (worn by your character in the game)
     tophat      : "Top Hat",
@@ -231,6 +234,8 @@ window.GAME_CONFIG = {
     startrail     : "Sparkle Stars Trail",
     petaltrail    : "Flower Petals Trail",
     charro        : "Charro Hat",
+    bearskin      : "Royal Guard Hat",
+    tiara         : "Queen's Tiara",
 
     // Worlds
     meadow      : "Meadow",
@@ -248,6 +253,7 @@ window.GAME_CONFIG = {
     venice      : "Venice",
     pyramid     : "Pharaoh's Pyramid",
     nyc         : "Escape from New York",
+    london      : "London",
   },
 
   // ---- Spanish names (shown when the game is set to Español) -------
@@ -347,6 +353,7 @@ window.GAME_CONFIG = {
     venice      : "Venecia",
     pyramid     : "Pirámide del Faraón",
     nyc         : "Escape de Nueva York",
+    london      : "Londres",
     alligator   : "Caimán",
     yeti        : "Yeti",
     tiger       : "Tigre",
@@ -420,6 +427,9 @@ window.GAME_CONFIG = {
     mariachi      : "Mariachi",
     junior        : "Junior",
     bubi          : "Bubi",
+    doubledecker  : "Autobús de Dos Pisos",
+    phonebox      : "Cabina Roja",
+    royalguard    : "Guardia Real",
     gondolier     : "Sombrero de Gondolero",
     carnival      : "Máscara de Carnaval",
     pharaoh       : "Tocado de Faraón",
@@ -450,5 +460,7 @@ window.GAME_CONFIG = {
     startrail     : "Rastro de Estrellas",
     petaltrail    : "Rastro de Pétalos",
     charro        : "Sombrero de Charro",
+    bearskin      : "Gorro de Guardia Real",
+    tiara         : "Tiara de la Reina",
   },
 };
