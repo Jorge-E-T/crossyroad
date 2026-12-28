@@ -158,6 +158,12 @@ window.GAME_CONFIG = {
     doubledecker  : "Double Decker Bus",
     phonebox      : "Red Phone Box",
     royalguard    : "Royal Guard",
+    snowboarder   : "Snowboarder",
+    skier         : "Skier",
+    grizzly       : "Bear",
+    salamander    : "Salamander",
+    minieiffel    : "Mini Eiffel Tower",
+    mime          : "Mime",
 
     // Gear (worn by your character in the game)
     tophat      : "Top Hat",
@@ -254,6 +260,8 @@ window.GAME_CONFIG = {
     pyramid     : "Pharaoh's Pyramid",
     nyc         : "Escape from New York",
     london      : "London",
+    skimountain : "Ski Mountain",
+    paris       : "Paris",
   },
 
   // ---- Spanish names (shown when the game is set to Español) -------
@@ -354,6 +362,8 @@ window.GAME_CONFIG = {
     pyramid     : "Pirámide del Faraón",
     nyc         : "Escape de Nueva York",
     london      : "Londres",
+    skimountain : "Montaña de Esquí",
+    paris       : "París",
     alligator   : "Caimán",
     yeti        : "Yeti",
     tiger       : "Tigre",
@@ -430,6 +440,12 @@ window.GAME_CONFIG = {
     doubledecker  : "Autobús de Dos Pisos",
     phonebox      : "Cabina Roja",
     royalguard    : "Guardia Real",
+    snowboarder   : "Snowboarder",
+    skier         : "Esquiador",
+    grizzly       : "Oso",
+    salamander    : "Salamandra",
+    minieiffel    : "Mini Torre Eiffel",
+    mime          : "Mimo",
     gondolier     : "Sombrero de Gondolero",
     carnival      : "Máscara de Carnaval",
     pharaoh       : "Tocado de Faraón",

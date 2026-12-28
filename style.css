@@ -465,3 +465,14 @@ html[lang=es]:not(.r1) #speedBtn>span{font-size:.64em;white-space:nowrap}
 [data-world=nyc] .sun{background:radial-gradient(#fff3c4,#ffb02e 55%,#e8701a);box-shadow:0 0 40px 12px rgba(255,170,60,.45)}
 [data-world=nyc] .cloud{opacity:.5}
 [data-world=nyc] #worldName,[data-world=nyc] #bests{color:#ffe9b0}
+
+/* Characters and Worlds: the header (with the close button) stays put while you scroll, and two round buttons jump to the top or the bottom */
+#charOv .c-head,#worldOv .c-head{position:sticky;top:-22px;z-index:4;margin:-22px -20px 0;padding:14px 20px 10px;width:calc(100% + 40px);background:linear-gradient(#fff 80%,rgba(255,255,255,0));border-radius:28px 28px 0 0}
+.r1 #charOv .c-head,.r1 #worldOv .c-head{top:-8px;margin:-8px -10px 0;padding:8px 10px 6px;width:calc(100% + 20px);border-radius:0}
+.jump{position:sticky;bottom:0;align-self:flex-end;height:0;z-index:4}
+.jump[hidden]{display:none}
+.jbtns{position:absolute;right:-4px;bottom:6px;display:flex;flex-direction:column;gap:8px}
+.jbtn{width:48px;height:48px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:20px;line-height:48px;box-shadow:0 4px 0 #1d5fa8,0 6px 14px rgba(0,0,0,.25);cursor:pointer;transition:opacity .2s,transform .1s}
+.jbtn:active{transform:translateY(3px);box-shadow:0 1px 0 #1d5fa8}
+.jbtn.off{opacity:0;pointer-events:none}
+.r1 .jbtn{width:36px;height:36px;line-height:36px;font-size:15px}
