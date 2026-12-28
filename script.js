@@ -3443,8 +3443,11 @@ function Vespa() { // a scooter with its rider
   for (const x of [-10, 10]) { const w = new THREE.Mesh(cyl(4, 2.4, 12), mat(0x1d1d26)); w.position.set(x * Z, 0, 4 * Z); t.add(w); }
   box(t, 14, 9, 8, c, -6, 0, 9); box(t, 6, 8, 3, c, 9, 0, 6); box(t, 3, 7, 12, c, 11, 0, 13); box(t, 2, 14, 1.4, 0xc9ced6, 11, 0, 19.5); box(t, 2, 3, 3, 0xfff3b0, 13, 0, 17, { m: { emissive: 0xa09000 }, ns: 1 });
   box(t, 10, 8, 2, 0x5a3a22, -5, 0, 14);
-  const r = person(walker(t, -2, 0, { hat: rand() < 0.5 ? 0xf2ede0 : null }), 'ride'); r.position.z = 6 * Z; r.rotation.z = 0; r.scale.set(1, 1, 0.82);
-  box(t, 6, 2, 2, pickR(CLOTHES), 4, -4, 17); box(t, 6, 2, 2, pickR(CLOTHES), 4, 4, 17); // arms to the handlebar
+  const r = person(new THREE.Group(), 'ride'), sh = pickR(CLOTHES), pa = pickR([0x2b4f8e, 0x3a3d44, 0xc9b48a, 0x1d1d26]); r.position.set(-4 * Z, 0, 15 * Z); t.add(r); // the rider sits on the seat
+  for (const sy of [-2, 2]) { box(r, 8, 3, 3, pa, 3.4, sy, 0.6); box(r, 2.8, 2.8, 6, pa, 7, sy, -2.6); box(r, 3.6, 3, 1.6, 0x3a2a1a, 7.8, sy, -5.4); } // thighs forward, feet on the floorboard
+  box(r, 5, 7, 8, sh, 0.6, 0, 5.4); for (const sy of [-4, 4]) { const ar = box(r, 10, 2, 2, sh, 6, sy, 7.4); ar.rotation.y = 0.25; }
+  box(r, 5, 5, 5, pickR(SKIN_TONES), 1, 0, 11.6); box(r, 5.2, 5.2, 1.6, pickR([0x1d1d26, 0x3a2a1a, 0x6b4a2e, 0xe8c86a]), 1, 0, 14.6);
+  if (rand() < 0.5) box(r, 6, 6, 3, 0xf2ede0, 1, 0, 15, { ns: 1 });                                                                          // a helmet
   t.userData.len = 30 * Z; t.userData.kind = 'vespa';
   return t;
 }
@@ -5320,7 +5323,12 @@ function VelibBike() { // someone on a grey-green city bike, both tyres sitting 
   for (const x of [-9, 9]) { const w = new THREE.Mesh(new THREE.TorusGeometry(R * Z, 0.9 * Z, 6, 14), mat(0x2a2a2a)); w.rotation.x = PI / 2; w.position.set(x * Z, 0, H * Z); g.add(w);
     box(g, 1.2, 1.4, 1.2, 0x9aa0a8, x, 0, H, { ns: 1 }); }
   box(g, 18, 1.6, 1.6, 0x8a9a8a, 0, 0, H + 3); box(g, 1.6, 1.6, 8, 0x8a9a8a, -3, 0, H + 5); box(g, 6, 5, 4, 0x8a9a8a, 9, 0, H + 7);
-  const rd = person(new THREE.Group(), 'ride'); rd.position.set(-1 * Z, 0, (H + 6) * Z); g.add(rd); box(rd, 3, 3, 9, 0x2e4057, -1, 0, 3); box(rd, 6, 7, 8, j, 0, 0, 9); box(rd, 5, 5, 5, 0xf2c9a0, 1, 0, 16);
+  box(g, 6, 4, 1.4, 0x1d1d26, -3, 0, H + 9.4); box(g, 1.4, 12, 1.4, 0x3a3a3a, 9, 0, H + 9);                                                // the saddle and the handlebar
+  const rd = person(new THREE.Group(), 'ride'); rd.position.set(-3 * Z, 0, (H + 10.4) * Z); g.add(rd);                                      // the rider sits on the saddle: hips here
+  for (const sy of [-1.8, 1.8]) { const th = box(rd, 7, 2.8, 2.8, 0x2e4057, 3.2, sy, 0.6); th.rotation.y = 0.35; box(rd, 2.6, 2.6, 7, 0x2e4057, 6.4, sy, -3.2); box(rd, 3.4, 2.6, 1.6, 0x1d1d26, 7.2, sy, -6.8); } // thighs forward, shins down to the pedals
+  const tor = box(rd, 5, 6.4, 8, j, 2.6, 0, 5); tor.rotation.y = 0.45;                                                                     // leaning forward over the bars
+  for (const sy of [-3.6, 3.6]) { const ar = box(rd, 9, 1.8, 1.8, j, 7.6, sy, 4.4); ar.rotation.y = 0.55; }
+  box(rd, 5, 5, 5, 0xf2c9a0, 5.6, 0, 11); box(rd, 5.4, 5.4, 1.6, pickOne([0x1d1d26, 0x6b4a2e, 0xe8c86a]), 5.6, 0, 14);
   g.userData = { len: 26 * Z, kind: 'bike' }; return g;
 }
 function MetroTrain() { // a Paris Métro train
