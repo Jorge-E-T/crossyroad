@@ -5341,7 +5341,7 @@ function BateauMouche() { // a long, low tour boat with a glass roof (low enough
   const g = new THREE.Group(), L2 = 100; box(g, L2, 26, 5, 0xf4f4f4, 0, 0, 1.5); box(g, L2 + 2, 27, 1.4, 0x1d3a8a, 0, 0, 3.6, { ns: 1 }); box(g, 12, 18, 4, 0xf4f4f4, L2 / 2 + 2, 0, 1.5);
   box(g, L2 - 24, 22, 4, 0xbfe7ff, -4, 0, 7, { m: { transparent: true, opacity: 0.75 } }); for (let x = -38; x <= 30; x += 12) box(g, 1, 22.4, 4.2, 0x3a3a3a, x, 0, 7, { ns: 1 });
   for (let x = -36; x <= 28; x += 9) { const sp = seated(g, x, pickOne([-6, 0, 6]), 2); sp.scale.setScalar(0.6); } box(g, 3, 1, 6, 0x1d3a8a, -L2 / 2 + 3, 0, 9);
-  g.userData = { len: (L2 + 14) * Z, phase: rand() * 6, noSpin: 1 }; return g;
+  g.userData = { len: (L2 + 14) * Z, phase: rand() * 6, noSpin: 1, rideHalf: 40 * Z, rideTop: 9.4 }; return g;
 }
 function ParBridgeSeg() { // one span of a stone Seine bridge: solid down to the water, a deck on top, stone parapets and old lamps
   const b = new THREE.Group(), top = BR_TOP, St = 0xe0d2b0, St2 = 0xc8b890;
@@ -5632,7 +5632,7 @@ THEME.paris = {
   sky: 0xa8cce8, hemi: [0xfff8f0, 0x7a8a6a, 0.68], sun: [0xfff2dc, 0.72], grass: [0x8ac46a, 0x82bc62, 0x6aa44c, 0x629a46], dirt: [0x9a8a72, 0x7e6e58],
   road: [0x5a5a62, 0x50505a], rail: [0x7a6a5a, 0x6e604f], sleeper: 0x5a4a3a, water: ['#5a8a9a', '#4e7e8e', '#447482'], flowers: [0xd62828, 0xffffff, 0x1d3a8a, 0xffd23f],
   obstacle: k => k === 3 ? ParLamp() : k === 1 ? PlaneTree() : Tree(k % 3), car: () => { const r = rand(); return r < 0.3 ? deuxChevaux() : r < 0.5 ? ParisTaxi() : r < 0.7 ? Vespa() : r < 0.85 ? VelibBike() : Car(); },
-  truck: () => rand() < 0.55 ? RatpBus() : PosteVan(), train: MetroTrain, floater: BateauMouche, floaterCount: i => (i * 7) % 3 === 0 ? 0 : 1, /* the Seine has bridges, so only an occasional tour boat */ roller: () => ParisTaxi(), police: () => PoliceCar('paris'),
+  truck: () => rand() < 0.55 ? RatpBus() : PosteVan(), train: MetroTrain, floater: BateauMouche, floaterCount: () => 1, /* just one tour boat on each row of the Seine; you can ride them or use the bridges */ roller: () => ParisTaxi(), police: () => PoliceCar('paris'),
   maze: true, course: i => parRow(i).type, courseLen: PAR_LEN, dress: parDress, groundCols: parGround, backRow: L => ground(L, 0x8ac46a, 0x6aa44c), busy: 1.4, extraCars: i => i < 20 ? 0 : i < 90 ? 1 : 2,
   bridges: true, bridgeModel: ParBridgeSeg, bridgeColsFor: i => { const r = PAR_COURSE[i]; return !r || r.type !== 'river' ? [] : r.zone === 'iena' ? [7, 8, 9] : r.zone === 'neuf' ? [7, 8] : [6, 7]; },
   grabber: GiantPigeon, startScene: EiffelStart, trainMsg: 'metroComing', boss: SacreCoeur, bossScale: 1, shot: Boule, shotArc: true, shotKind: 'boule', exitOpen: true,
@@ -6925,9 +6925,10 @@ function land() {
   if (onBridge) { P.pad = null; P.col = colOf(P.x); P.x = colX(P.col); }
   else if (L.type === 'river') {
     let best = null, bd = 1e9;
-    for (const p of L.items) { const dd = Math.abs(p.position.x - P.x); if (dd < bd) { bd = dd; best = p; } }
+    for (const p of L.items) { const dd = Math.abs(p.position.x - P.x) - (p.userData.rideHalf || 0); if (dd < bd) { bd = dd; best = p; } } // a long boat can be landed on anywhere along its deck
     if (!best || bd > 17 * Z + 12) { die('drown'); return; }
-    P.pad = best; P.padOff = clamp(P.x - best.position.x, -7 * Z, 7 * Z); sfx('pad');
+    const reach = best.userData.rideHalf ? best.userData.rideHalf + 4 * Z : 7 * Z;
+    P.pad = best; P.padOff = clamp(P.x - best.position.x, -reach, reach); sfx('pad');
   } else { P.col = h.tcol; if (L.holes && L.holes.has(P.col)) { die('crater'); if (state !== 'play') return; } }
   if (SPD && !SPD.done && P.lane >= SPD.goal) { score = Math.max(score, P.lane); $('score').textContent = score; speedFinish(); return; }
   if (h.dir === 'up' || h.dir === 'down' || W.maze) { laneEnter = gt; setDanger(false); warnShown = false; } // in the Cannery maze, sideways moves count as moving too
