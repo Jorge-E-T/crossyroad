@@ -107,14 +107,14 @@ const STR = {
     paused: 'Paused', resume: 'Resume', mainMenu: 'Main menu', newBest: 'New best!', score: 'Score', coins: 'Coins', freeGift: 'Free gift!', playAgain: 'Play again', menu: 'Menu',
     gear: 'Gear', egg: 'Mystery egg', eggSub: 'Random character or gear', dailyPrize: 'Daily prize', freePrize: 'Free prize', collect: 'Collect', worlds: 'Worlds',
     settings: 'Settings', howTo: 'How to play', resetBest: 'Reset best scores', done: 'Done', gotIt: 'Got it', language: 'Language',
-    trainComing: 'Train coming!', dinoComing: 'T. rex coming!', tubeComing: 'Mind the gap!', tubersComing: 'Snow tubers coming!', metroComing: 'Métro coming!', coasterComing: 'Roller coaster coming!', gummyComing: 'Gummy train coming!', policeComing: 'Police coming!', subwayComing: 'Subway coming!', shuttleComing: 'Shuttle coming!', rocketLaunch: 'Rocket launch!', plus5: '+5 coins', bestLine: 'Best: Classic {0}  ·  Arcade {1}', speedLine: 'Speed Run ({0}): {1}',
+    trainComing: 'Train coming!', dinoComing: 'T. rex coming!', tubeComing: 'Mind the gap!', tubersComing: 'Snow tubers coming!', metroComing: 'Métro coming!', coasterComing: 'Roller coaster coming!', gummyComing: 'Gummy train coming!', policeComing: 'Police coming!', patrolComing: 'Ski patrol coming!', sheriffComing: 'Sheriff coming!', carabinieriComing: 'Carabinieri coming!', wardenComing: 'Game warden coming!', laPoliceComing: 'La Police is coming!', nypdComing: 'NYPD coming!', subwayComing: 'Subway coming!', shuttleComing: 'Shuttle coming!', rocketLaunch: 'Rocket launch!', plus5: '+5 coins', bestLine: 'Best: Classic {0}  ·  Arcade {1}', speedLine: 'Speed Run ({0}): {1}',
     secret: 'Secret prize', selected: 'Selected', select: 'Select', takeOff: 'Take off', wear: 'Wear', wears: '{0} wears this in the game', youGot: 'You got {0}!',
     unlocked: '{0} unlocked!', playingHere: 'Playing here', playHere: 'Play here', pullPhone: 'Tap the machine to pull the lever!', pullR1: 'Press the side button to pull the lever',
     comes: 'Here it comes...', openPhone: 'Tap the gift to open it', openR1: 'Press the side button to open it', eggPhone: 'Tap the golden egg to hatch it!', eggR1: 'Press the side button to hatch the egg!', secretChar: 'A secret character! It is selected for your next game.',
     newChar: 'New character! It is selected for your next game.', newGear: 'New gear! Your character is wearing it now.', tomorrow: 'Come back tomorrow for another prize',
     nice: 'Nice!', nextGift: 'Next gift tomorrow', tapAgain: 'Tap again to reset', scoresReset: 'Scores reset!', testMode: 'TEST MODE',
     toTop: 'Scroll to the top', toBottom: 'Scroll to the bottom', music: 'Music', sfx: 'Sounds', vib: 'Vibration', fancy: 'Fancy graphics', god: "Test: can't get hit", pause: 'Pause', close: 'Close', machine: 'Prize machine: pull the lever',
-    slot_head: 'Hat', slot_face: 'Face', slot_neck: 'Neck', slot_body: 'Outfit', slot_back: 'Back', slot_trail: 'Trail',
+    slot_head: 'Hat', slot_face: 'Face', slot_neck: 'Neck', slot_body: 'Outfit', slot_back: 'Back', slot_trail: 'Trail', slot_feet: 'Feet',
     hintR1A: 'Scroll, swipe up or press the side button to hop', hintR1: 'Scroll or swipe up to hop · Swipe sideways to dodge',
     hintTA: 'Tap or swipe up to hop', hintT: 'Tap or swipe up to hop · Swipe left or right to dodge', hintKA: 'Press ↑ or Space to hop', hintK: 'Arrow keys or WASD to hop · Esc to pause',
     helpR1: ['<b>Scroll wheel</b> up hops forward, down hops back.', '<b>Side button</b> hops forward. <b>Hold it</b> to pause.', '<b>Swipe</b> the screen up, left or right too.'],
@@ -160,14 +160,14 @@ const STR = {
     paused: 'Pausa', resume: 'Continuar', mainMenu: 'Menú principal', newBest: '¡Nuevo récord!', score: 'Puntos', coins: 'Monedas', freeGift: '¡Regalo gratis!', playAgain: 'Jugar otra vez', menu: 'Menú',
     gear: 'Accesorios', egg: 'Huevo sorpresa', eggSub: 'Personaje o accesorio', dailyPrize: 'Premio diario', freePrize: 'Premio gratis', collect: 'Recoger', worlds: 'Mundos',
     settings: 'Ajustes', howTo: 'Cómo jugar', resetBest: 'Borrar récords', done: 'Listo', gotIt: 'Entendido', language: 'Idioma',
-    trainComing: '¡Viene el tren!', dinoComing: '¡Viene un T. rex!', tubeComing: '¡Cuidado con el hueco!', tubersComing: '¡Vienen los tubos de nieve!', metroComing: '¡Viene el metro!', coasterComing: '¡Viene la montaña rusa!', gummyComing: '¡Viene el tren de gomitas!', policeComing: '¡Viene la policía!', subwayComing: '¡Viene el metro!', shuttleComing: '¡Viene el transbordador!', rocketLaunch: '¡Despega un cohete!', plus5: '+5 monedas', bestLine: 'Récord: Clásico {0}  ·  Arcade {1}', speedLine: 'Contrarreloj ({0}): {1}',
+    trainComing: '¡Viene el tren!', dinoComing: '¡Viene un T. rex!', tubeComing: '¡Cuidado con el hueco!', tubersComing: '¡Vienen los tubos de nieve!', metroComing: '¡Viene el metro!', coasterComing: '¡Viene la montaña rusa!', gummyComing: '¡Viene el tren de gomitas!', policeComing: '¡Viene la policía!', patrolComing: '¡Viene la patrulla de esquí!', sheriffComing: '¡Viene el sheriff!', carabinieriComing: '¡Vienen los Carabinieri!', wardenComing: '¡Viene el guardabosques!', laPoliceComing: '¡Viene la Police!', nypdComing: '¡Viene la NYPD!', subwayComing: '¡Viene el metro!', shuttleComing: '¡Viene el transbordador!', rocketLaunch: '¡Despega un cohete!', plus5: '+5 monedas', bestLine: 'Récord: Clásico {0}  ·  Arcade {1}', speedLine: 'Contrarreloj ({0}): {1}',
     secret: 'Premio secreto', selected: 'Elegido', select: 'Elegir', takeOff: 'Quitar', wear: 'Poner', wears: '{0} lo lleva puesto en el juego', youGot: '¡Ganaste {0}!',
     unlocked: '¡{0} desbloqueado!', playingHere: 'Jugando aquí', playHere: 'Jugar aquí', pullPhone: '¡Toca la máquina para jalar la palanca!', pullR1: 'Presiona el botón lateral para jalar la palanca',
     comes: '¡Ahí viene!', openPhone: 'Toca el regalo para abrirlo', openR1: 'Presiona el botón lateral para abrirlo', eggPhone: '¡Toca el huevo dorado para abrirlo!', eggR1: '¡Presiona el botón lateral para abrir el huevo!', secretChar: '¡Un personaje secreto! Ya está elegido para tu próxima partida.',
     newChar: '¡Nuevo personaje! Ya está elegido para tu próxima partida.', newGear: '¡Nuevo accesorio! Tu personaje ya lo lleva puesto.', tomorrow: 'Vuelve mañana por otro premio',
     nice: '¡Genial!', nextGift: 'El próximo regalo, mañana', tapAgain: 'Toca otra vez para borrar', scoresReset: '¡Récords borrados!', testMode: 'MODO PRUEBA',
     toTop: 'Ir arriba', toBottom: 'Ir abajo', music: 'Música', sfx: 'Sonidos', vib: 'Vibración', fancy: 'Gráficos detallados', god: 'Prueba: invencible', pause: 'Pausa', close: 'Cerrar', machine: 'Máquina de premios: jala la palanca',
-    slot_head: 'Cabeza', slot_face: 'Cara', slot_neck: 'Cuello', slot_body: 'Traje', slot_back: 'Espalda', slot_trail: 'Rastro',
+    slot_head: 'Cabeza', slot_face: 'Cara', slot_neck: 'Cuello', slot_body: 'Traje', slot_back: 'Espalda', slot_trail: 'Rastro', slot_feet: 'Pies',
     hintR1A: 'Gira la rueda, desliza hacia arriba o presiona el botón lateral para saltar', hintR1: 'Gira la rueda o desliza hacia arriba para saltar · Desliza a los lados para esquivar',
     hintTA: 'Toca o desliza hacia arriba para saltar', hintT: 'Toca o desliza hacia arriba para saltar · Desliza a los lados para esquivar', hintKA: 'Presiona ↑ o Espacio para saltar', hintK: 'Flechas o WASD para saltar · Esc para pausar',
     helpR1: ['<b>Rueda</b> hacia arriba: saltas adelante; hacia abajo: saltas atrás.', '<b>Botón lateral</b>: saltas adelante. <b>Mantenlo presionado</b> para pausar.', 'También puedes <b>deslizar</b> la pantalla arriba, a la izquierda o a la derecha.'],
@@ -205,7 +205,7 @@ const ES_NAMES = {
   chef: 'Gorro de Chef', gradcap: 'Birrete', santahat: 'Gorro de Santa', halo: 'Aureola', sombrero: 'Sombrero Mexicano', pilgrim: 'Sombrero de Peregrino',
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
-  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', skimountain: 'Montaña de Esquí', london: 'Londres', paris: 'París', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', snowboarder: 'Snowboarder', skier: 'Esquiador', grizzly: 'Oso', salamander: 'Salamandra', minieiffel: 'Mini Torre Eiffel', mime: 'Mimo', doubledecker: 'Autobús de Dos Pisos', phonebox: 'Cabina Roja', royalguard: 'Guardia Real', bearskin: 'Gorro de Guardia Real', tiara: 'Tiara de la Reina', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', skimountain: 'Montaña de Esquí', london: 'Londres', paris: 'París', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', snowboarder: 'Snowboarder', skier: 'Esquiador', grizzly: 'Oso', salamander: 'Salamandra', minieiffel: 'Mini Torre Eiffel', mime: 'Mimo', doubledecker: 'Autobús de Dos Pisos', phonebox: 'Cabina Roja', royalguard: 'Guardia Real', bearskin: 'Gorro de Guardia Real', tiara: 'Tiara de la Reina', beanie: 'Gorro de Invierno', snowboard: 'Tabla de Snowboard', skis: 'Esquís', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
   clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
   nutcracker: 'Cascanueces', gummy: 'Osito de Goma', pinata: 'Piñata', meerkat: 'Suricata', riverboatmouse: 'Ratón Capitán', elf: 'Duende Navideño',
@@ -535,7 +535,8 @@ function SnowboarderBuddy() { // rides a snowboard everywhere; hops (ollies) whe
 }
 function SkierBuddy() { // a skier on two skis, a pole in each hand
   const r = rigged(), g = r.userData.rig, J = 0xe63946;
-  for (const x of [-3, 3]) { box(g, 3, 28, 1, 0x1d5fd8, x, 2, 0.6); box(g, 3, 3, 2, 0x1d5fd8, x, 15.4, 1.6); box(g, 4, 6, 4, 0x1d1d26, x, 0, 3); box(g, 3.4, 3.4, 7, 0x1d1d26, x, 0, 8.5); }
+  const skis = []; for (const x of [-3, 3]) { const sk = new THREE.Group(); sk.position.set(x * Z, 0, 0.6 * Z); g.add(sk); box(sk, 3, 28, 1, 0x1d5fd8, 0, 2, 0); box(sk, 3, 3, 2, 0x1d5fd8, 0, 15.4, 1); sk.userData.side = Math.sign(x); sk.userData.pz = Math.atan2(2.9, 16); skis.push(sk);
+    box(g, 4, 6, 4, 0x1d1d26, x, 0, 3); box(g, 3.4, 3.4, 7, 0x1d1d26, x, 0, 8.5); } r.userData.skis = skis;
   box(g, 11, 9, 10, J, 0, 0, 16.5); box(g, 11.4, 9.4, 1.4, 0xffffff, 0, 0, 18, { ns: 1 });
   for (const k of [-1, 1]) { wing(r, g, 3, 3, 9, J, k * 7, 0, 16); box(g, 3.2, 3.4, 2.4, 0x1d1d26, k * 7, 0, 11.4); const p = box(g, 0.8, 0.8, 20, 0x9aa0a8, k * 7.6, -1, 8); p.rotation.x = 0.25; box(g, 3, 3, 0.6, 0x1d1d26, k * 7.6, -3.4, 0.6, { ns: 1 }); }
   box(g, 8, 8, 8, 0xf2c9a0, 0, 0, 25.5); frontEyes(g, 2, 4.1, 26.5, 0.65);
@@ -2054,6 +2055,15 @@ const GEAR = [
   ['confettitrail', 'Confetti Trail', 'trail', 70, (g, [y, z, w, d, h], r) => { if (!r.userData.preview) return; for (let k = 0; k < 14; k++) { const p = box(g, 1.6, 1.6, 0.4, CANDY[k % CANDY.length], ((k * 37) % 13) - 6, -10 - ((k * 23) % 14), k % 3 ? 0.3 : 6 + (k % 5) * 3, { ns: 1 }); p.rotation.set(k, k * 2, k); } }],
   ['charro', 'Charro Hat', 'head', 60, (g, [x, y, t, w, d]) => charroHat(g, x, y, t, sq(w, d), (gg, ...a) => box(gg, ...a))],
   ['bearskin', 'Royal Guard Hat', 'head', 60, (g, [x, y, t, w, d]) => bearskinHat(g, x, y, t, sq(w, d))],
+  ['beanie', 'Winter Beanie', 'head', 40, (g, [x, y, t, w, d]) => { const s = sq(w, d), c = 0xe63946;            // a knitted winter beanie with a pom-pom
+    box(g, s + 1.2, s + 1.2, 6, c, x, y, t + 2.6); box(g, s + 1.8, s + 1.8, 2.6, 0xf4f4f4, x, y, t + 0.6); for (let k = -2; k <= 2; k++) box(g, 0.8, s + 1.4, 5.6, 0xc42a36, x + k * s / 5, y, t + 2.8, { ns: 1 });
+    const pom = new THREE.Mesh(new THREE.SphereGeometry(2.6 * Z, 10, 8), mat(0xf4f4f4)); pom.position.set(x * Z, y * Z, (t + 7.2) * Z); g.add(pom); }],
+  ['snowboard', 'Snowboard', 'feet', 70, (g, [y, z, w, d]) => { const L = Math.max(26, d * 1.7), W2 = Math.max(10, w * 0.85);         // a snowboard under the feet, with bindings
+    box(g, W2, L, 1.4, 0xff5d7a, 0, y, 0.7); box(g, W2 - 2, L - 4, 0.4, 0xffffff, 0, y, 1.5, { ns: 1 }); for (const e of [-1, 1]) box(g, W2 - 2, 4, 1.4, 0xff5d7a, 0, y + e * (L / 2 + 1.5), 1.6);
+    for (const e of [-1, 1]) box(g, W2 - 3, 3, 2.4, 0x1d1d26, 0, y + e * L * 0.2, 1.9); }],
+  ['skis', 'Skis', 'feet', 70, (g, [y, z, w, d], r) => { const L = Math.max(26, d * 1.9), gap = Math.max(3, w * 0.24), skis = [];     // two skis (they make a pizza wedge when you stop)
+    for (const e of [-1, 1]) { const sk = new THREE.Group(); sk.position.set(e * gap * Z, (y - 2) * Z, 0.6 * Z); g.add(sk); box(sk, 3, L, 1, 0x1d5fd8, 0, 2, 0); box(sk, 3, 3, 2, 0x1d5fd8, 0, L / 2 + 2.6, 1); box(sk, 3.6, 5, 2.6, 0x1d1d26, 0, 0, 1.4); sk.userData.side = e; sk.userData.pz = Math.atan2(gap * 0.95, L / 2 + 2); skis.push(sk); }
+    r.userData.skis = (r.userData.skis || []).concat(skis); }],
   ['tiara', "Queen's Tiara", 'head', 80, (g, [x, y, t, w, d]) => tiaraCrown(g, x, y, t, sq(w, d))],
   ['flowercrown', 'Crown of Flowers', 'head', 35, (g, [x, y, t, w, d]) => { const s = sq(w, d) / 2 + 0.5, P = [0xff5d9e, 0xffffff, 0xffd23f, 0xb388ff, 0xff9f1c];
     for (let i = 0; i < 10; i++) { const a = i / 10 * PI * 2, fx = x + Math.cos(a) * s, fy = y + Math.sin(a) * s;
@@ -2082,7 +2092,7 @@ function buildCharacter(skinId, gearIds, live) {
   const ids = gearIds || Object.values(save.gear).filter(Boolean);
   for (const id of ids) {
     const it = gearById(id); if (!it) continue;
-    const a = { head: A.h, face: A.f, neck: A.n, body: A.b, back: A.k, trail: A.b }[it.slot];
+    const a = { head: A.h, face: A.f, neck: A.n, body: A.b, back: A.k, trail: A.b, feet: A.b }[it.slot];
     if (it.slot === 'head') r.userData.hat.forEach(m => { m.visible = false; });
     it.make(g, a, r);
   }
@@ -3839,7 +3849,7 @@ const THEME = {
   desert: {
     sky: 0xf6cf86, hemi: [0xfff3dc, 0xd9a860, 0.7], sun: [0xfff0c8, 0.82], grass: [0xf3d38f, 0xedc77e, 0xdcb26a, 0xd4a95f], dirt: [0xc98f4f, 0xa8743c],
     road: [0x5d524a, 0x4b423b], rail: [0xbfa27c, 0xa88d6a], sleeper: 0x6a4a30, water: ['#46d0c8', '#30b8b8', '#2098a6'], flowers: [0xff6a9a, 0xffd23f, 0xff9f1c, 0xffffff], bank: 0xe6c27c,
-    police: () => PoliceCar('desert'), startScene: WesternStart, obstacle: k => k === 3 ? SandRock() : Cactus(k), car: () => Car({ taxi: rand() < 0.25 }), truck: () => rand() < 0.4 ? SchoolBus() : OilTanker(), train: () => Train({ freight: true }), floater: Log, tumble: true,
+    police: () => PoliceCar('desert'), policeMsg: 'sheriffComing', startScene: WesternStart, obstacle: k => k === 3 ? SandRock() : Cactus(k), car: () => Car({ taxi: rand() < 0.25 }), truck: () => rand() < 0.4 ? SchoolBus() : OilTanker(), train: () => Train({ freight: true }), floater: Log, tumble: true,
     why: { police: ['WEE-OO!', 'Run down by the sheriff'], truck: ['SPLAT!', 'Flattened by an oil tanker'], swept: ['WHOOSH!', 'The log carried you away'], train: ['CHOO CHOO!', 'Hit by a freight train'] },
   },
   space: {
@@ -5632,7 +5642,7 @@ THEME.paris = {
   sky: 0xa8cce8, hemi: [0xfff8f0, 0x7a8a6a, 0.68], sun: [0xfff2dc, 0.72], grass: [0x8ac46a, 0x82bc62, 0x6aa44c, 0x629a46], dirt: [0x9a8a72, 0x7e6e58],
   road: [0x5a5a62, 0x50505a], rail: [0x7a6a5a, 0x6e604f], sleeper: 0x5a4a3a, water: ['#5a8a9a', '#4e7e8e', '#447482'], flowers: [0xd62828, 0xffffff, 0x1d3a8a, 0xffd23f],
   obstacle: k => k === 3 ? ParLamp() : k === 1 ? PlaneTree() : Tree(k % 3), car: () => { const r = rand(); return r < 0.3 ? deuxChevaux() : r < 0.5 ? ParisTaxi() : r < 0.7 ? Vespa() : r < 0.85 ? VelibBike() : Car(); },
-  truck: () => rand() < 0.55 ? RatpBus() : PosteVan(), train: MetroTrain, floater: BateauMouche, floaterCount: () => 1, /* just one tour boat on each row of the Seine; you can ride them or use the bridges */ roller: () => ParisTaxi(), police: () => PoliceCar('paris'),
+  truck: () => rand() < 0.55 ? RatpBus() : PosteVan(), train: MetroTrain, floater: BateauMouche, floaterCount: () => 1, /* just one tour boat on each row of the Seine; you can ride them or use the bridges */ roller: () => ParisTaxi(), police: () => PoliceCar('paris'), policeMsg: 'laPoliceComing',
   maze: true, course: i => parRow(i).type, courseLen: PAR_LEN, dress: parDress, groundCols: parGround, backRow: L => ground(L, 0x8ac46a, 0x6aa44c), busy: 1.4, extraCars: i => i < 20 ? 0 : i < 90 ? 1 : 2,
   bridges: true, bridgeModel: ParBridgeSeg, bridgeColsFor: i => { const r = PAR_COURSE[i]; return !r || r.type !== 'river' ? [] : r.zone === 'iena' ? [7, 8, 9] : r.zone === 'neuf' ? [7, 8] : [6, 7]; },
   grabber: GiantPigeon, startScene: EiffelStart, trainMsg: 'metroComing', boss: SacreCoeur, bossScale: 1, shot: Boule, shotArc: true, shotKind: 'boule', exitOpen: true,
@@ -5789,7 +5799,7 @@ THEME.skimountain = {
   sky: 0x9fd4f4, hemi: [0xffffff, 0xb8cde0, 0.74], sun: [0xfff8ee, 0.7], grass: [0xf6f9fc, 0xeef4f9, 0xdbe6ef, 0xd2dfea], dirt: [0xc9d8e6, 0xa9bccd],
   road: [0xe6eef6, 0xdde7f0], rail: [0xd0e2f0, 0xc4d8e8], sleeper: 0x5a4a40, water: ['#7fcbe6', '#5fb3d6', '#4a9cc4'], flowers: [0xffffff, 0xeef4fa, 0xffffff, 0xdde8f2], bank: 0xffffff,
   obstacle: k => SkiThing(k), car: () => { const r = rand(); return r < 0.38 ? Skier() : r < 0.7 ? Snowboarder() : r < 0.86 ? Snowmobile() : BearWalk(); },
-  truck: () => rand() < 0.6 ? SnowGroomer() : SnowPlow(), train: TubeTrainSnow, floater: IceChunk, police: () => Snowmobile(true), noRiver: true, // no rivers on the mountain
+  truck: () => rand() < 0.6 ? SnowGroomer() : SnowPlow(), train: TubeTrainSnow, floater: IceChunk, police: () => Snowmobile(true), policeMsg: 'patrolComing', noRiver: true, // no rivers on the mountain
   noLines: true, railStyle: 'tubing', startScene: SkiStart, decor: skiDecor, landmark: skiTower, particles: 'snow', trainMsg: 'tubersComing', camRoll: 30, oneWay: 1, policeRate: 0.4, trainEdge: HALF_U + 340, roadWrap: HALF_U + 340, forest: true,
   why: { car: ['WIPEOUT!', 'A skier ran you over'], skier: ['WIPEOUT!', 'A skier ran you over'], boarder: ['WIPEOUT!', 'A snowboarder ran you over'], snowmobile: ['VROOM!', 'Run over by a snowmobile'], bear: ['ROAR!', 'Flattened by a bear'],
     groomer: ['CRUNCH!', 'Groomed by the piste groomer'], truck: ['SPLAT!', 'Plowed by a snow plow'], train: ['WHEEE!', 'The snow tubers bowled you over'], police: ['WHOOP WHOOP!', 'Run down by the ski patrol'],
@@ -6273,14 +6283,14 @@ THEME.savanna = {
   sky: 0xf3c98a, hemi: [0xfff3dc, 0xb39a5a, 0.68], sun: [0xfff0c8, 0.8], grass: [0xd9c25a, 0xd0b852, 0xb39a40, 0xa8903a], dirt: [0xa0703a, 0x86602f],
   road: [0xb98a52, 0xae8049], rail: [0x9a8060, 0x8a7254], sleeper: 0x5a3a22, water: ['#5aa6b8', '#4a92a4', '#3a7e90'], flowers: [0xc9b04a, 0xe0c860, 0xffffff, 0xd96a2a], bank: 0xb98a52,
   obstacle: k => SavannaThing(k), car: () => { const r = rand(); return r < 0.4 ? OpenSafari() : r < 0.7 ? PopTop() : SafariVan(); }, truck: () => rand() < 0.5 ? OverlandTruck() : Stampede(), train: AfricaTrain, floater: Log,
-  police: () => PoliceCar('savanna'), noLines: true, tufts: true, riverPairs: true, stones: SteppingStone, waterfall: true, lightning: true, grabber: GrabVulture, startScene: WateringHole,
+  police: () => PoliceCar('savanna'), policeMsg: 'wardenComing', noLines: true, tufts: true, riverPairs: true, stones: SteppingStone, waterfall: true, lightning: true, grabber: GrabVulture, startScene: WateringHole,
   why: { police: ['WEE-OO!', 'Run down by the game wardens'], train: ['CHOO CHOO!', 'Hit by the passenger train'], swept: ['WHOOSH!', 'The log carried you over the waterfall'], drown: ['SPLASH!', 'You fell into the river'], eagle: ['GOTCHA!', 'Too slow! A vulture grabbed you'] },
 };
 THEME.venice = {
   sky: 0x9fd0f0, hemi: [0xffffff, 0xc9b8a0, 0.66], sun: [0xfff3dc, 0.74], grass: [0xd9cfbd, 0xd0c6b3, 0xb8ae9a, 0xaea490], dirt: [0x9a8e7a, 0x847a68],
   road: [0x8e8a84, 0x847f79], rail: [0x9aa0a8, 0x8a9098], sleeper: 0x6b7078, water: ['#3aa39a', '#2f8e88', '#257a76'], flowers: [0xd62828, 0xffffff, 0x3ccf6e, 0xf2c230], bank: 0xe8e0d0,
   obstacle: k => VeniceThing(k), car: () => rand() < 0.88 ? Vespa() : Tourists(), truck: () => rand() < 0.25 ? Tourists({ big: true }) : Vespa(), train: VeniceTrain, floater: Gondola,
-  police: () => PoliceCar('venice'), noLines: true, bridges: true, monorail: true, grabber: Gull, startScene: SanMarco,
+  police: () => PoliceCar('venice'), policeMsg: 'carabinieriComing', noLines: true, bridges: true, monorail: true, grabber: Gull, startScene: SanMarco,
   why: { police: ['NEE-NAW!', 'Run down by the Carabinieri'], swept: ['WHOOSH!', 'The gondola carried you away'], drown: ['SPLASH!', 'You fell into the canal'], train: ['WHOOSH!', 'Hit by the high-speed train'], eagle: ['GOTCHA!', 'Too slow! A seagull grabbed you'] },
 };
 THEME.pyramid = {
@@ -6295,7 +6305,7 @@ THEME.pyramid = {
 THEME.nyc = {
   sky: 0x8fc4e8, hemi: [0xffffff, 0x9a9a9a, 0.66], sun: [0xfff6e6, 0.72], grass: [0xc9c6c0, 0xc2bfb9, 0x9a978f, 0x8f8c85], dirt: [0x6b6e74, 0x5a5d63],
   road: [0x3d4048, 0x34373e], rail: [0x5a5f68, 0x4c5058], sleeper: 0x3a3d44, water: ['#4a8a8a', '#3f7a7a', '#356a6a'], flowers: [0xe63946, 0xffd23f, 0xffffff, 0x2b8ff0],
-  police: () => PoliceCar('nyc'), obstacle: k => NycProp('park', rand()), car: L => nycCar(L), truck: L => nycTruck(L), train: SubwayTrain, trainMsg: 'subwayComing', floater: Rowboat,
+  police: () => PoliceCar('nyc'), policeMsg: 'nypdComing', obstacle: k => NycProp('park', rand()), car: L => nycCar(L), truck: L => nycTruck(L), train: SubwayTrain, trainMsg: 'subwayComing', floater: Rowboat,
   roller: () => { const r = rand(); return r < 0.45 ? Carriage() : r < 0.75 ? Pedicab() : Bike(); },
   maze: true, course: i => nycRow(i).type, courseLen: NYC_LEN, dress: nycDress, groundCols: nycGround, backRow: nycBackRow, bridges: true, bridgeModel: BowBridge,
   busy: 1.3, trap: L => nycRow(L.i).ch === 'k' ? PileDriver() : SubwayGrate(), trapKind: L => nycRow(L.i).ch === 'k' ? 'pile' : 'grate', trapChance: 0.38,
@@ -7432,7 +7442,7 @@ function updateWorld(dt) {
         const on = Math.floor((gt - L.warnT) / 180) % 2 === 0;
         L.lightMat.emissive.setHex(on ? 0xff2020 : 0x220000); if (chase) L.lightMat2.emissive.setHex(on ? 0x001040 : 0x2060ff);
         if (near && gt - L.bellT > (chase ? 640 : 360)) { L.bellT = gt; sfx(chase ? 'siren' : W.trainMsg ? 'chime' : WID === 'space' ? 'beep' : 'bell'); }
-        if (state === 'play' && (L.i === P.lane || L.i === P.lane + 1 || (P.hop && L.i === P.hop.tl))) banner = t(chase ? 'policeComing' : W.trainMsg || (WID === 'space' ? 'shuttleComing' : 'trainComing'));
+        if (state === 'play' && (L.i === P.lane || L.i === P.lane + 1 || (P.hop && L.i === P.hop.tl))) banner = t(chase ? (W.policeMsg || 'policeComing') : W.trainMsg || (WID === 'space' ? 'shuttleComing' : 'trainComing'));
         if (gt - L.warnT > WARN_MS) {
           L.warn = false; L.active = true; L.train.visible = true;
           const edge = trainEdge();
@@ -7731,6 +7741,7 @@ function batForm(c, still) { // Dracula's vampire bat
 }
 function jellyWave(c) { const tn = c.ud.tent; if (tn) tn.children.forEach(t => { t.rotation.x = Math.sin(c.t * 0.006 + t.userData.p) * 0.3; t.rotation.y = Math.cos(c.t * 0.005 + t.userData.p) * 0.2; }); }
 function gearAnim(ud, t, moving) { // gear that moves: the knight's visor and the melting ice cream
+  if (ud.skis) { ud.skiA = (ud.skiA || 0) + ((moving ? 0 : 1) - (ud.skiA || 0)) * 0.2; for (const sk of ud.skis) sk.rotation.z = sk.userData.side * ud.skiA * sk.userData.pz; } // stopped: the skis make a pizza wedge, tips together
   if (ud.visor) ud.visor.rotation.x += ((moving ? 2.3 : 0) - ud.visor.rotation.x) * 0.15;
   if (ud.drips) for (const d of ud.drips) { const f = 0.3 + ((t * 0.00025 + d.userData.o) % 1) * 1.3; d.scale.z = f; d.position.z = (d.userData.z0 - d.userData.len * f / 2) * Z; }
 }

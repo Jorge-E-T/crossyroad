@@ -242,6 +242,9 @@ window.GAME_CONFIG = {
     charro        : "Charro Hat",
     bearskin      : "Royal Guard Hat",
     tiara         : "Queen's Tiara",
+    beanie        : "Winter Beanie",
+    snowboard     : "Snowboard",
+    skis          : "Skis",
 
     // Worlds
     meadow      : "Meadow",
@@ -478,5 +481,8 @@ window.GAME_CONFIG = {
     charro        : "Sombrero de Charro",
     bearskin      : "Gorro de Guardia Real",
     tiara         : "Tiara de la Reina",
+    beanie        : "Gorro de Invierno",
+    snowboard     : "Tabla de Snowboard",
+    skis          : "Esquís",
   },
 };
