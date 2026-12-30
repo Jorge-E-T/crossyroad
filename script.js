@@ -205,7 +205,7 @@ const ES_NAMES = {
   chef: 'Gorro de Chef', gradcap: 'Birrete', santahat: 'Gorro de Santa', halo: 'Aureola', sombrero: 'Sombrero Mexicano', pilgrim: 'Sombrero de Peregrino',
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
-  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', skimountain: 'Montaña de Esquí', london: 'Londres', paris: 'París', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', snowboarder: 'Snowboarder', skier: 'Esquiador', grizzly: 'Oso', salamander: 'Salamandra', minieiffel: 'Mini Torre Eiffel', mime: 'Mimo', doubledecker: 'Autobús de Dos Pisos', phonebox: 'Cabina Roja', royalguard: 'Guardia Real', bearskin: 'Gorro de Guardia Real', tiara: 'Tiara de la Reina', beanie: 'Gorro de Invierno', snowboard: 'Tabla de Snowboard', skis: 'Esquís', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', skimountain: 'Montaña de Esquí', london: 'Londres', paris: 'París', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', snowboarder: 'J-Mac', skier: 'Esquiador', emu: 'Emú', sabretooth: 'Tigre Dientes de Sable', longrooster: 'Gallo Cuellilargo', platypus: 'Ornitorrinco', friedchicken: 'Pollo Frito', roastturkey: 'Pavo Asado', skates: 'Patines de Hielo', heels: 'Tacones Altos', chucks: 'Chuck Taylor', rainboots: 'Botas de Lluvia', grizzly: 'Oso', salamander: 'Salamandra', minieiffel: 'Mini Torre Eiffel', mime: 'Mimo', doubledecker: 'Autobús de Dos Pisos', phonebox: 'Cabina Roja', royalguard: 'Guardia Real', bearskin: 'Gorro de Guardia Real', tiara: 'Tiara de la Reina', beanie: 'Gorro de Invierno', snowboard: 'Tabla de Snowboard', skis: 'Esquís', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
   clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
   nutcracker: 'Cascanueces', gummy: 'Osito de Goma', pinata: 'Piñata', meerkat: 'Suricata', riverboatmouse: 'Ratón Capitán', elf: 'Duende Navideño',
@@ -471,7 +471,7 @@ function leg(r, x, y, h, c, foot, fw = 3, fd = 4) {
   const g = new THREE.Group(); g.position.set(x * Z, y * Z, h * Z); r.userData.rig.add(g);
   box(g, 2, 2, h, c, 0, 0, -h / 2);
   if (foot) box(g, fw, fd, 1, foot, 0, fd / 2 - 1.2, -h + 0.5);
-  r.userData.legs.push(g); return g;
+  g.userData.h = h; r.userData.legs.push(g); return g;
 }
 function legs4(r, c, h, x, yf, yb, hoof) { for (const [lx, ly] of [[-x, yf], [x, yf], [-x, yb], [x, yb]]) leg(r, lx, ly, h, c, hoof || c, 2.6, 2.6); }
 function sideEyes(g, hw, y, z, s = 1) {
@@ -525,8 +525,9 @@ function Pig() {
 }
 function SnowboarderBuddy() { // rides a snowboard everywhere; hops (ollies) when standing still
   const r = rigged(), g = r.userData.rig, J = 0x2ec4b6, P = 0x3a3a44;
-  box(g, 12, 26, 1.6, 0xff5d7a, 0, 0, 0.8); box(g, 10, 22, 0.4, 0xffffff, 0, 0, 1.8, { ns: 1 }); for (const y of [-11, 11]) box(g, 10, 4, 1.6, 0xff5d7a, 0, y + Math.sign(y) * 2, 1.6);
-  for (const y of [-5, 5]) { box(g, 4.4, 4.4, 2, 0x1d1d26, 0, y, 3); box(g, 3.8, 3.8, 8, P, 0, y * 0.8, 7.5); }
+  const bd = new THREE.Group(); bd.rotation.z = PI / 2; g.add(bd); box(bd, 12, 26, 1.6, 0xff5d7a, 0, 0, 0.8); box(bd, 10, 22, 0.4, 0xffffff, 0, 0, 1.8, { ns: 1 }); for (const y of [-11, 11]) box(bd, 10, 4, 1.6, 0xff5d7a, 0, y + Math.sign(y) * 2, 1.6);
+  r.userData.board = { g: bd, y: 0, side: 8, len: 34 };
+  for (const y of [-5, 5]) { box(bd, 4.4, 4.4, 2, 0x1d1d26, 0, y, 3); box(bd, 3.8, 3.8, 8, P, 0, y * 0.8, 7.5); } /* boots on the board: his stance turns with it */
   box(g, 11, 10, 11, J, 0, 0, 16); box(g, 11.4, 10.4, 1.4, 0x1d1d26, 0, 0, 11, { ns: 1 });
   for (const k of [-1, 1]) { wing(r, g, 3, 3, 9, J, k * 7, 0, 16); box(g, 3, 3.4, 2.4, 0x1d1d26, k * 7, 0, 11); }
   box(g, 9, 8, 8, 0xf2c9a0, 0, 0, 26); frontEyes(g, 2, 4.1, 27, 0.65);
@@ -585,6 +586,78 @@ function Mime() { // a French mime: white face, beret, striped shirt, white glov
   hatBox(r, 11, 10, 2.6, K, 0.8, -0.4, 29.6); hatBox(r, 1, 1, 2, K, 0.8, -0.4, 31.8);                                                   // the beret
   return A(r, [0, 0, 28.5, 9, 8], [4.1, 25.6, 9], [0, 19, 12, 9], [0, 13, 12, 9, 12], [-4.5, 13, 12]);
 }
+function Emu() { // a tall shaggy emu: long legs, fluffy brown body, a long blue-grey neck
+  const r = rigged(), g = r.userData.rig, B = 0x7a5a3a, B2 = 0x5a4028, N = 0x6a8aa8;
+  leg(r, -3, 0, 16, 0x8a8a7a, 0x6a6a5a, 3.4, 5.4); leg(r, 3, 0, 16, 0x8a8a7a, 0x6a6a5a, 3.4, 5.4);
+  box(g, 14, 18, 11, B, 0, -1, 21.5); for (const [x, y, z] of [[-6, -6, 17], [6, -3, 18], [-5, 4, 25], [5, -8, 25], [0, -10, 20], [-6, 0, 21], [6, 5, 21]]) box(g, 4, 5, 4, B2, x, y, z, { ns: 1 }); // shaggy feathers
+  const nk = new THREE.Group(); nk.position.set(0, 7 * Z, 25 * Z); g.add(nk); r.userData.neck = nk;
+  box(nk, 4.6, 4.6, 7, B, 0, 0, 3); box(nk, 3.8, 3.8, 8, N, 0, 1.4, 10); box(nk, 3.4, 3.4, 6, N, 0, 2.4, 17);
+  box(nk, 6, 7, 5, B2, 0, 4.4, 22.4); box(nk, 3, 4, 2, 0x3a3a3a, 0, 9, 21.6); sideEyes(nk, 6, 5.6, 23.4);
+  return A(r, [0, 11.4, 50, 6, 7], [16, 48.4, 6], [8.4, 34, 5, 5], [-1, 21.5, 14, 18, 11], [-9.6, 23, 14]);
+}
+function Sabretooth() { // a sabre-toothed cat: tawny coat, two great curved fangs, a stubby tail
+  const r = rigged(), g = r.userData.rig, T = 0xc89a5a, T2 = 0xa87a44, W = 0xfff3e0;
+  legs4(r, T, 6, 5, 6, -6, T2);
+  box(g, 15, 22, 12, T, 0, -1, 12); for (const [x, y] of [[-7.6, -4], [7.6, 2], [-7.6, 6], [7.6, -8]]) box(g, 0.6, 3, 5, T2, x, y, 13, { ns: 1 }); // faint spots
+  box(g, 13, 11, 10, T, 0, 13, 17); box(g, 8, 4, 4, W, 0, 19, 13.6); box(g, 2.6, 1, 1.6, 0x3a2a1a, 0, 20.6, 15.6, { ns: 1 });
+  for (const s of [-1, 1]) { const f = box(g, 1.6, 1.6, 8, 0xfffaf0, s * 2.2, 20, 9.4); f.rotation.x = -0.18; box(g, 3, 2, 3, T, s * 4.4, 11, 23.4); box(g, 1.6, 0.4, 1.6, T2, s * 4.4, 12.1, 23.4, { ns: 1 }); }
+  frontEyes(g, 3, 18.6, 19.4, 0.8); box(g, 9, 0.6, 1, 0x3a2a1a, 0, 18.7, 21.8, { ns: 1 });
+  box(g, 3, 3, 4, T2, 0, -13, 16);
+  return A(r, [0, 13, 22, 13, 11], [18.6, 19.4, 13], [13, 13, 13.4, 11.4], [-1, 12, 15, 22, 12], [-2, 17, 13, 1]);
+}
+function LongRooster() { // a rooster with a normal neck that stretches very, very long when it crows
+  const r = rigged(), g = r.userData.rig, W = 0xf4efe4, O = 0xd96a1a, R = 0xd62828;
+  leg(r, -3, 0, 7, 0xf2b70a, 0xf2b70a, 3.4, 4.4); leg(r, 3, 0, 7, 0xf2b70a, 0xf2b70a, 3.4, 4.4);
+  box(g, 13, 15, 11, W, 0, -1, 12.5); wing(r, g, 2, 9, 7, 0xe8dfcc, -7.6, -1, 13); wing(r, g, 2, 9, 7, 0xe8dfcc, 7.6, -1, 13);
+  for (let k = 0; k < 4; k++) { const t = box(g, 2, 3, 12 - k * 2, k % 2 ? 0x1d3a2a : 0x1d1d26, (k - 1.5) * 2.4, -10 - k * 0.6, 20 + k); t.rotation.x = -0.5 - k * 0.12; } /* the tail feathers */
+  const nk = new THREE.Group(); nk.position.set(0, 4.5 * Z, 16.5 * Z); g.add(nk); r.userData.neck = nk;            /* the neck: only this part stretches */
+  box(nk, 5, 5, 7.5, O, 0, 0, 3.75); for (const z of [1.5, 4, 6.5]) box(nk, 5.3, 5.3, 1, 0xe8822a, 0, 0, z, { ns: 1 });
+  const hd = new THREE.Group(); g.add(hd); r.userData.headG = hd;                                                   /* the whole head rides on top of the neck */
+  box(hd, 7, 8, 7, W, 0, 5, 27.5); box(hd, 3.4, 3, 2.4, 0xf2b70a, 0, 10, 27.4); box(hd, 2, 2.4, 3.6, R, 0, 8.4, 24.4); /* head, beak, wattle */
+  for (const [w, d, h, y, z] of [[2.2, 7, 4, 5, 32.6], [2.2, 3, 3, 8, 31.8]]) r.userData.hat.push(box(hd, w, d, h, R, 0, y, z)); /* the comb */
+  sideEyes(hd, 7, 6.6, 28.6);
+  return A(r, [0, 5, 31, 7, 8], [9, 28.6, 7], [4.5, 21, 5.4, 5.4], [-1, 12.5, 13, 15, 11], [-8.6, 13, 13]);
+}
+function Platypus() { // a platypus: a duck's bill, a beaver's tail, webbed feet
+  const r = rigged(), g = r.userData.rig, B = 0x7a5232, B2 = 0x5e3e24, Bl = 0x3a3e48;
+  for (const [x, y] of [[-5, 5], [5, 5], [-5, -5], [5, -5]]) leg(r, x, y, 2.6, B2, Bl, 4.4, 4.6);
+  box(g, 13, 20, 7, B, 0, 0, 6); box(g, 11, 6, 6, B, 0, 11, 7); box(g, 9, 9, 2.4, Bl, 0, 17, 6); box(g, 10, 1, 1.6, 0x2a2e36, 0, 12.6, 6.6, { ns: 1 });
+  sideEyes(g, 11, 12, 8.8, 0.8);
+  const tl = new THREE.Group(); tl.position.set(0, -10 * Z, 5 * Z); g.add(tl); box(tl, 11, 11, 2.4, B2, 0, -5, 0); for (let y = -9; y < 0; y += 2.5) box(tl, 11.4, 0.4, 2.6, 0x4a3018, 0, y, 0, { ns: 1 }); r.userData.tail = tl;
+  return A(r, [0, 11, 10, 11, 6], [14.2, 8.4, 11], [8, 8, 11.4, 6.4], [0, 6, 13, 20, 7], [0, 9.6, 13, 1]);
+}
+function FriedChicken() { // a ready-to-eat fried chicken: golden and crunchy, on two drumstick legs
+  const r = rigged(), g = r.userData.rig, Gd = 0xc8861e, Gd2 = 0xa86410, Gd3 = 0xe0a03a;
+  for (const x of [-4, 4]) { const lg = leg(r, x, 0, 7, Gd2, 0xf4ecdc, 3.4, 3.4); box(lg, 4.6, 4.6, 5, Gd, 0, 0, -3); }
+  box(g, 16, 17, 12, Gd, 0, 0, 13); box(g, 13, 13, 4, Gd3, 0, 0, 20.6);
+  for (let k = 0; k < 26; k++) { const a = k * 2.4, z = 8 + (k * 7 % 14), sx = Math.cos(a), sy = Math.sin(a); box(g, 2.4, 2.4, 2, k % 3 ? Gd2 : Gd3, sx * 8.2, sy * 8.7, z, { ns: 1 }); } // the crispy, crunchy coating
+  for (const s of [-1, 1]) { wing(r, g, 3, 8, 6, Gd2, s * 9.4, 0, 14); }
+  frontEyes(g, 2.6, 8.6, 16.6, 0.8); box(g, 3, 0.4, 0.8, 0x5a3008, 0, 8.6, 13.4, { ns: 1 });
+  return A(r, [0, 0, 22.6, 13, 13], [8.6, 16.6, 12], [0, 19, 13, 13], [0, 13, 16, 17, 12], [-8.6, 14, 16]);
+}
+function RoastTurkey() { // a cooked turkey: golden and glistening, no head, strutting on its drumsticks and swinging its wings like arms
+  const r = rigged(), g = r.userData.rig, Br = 0xb8661e, Br2 = 0x9a4e14, sh = { m: { shininess: 80, specular: 0x664422 } };
+  for (const x of [-4.5, 4.5]) { const lg = leg(r, x, 0, 11, 0xf4ecdc, 0xffffff, 4, 4); box(lg, 5, 5.4, 5, Br, 0, 0, -2, sh); box(lg, 4.4, 4.4, 1.4, 0xffffff, 0, 0, -10, { ns: 1 }); } /* drumstick legs: meaty tops, bare bones, paper frills at the feet */
+  box(g, 17, 19, 11, Br, 0, 0, 16, sh); box(g, 13, 15, 3, 0xc87a2a, 0, 0, 22.6, sh); box(g, 11, 3, 7, Br2, 0, -10.2, 17, sh);
+  box(g, 8, 3, 5, Br2, 0, 9.8, 19.5, sh); box(g, 4, 0.5, 2.6, 0x4a1e04, 0, 11.4, 20, { ns: 1 });                       /* where the head used to be */
+  for (const s of [-1, 1]) wing(r, g, 3, 7, 10, Br2, s * 10, 1, 16.5);                                                 /* wings, swung like arms */
+  return A(r, [0, 0, 24.1, 13, 15], [9.8, 19, 12], [6, 22, 10, 8], [0, 16, 17, 19, 11], [-9.7, 17, 17]);
+}
+function wearShoes(r, g, a, make) { // put a pair of shoes on: on the feet of every leg, or under the body if there are no legs
+  const legs = r.userData.legs || [], sc = clamp(a[2] / 13, 0.75, 1.25);
+  if (legs.length) for (const lg of legs) { const h = lg.userData.h || 6, sh = new THREE.Group(); sh.position.set(0, 0.6 * Z, (-h + 0.2) * Z); sh.scale.setScalar(sc * (legs.length > 2 ? 0.8 : 1)); lg.add(sh); make(sh); }
+  else for (const e of [-1, 1]) { const sh = new THREE.Group(); sh.position.set(e * a[2] * 0.24 * Z, a[0] * Z, 0.2 * Z); sh.scale.setScalar(sc); g.add(sh); make(sh); }
+}
+const SHOES = {
+  skates: sh => { box(sh, 4.4, 6.4, 5, 0xf4f4f4, 0, 0, 2.8); box(sh, 4.6, 2, 5.2, 0xf4f4f4, 0, -2.4, 3.4); for (let z = 2; z <= 5; z += 1.5) box(sh, 2.6, 0.4, 0.5, 0x8a8a8a, 0, 3.3, z, { ns: 1 });
+    box(sh, 0.8, 7.4, 0.6, 0x9aa0a8, 0, 0.2, 0.2, { m: { shininess: 120, specular: 0xffffff } }); for (const y of [-2.4, 2.4]) box(sh, 0.8, 0.8, 1, 0x9aa0a8, 0, y, 0.7, { ns: 1 }); },      // white ice skates with steel blades
+  heels: sh => { box(sh, 4, 3.8, 2.2, 0xd62828, 0, 1.6, 1.4); box(sh, 4, 6.4, 0.8, 0xa81c1c, 0, 0, 0.8); box(sh, 1.1, 1.1, 3.6, 0xa81c1c, 0, -2.6, 0.2); box(sh, 4.2, 1, 1, 0xd62828, 0, -1.6, 2.6, { ns: 1 }); }, // red high heels
+  chucks: sh => { box(sh, 4.4, 6.6, 1.4, 0xf4f4f4, 0, 0, 0.7); box(sh, 4.2, 6.2, 4.6, 0x1d1d26, 0, -0.2, 3.4); box(sh, 4.3, 2.2, 2.2, 0xf4f4f4, 0, 2.6, 1.8); // black canvas high-tops with white toe caps
+    for (let z = 2.6; z <= 5.2; z += 1.3) box(sh, 2.4, 0.4, 0.5, 0xf4f4f4, 0, 1, z, { ns: 1 });
+    for (const e of [-1, 1]) { const d = new THREE.Mesh(new THREE.CylinderGeometry(1.4 * Z, 1.4 * Z, 0.3 * Z, 12), mat(0xf4f4f4)); d.rotation.z = PI / 2; d.position.set(e * 2.2 * Z, -1.4 * Z, 3.8 * Z); sh.add(d); // the star patch on the side
+      for (const rz of [0, 1.26, 2.51]) { const st = box(sh, 0.3, 2, 0.5, 0x1d3a8a, e * 2.4, -1.4, 3.8, { ns: 1 }); st.rotation.x = rz; } } },
+  rainboots: sh => { box(sh, 4.6, 6.6, 1.2, 0x3a3a3a, 0, 0, 0.6); box(sh, 4.4, 6.2, 7.6, 0xffd23f, 0, -0.2, 4.6); box(sh, 4.6, 2.6, 2.4, 0xffd23f, 0, 2.4, 1.8); box(sh, 4.8, 4.6, 1, 0xe0b020, 0, -0.6, 8.2, { ns: 1 }); }, // yellow rain boots
+};
 function GiftBox() {
   const r = rigged(), g = r.userData.rig;
   leg(r, -3.5, 0, 4, 0x8b5a2b, 0x6d4421, 3, 3.5); leg(r, 3.5, 0, 4, 0x8b5a2b, 0x6d4421, 3, 3.5);
@@ -1924,7 +1997,8 @@ const SKINS = [
   ['frog', 'Frog', 40, Frog, 0x5cc45a], ['snail', 'Snail', 60, Snail, 0xd9822b], ['kangaroo', 'Kangaroo', 80, Kangaroo, 0xc48a52],
   ['crab', 'Crab', 60, Crab, 0xe85a35], ['monkey', 'Monkey', 60, Monkey, 0x7a4a2a], ['squirrel', 'Squirrel', 50, Squirrel, 0xd2691e],
   ['santa', 'Santa', 150, Santa, 0xd62828], ['ghost', 'Ghost', 100, Ghost, 0xf4f6ff], ['car', 'Car', 110, CarBuddy, 0x2b8ff0],
-  ['snowman', 'Snowman', 100, Snowman, 0xffffff], ['snowboarder', 'Snowboarder', 100, SnowboarderBuddy, 0x2ec4b6], ['skier', 'Skier', 100, SkierBuddy, 0xe63946], ['grizzly', 'Bear', 90, GrizzlyBear, 0x7a4e2c],
+  ['snowman', 'Snowman', 100, Snowman, 0xffffff], ['emu', 'Emu', 90, Emu, 0x7a5a3a], ['sabretooth', 'Sabretooth Tiger', 130, Sabretooth, 0xc89a5a], ['longrooster', 'Long-Necked Rooster', 90, LongRooster, 0xd96a1a],
+  ['platypus', 'Platypus', 90, Platypus, 0x7a5232], ['friedchicken', 'Ready-to-Eat Chicken', 80, FriedChicken, 0xc8861e], ['roastturkey', 'Cooked Turkey', 80, RoastTurkey, 0xb8661e], ['snowboarder', 'J-Mac', 100, SnowboarderBuddy, 0x2ec4b6], ['skier', 'Skier', 100, SkierBuddy, 0xe63946], ['grizzly', 'Bear', 90, GrizzlyBear, 0x7a4e2c],
   ['salamander', 'Salamander', 80, Salamander, 0x1d1d26], ['minieiffel', 'Mini Eiffel Tower', 120, MiniEiffel, 0x8a6a4a], ['mime', 'Mime', 90, Mime, 0xf6f6f6], ['leprechaun', 'Leprechaun', 120, Leprechaun, 0x2e8b3e], ['turkey', 'Turkey', 70, Turkey, 0x6b4226],
   ['fox', 'Fox', 60, Fox, 0xf07a1e], ['panda', 'Panda', 90, Panda, 0xffffff], ['cat', 'Cat', 50, Cat, 0xb0b0b8],
   ['dog', 'Dog', 50, Dog, 0xe0aa6e], ['owl', 'Owl', 70, Owl, 0x8b5a2b], ['koala', 'Koala', 80, Koala, 0x9aa0a8],
@@ -2058,9 +2132,13 @@ const GEAR = [
   ['beanie', 'Winter Beanie', 'head', 40, (g, [x, y, t, w, d]) => { const s = sq(w, d), c = 0xe63946;            // a knitted winter beanie with a pom-pom
     box(g, s + 1.2, s + 1.2, 6, c, x, y, t + 2.6); box(g, s + 1.8, s + 1.8, 2.6, 0xf4f4f4, x, y, t + 0.6); for (let k = -2; k <= 2; k++) box(g, 0.8, s + 1.4, 5.6, 0xc42a36, x + k * s / 5, y, t + 2.8, { ns: 1 });
     const pom = new THREE.Mesh(new THREE.SphereGeometry(2.6 * Z, 10, 8), mat(0xf4f4f4)); pom.position.set(x * Z, y * Z, (t + 7.2) * Z); g.add(pom); }],
-  ['snowboard', 'Snowboard', 'feet', 70, (g, [y, z, w, d]) => { const L = Math.max(26, d * 1.7), W2 = Math.max(10, w * 0.85);         // a snowboard under the feet, with bindings
-    box(g, W2, L, 1.4, 0xff5d7a, 0, y, 0.7); box(g, W2 - 2, L - 4, 0.4, 0xffffff, 0, y, 1.5, { ns: 1 }); for (const e of [-1, 1]) box(g, W2 - 2, 4, 1.4, 0xff5d7a, 0, y + e * (L / 2 + 1.5), 1.6);
-    for (const e of [-1, 1]) box(g, W2 - 3, 3, 2.4, 0x1d1d26, 0, y + e * L * 0.2, 1.9); }],
+  ['snowboard', 'Snowboard', 'feet', 70, (g, [y, z, w, d], r) => { const L = Math.max(26, d * 1.7), W2 = Math.max(10, w * 0.85), bd = new THREE.Group(); bd.position.set(0, y * Z, 0); bd.rotation.z = PI / 2; g.add(bd); // on the snow under your feet: sideways when you stop, pointing ahead when you go
+    box(bd, W2, L, 1.4, 0xff5d7a, 0, 0, 0.7); box(bd, W2 - 2, L - 4, 0.4, 0xffffff, 0, 0, 1.5, { ns: 1 }); for (const e of [-1, 1]) box(bd, W2 - 2, 4, 1.4, 0xff5d7a, 0, e * (L / 2 + 1.5), 1.6);
+    for (const e of [-1, 1]) box(bd, W2 - 3, 3, 2.4, 0x1d1d26, 0, e * L * 0.2, 1.9); r.userData.board = { g: bd, y, side: w / 2 + 2, len: L + 8 }; }],
+  ['skates', 'Ice Skates', 'feet', 60, (g, a, r) => wearShoes(r, g, a, SHOES.skates)],
+  ['heels', 'High Heels', 'feet', 60, (g, a, r) => wearShoes(r, g, a, SHOES.heels)],
+  ['chucks', 'Chuck Taylors', 'feet', 60, (g, a, r) => wearShoes(r, g, a, SHOES.chucks)],
+  ['rainboots', 'Rain Boots', 'feet', 50, (g, a, r) => wearShoes(r, g, a, SHOES.rainboots)],
   ['skis', 'Skis', 'feet', 70, (g, [y, z, w, d], r) => { const L = Math.max(26, d * 1.9), gap = Math.max(3, w * 0.24), skis = [];     // two skis (they make a pizza wedge when you stop)
     for (const e of [-1, 1]) { const sk = new THREE.Group(); sk.position.set(e * gap * Z, (y - 2) * Z, 0.6 * Z); g.add(sk); box(sk, 3, L, 1, 0x1d5fd8, 0, 2, 0); box(sk, 3, 3, 2, 0x1d5fd8, 0, L / 2 + 2.6, 1); box(sk, 3.6, 5, 2.6, 0x1d1d26, 0, 0, 1.4); sk.userData.side = e; sk.userData.pz = Math.atan2(gap * 0.95, L / 2 + 2); skis.push(sk); }
     r.userData.skis = (r.userData.skis || []).concat(skis); }],
@@ -2094,7 +2172,7 @@ function buildCharacter(skinId, gearIds, live) {
     const it = gearById(id); if (!it) continue;
     const a = { head: A.h, face: A.f, neck: A.n, body: A.b, back: A.k, trail: A.b, feet: A.b }[it.slot];
     if (it.slot === 'head') r.userData.hat.forEach(m => { m.visible = false; });
-    it.make(g, a, r);
+    it.make((it.slot === 'head' || it.slot === 'face') && r.userData.headG || g, a, r); // a head that moves (the rooster's) takes its hats and glasses with it
   }
   snapPose(r);
   return r;
@@ -6750,7 +6828,7 @@ const MOVE = {
   cow: 'stomp', bull: 'stomp', dino: 'stomp', polarbear: 'stomp', yeti: 'stomp', elephant: 'stomp',
   bunny: 'bounce', frog: 'bounce', kangaroo: 'bounce', flea: 'bounce',
   santa: 'walk', frankenstein: 'walk', leprechaun: 'walk', clown: 'walk', gingerbread: 'walk', captain: 'walk', elf: 'walk', koala: 'walk',
-  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', snowboarder: 'roll', skier: 'roll', grizzly: 'gallop', salamander: 'scurry', minieiffel: 'bounce', mime: 'walk', doubledecker: 'roll', phonebox: 'hobble', royalguard: 'march', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', junior: 'walk', bubi: 'walk', snail: 'crawl', turtle: 'plod',
+  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', snowboarder: 'walk', emu: 'sprint', sabretooth: 'gallop', longrooster: 'hop', platypus: 'scurry', friedchicken: 'hop', roastturkey: 'walk', skier: 'roll', grizzly: 'gallop', salamander: 'scurry', minieiffel: 'bounce', mime: 'walk', doubledecker: 'roll', phonebox: 'hobble', royalguard: 'march', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', junior: 'walk', bubi: 'walk', snail: 'crawl', turtle: 'plod',
   fox: 'pounce', cat: 'pounce', tiger: 'pounce',
   capybara: 'scurry', beaver: 'scurry', monkey: 'scurry', squirrel: 'scurry', meerkat: 'scurry', chipmunk: 'scurry', crab: 'scuttle',
   alligator: 'slither', axolotl: 'slither', fish: 'flop', whale: 'flop',
@@ -6833,11 +6911,23 @@ function gooseCoin(lane, col) {
 function trailNote(i) { const g = new THREE.Group(), c = [0x9b5de5, 0x2b8ff0, 0xff5d9e, 0x1d1d26][i % 4]; box(g, 2.6, 1.2, 2, c, 0, 0, 0, { ns: 1 }); box(g, 0.6, 0.6, 5, c, 1.1, 0, 2.6, { ns: 1 }); if (i % 2) box(g, 2, 0.6, 0.6, c, 2, 0, 4.8, { ns: 1 }); return g; }
 function trailHeart() { const g = new THREE.Group(), m = { ns: 1, m: { emissive: 0x6a1020 } }; for (const k of [-1, 1]) box(g, 2.2, 1, 2.2, 0xff3d6e, k * 1, 0, 1, m); const b = box(g, 2.6, 1, 2.6, 0xff3d6e, 0, 0, -0.4, m); b.rotation.y = PI / 4; return g; }
 function trailStar() { const g = new THREE.Group(), m = { ns: 1, m: { emissive: 0xaa8800 } }; box(g, 11, 1, 2, 0xffe066, 0, 0, 0, m); box(g, 2, 1, 11, 0xffe066, 0, 0, 0, m); const d = box(g, 4.4, 1.2, 4.4, 0xffffff, 0, 0, 0, { ns: 1, m: { emissive: 0xffffff } }); d.rotation.y = PI / 4; return g; }
+function feetFx() { // footwear makes itself heard (and seen) as you hop
+  const f = save.gear.feet; if (!f) return; const v = { heels: 'clack', chucks: 'sneaker', rainboots: 'splash', skates: 'swish', skis: 'swish', snowboard: 'whoosh' }[f]; if (v) voice(v);
+  if (save.fancy) { const col = { rainboots: 0x8ad0f0, skates: 0xeaf6ff, skis: 0xffffff, snowboard: 0xffffff }[f]; if (col) for (let i = 0; i < 6; i++) particle(P.x, P.y, P.z + 1, col, 0.16, 0.14, 500, 0.8); }
+}
 function trailFx(kind, x0, y0, x1, y1, z) { // the trails you can wear: footprints, a rainbow, bubbles or confetti
   const flat = (w, len, col, x, y, rz, op = 0.55) => { const m = new THREE.Mesh(geo(w, 1, 0.3), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: op, depthWrite: false })); m.scale.y = len; m.position.set(x, y, z + 0.4 * Z); m.rotation.z = rz; scene.add(m); SLIME.push({ m, t: 0 }); };
   const rz = -Math.atan2(x1 - x0, y1 - y0), px = Math.cos(rz), py = Math.sin(rz);
   if (kind === 'footprints') { const col = { winter: 0xb8c8d8, desert: 0xa8783c, savanna: 0xa8783c, pyramid: 0xa8783c, space: 0x55556a, nyc: 0x4a4a52, cannery: 0x4a4a52, workshop: 0x6a4a3a, venice: 0x4a5a6a, mansion: 0x3a2a3a }[WID] || 0x5a3a20;
-    for (const [f, s] of [[0.15, -1], [0.55, 1]]) { const fx = x0 + (x1 - x0) * f + px * s * 3 * Z, fy = y0 + (y1 - y0) * f + py * s * 3 * Z; flat(4, 5, col, fx, fy, rz, 0.75); flat(4.6, 2, col, fx - Math.sin(rz) * -4 * Z, fy + Math.cos(rz) * 4 * Z, rz, 0.75); } } // a print with its toes
+    const feet = save.gear.feet, len = Math.hypot(x1 - x0, y1 - y0) / Z + 6, mx = (x0 + x1) / 2, my = (y0 + y1) / 2;            // the trail fits what's on your feet
+    if (feet === 'skis') for (const s of [-1, 1]) flat(1.4, len, col, mx + px * s * 3.4 * Z, my + py * s * 3.4 * Z, rz, 0.6);      // two parallel ski tracks
+    else if (feet === 'snowboard') flat(9, len, col, mx, my, rz, 0.45);                                                              // one wide board track
+    else if (feet === 'skates') { flat(0.8, len, col, mx + px * 2.4 * Z, my + py * 2.4 * Z, rz, 0.7); flat(0.8, len, col, mx - px * 2.4 * Z, my - py * 2.4 * Z, rz, 0.7); } // thin blade lines
+    else for (const [f, s] of [[0.15, -1], [0.55, 1]]) { const fx = x0 + (x1 - x0) * f + px * s * 3 * Z, fy = y0 + (y1 - y0) * f + py * s * 3 * Z, fw = Math.sin(rz) * -1, fh = Math.cos(rz);
+      if (feet === 'heels') { flat(3.6, 3, col, fx - fw * 2 * Z, fy + fh * 2 * Z, rz, 0.75); flat(1.4, 1.4, col, fx + fw * 2.6 * Z, fy - fh * 2.6 * Z, rz, 0.75); }        // a pointed toe and a tiny heel dot
+      else if (feet === 'chucks') { flat(4.4, 6.6, col, fx, fy, rz, 0.7); for (let k = -2; k <= 2; k++) flat(4.2, 0.5, 0xffffff, fx - fw * k * 1.2 * Z, fy + fh * k * 1.2 * Z, rz, 0.35); } // sneaker tread
+      else if (feet === 'rainboots') { flat(5.2, 7.4, col, fx, fy, rz, 0.8); flat(5.6, 1, 0x8ad0f0, fx - fw * 4.4 * Z, fy + fh * 4.4 * Z, rz, 0.6); }                       // big wet boot prints
+      else { flat(4, 5, col, fx, fy, rz, 0.75); flat(4.6, 2, col, fx - Math.sin(rz) * -4 * Z, fy + Math.cos(rz) * 4 * Z, rz, 0.75); } } } // a print with its toes
   else if (kind === 'rainbowtrail') { const len = Math.hypot(x1 - x0, y1 - y0) / Z + 10; RAINBOW.forEach((c, i) => { const o = (i - 2.5) * 1.7 * Z; flat(1.7, len, c, (x0 + x1) / 2 + px * o, (y0 + y1) / 2 + py * o, rz, 0.7); }); }
   else if (kind === 'bubbletrail') for (let k = 0; k < 3; k++) { const b = new THREE.Mesh(BUBGEO, BUBMAT); b.scale.setScalar((1.4 + Math.random() * 1.6) * Z); b.position.set(x0 + (Math.random() - 0.5) * 12 * Z, y0 + (Math.random() - 0.5) * 8 * Z, z + (6 + Math.random() * 10) * Z); scene.add(b); FXS.push({ m: b, t: 0, life: 1400 + Math.random() * 800, vz: 0.012 + Math.random() * 0.01, vx: (Math.random() - 0.5) * 0.01 }); }
   else if (kind === 'notetrail' || kind === 'hearttrail' || kind === 'startrail') for (let k = 0; k < (kind === 'startrail' ? 3 : 2); k++) { const m = kind === 'notetrail' ? trailNote(k) : kind === 'hearttrail' ? trailHeart() : trailStar(); if (kind !== 'startrail') m.scale.setScalar(2.2); m.position.set(x0 + (Math.random() - 0.5) * 14 * Z, y0 + (Math.random() - 0.5) * 8 * Z, z + (10 + Math.random() * 12) * Z); scene.add(m); FXS.push({ m, t: 0, life: 1100 + Math.random() * 500, vz: 0.02, vx: (Math.random() - 0.5) * 0.02, grow: kind === 'startrail' }); }
@@ -6913,7 +7003,7 @@ function tryMove(dir) {
   P.pad = null;
   if (dir === 'up') { maxLane = Math.max(maxLane, tl); ensureLanes(); }
   if (MPG) mpSend({ l: tl, x: Math.round(tx), d: dir });
-  sfx('hop'); vib(6);
+  sfx('hop'); vib(6); feetFx();
   if (TUT) tutMove(dir);
   if (save.fancy) for (let i = 0; i < 3; i++) particle(P.x, P.y, P.z + 2, 0xe9edf2, 0.12, 0.08, 380, 0.6);
 }
@@ -7559,6 +7649,14 @@ function voice(n) {
     chirp: () => { T(2200, 0.05); T(2600, 0.05, { when: 0.07 }); },
     zap: () => T(1400, 0.15, { type: 'square', to: 300 }),
     ding: () => T(1600, 0.35, { type: 'triangle' }),
+    boom: () => { for (let i = 0; i < 3; i++) T(70, 0.18, { type: 'sine', to: 55, v: 0.12, when: i * 0.22 }); },
+    crow: () => { T(520, 0.12, { type: 'square', to: 700 }); T(700, 0.12, { type: 'square', to: 760, when: 0.14 }); T(760, 0.12, { type: 'square', to: 820, when: 0.28 }); T(820, 0.4, { type: 'square', to: 560, when: 0.42 }); },
+    slap: () => { T(160, 0.05, { type: 'square', v: 0.1 }); T(90, 0.08, { type: 'triangle', when: 0.04 }); },
+    sizzle: () => { for (let i = 0; i < 14; i++) T(2000 + Math.random() * 3000, 0.02, { type: 'square', v: 0.02, when: i * 0.05 }); },
+    clack: () => { T(2600, 0.025, { type: 'square', v: 0.05 }); T(2400, 0.025, { type: 'square', v: 0.05, when: 0.11 }); },
+    sneaker: () => T(1800, 0.06, { type: 'triangle', to: 2400, v: 0.04 }),
+    splash: () => { for (let i = 0; i < 6; i++) T(900 + Math.random() * 900, 0.04, { type: 'sine', v: 0.04, when: i * 0.03 }); },
+    swish: () => T(1400, 0.18, { type: 'sawtooth', to: 600, v: 0.025 }),
     whoosh: () => T(500, 0.35, { type: 'sawtooth', to: 140, v: 0.05 }),
     twinkle: () => { for (let i = 0; i < 7; i++) T(1700 + (i % 3) * 450, 0.08, { type: 'triangle', v: 0.05, when: i * 0.07 }); },
     dingding: () => { T(1500, 0.18, { type: 'triangle' }); T(1500, 0.3, { type: 'triangle', when: 0.22 }); },
@@ -7694,6 +7792,12 @@ const TRAITS = {
   wizard: TR(c => { ACT.spin(c); if (Math.random() < 0.5) puff(c, 0, 0, 30, Math.random() < 0.5 ? 0xb08bff : 0xffd23f, 1, 0.2, 0.2, 700, 0.6); }, { sym: ['★', '#b08bff'] }), // casts a spell
   gingerbread: TR(c => { ACT.hop(c, 5); if (Math.random() < 0.25) puff(c, 0, 0, 10, 0xc98a4a, 1, 0.12, 0.1, 500, 0.5); }),   // "can't catch me!" — leaves crumbs
   balloondog: TR(c => { c.rig.position.z = Math.sin(c.k * PI * 2) * 4 * Z; ACT.wiggle(c); }, { say: 'squeak' }),           // bobs and squeaks
+  emu: TR(c => { const nk = c.ud.neck; if (nk) nk.rotation.x = Math.sin(c.k * PI * 6) * 0.35 * Math.sin(c.k * PI); ACT.squat(c, 0.08); }, { say: 'boom', sym: ['BOOM BOOM!', '#7a5a3a'], dur: 1500 }), // the emu's deep drumming call
+  sabretooth: TR(c => ACT.rear(c, 0.55), { say: 'roar', sym: ['RAWR!', '#c89a5a'], dur: 1300 }),
+  longrooster: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), nk = c.ud.neck, hd = c.ud.headG; if (nk && hd) { nk.scale.z = 1 + 4.2 * s; hd.position.z = 4.2 * 7.5 * s * Z; hd.position.y = -0.4 * s * Z; } }, { say: 'crow', sym: ['COCK-A-DOODLE-DOO!', '#d62828'], dur: 1600 }), // stretches that neck even higher to crow
+  platypus: TR(c => { const tl = c.ud.tail; if (tl) tl.rotation.x = Math.max(0, Math.sin(c.k * PI * 3)) * 0.9; if (c.k > 0.3 && c.k < 0.36) puff(c, 0, -14, 2, 0x8ad0f0, 6, 0.14, 0.2, 600, 1.2); }, { say: 'slap', sym: ['SLAP!', '#7a5232'], dur: 1300 }), // slaps its tail
+  friedchicken: TR(c => { ACT.shake(c, 0.05, 0.25); if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 10, 0, 22, 0xf4f4f4, 1, 0.04, 0.08, 1200, 2); if (Math.random() < 0.2) puff(c, 0, 4, 10, 0xc8861e, 1, 0.12, 0.1, 600, 0.8); }, { say: 'sizzle', sym: ['SIZZLE!', '#c8861e'], dur: 1600 }), // still sizzling: steam and crumbs
+  roastturkey: TR(c => { ACT.wiggle(c); if (Math.random() < 0.6) puff(c, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 8, 26, 0xf4f4f4, 1, 0.04, 0.09, 1300, 2.2); }, { say: 'sizzle', sym: ['STEAMING HOT!', '#b8661e'], dur: 1700 }), // wobbles like jelly, steaming
   snowboarder: TR(c => { ACT.hop(c, 12); c.rig.rotation.z = Math.sin(c.k * PI) > 0.2 ? Math.min(1, (c.k - 0.1) / 0.8) * PI * 2 : 0; }, { say: 'whoosh', sym: ['OLLIE!', '#2ec4b6'], dur: 1300 }), // an ollie with a spin
   skier: TR(c => { ACT.wiggle(c); (c.ud.wings || []).forEach((w, k) => { w.rotation.x = -Math.abs(Math.sin(c.k * PI * 3 + k)) * 0.8; }); }, { say: 'whoosh', sym: ['SWOOSH!', '#e63946'], dur: 1400 }), // plants the poles
   grizzly: TR(c => ACT.rear(c, 0.6), { say: 'roar', sym: ['ROAR!', '#7a4e2c'], dur: 1300 }),
@@ -7740,8 +7844,10 @@ function batForm(c, still) { // Dracula's vampire bat
   if (u.isBat) { b.position.z = (16 + Math.sin(c.t * 0.006) * 3) * Z; const f = Math.sin(c.t * 0.03) * 0.7; b.userData.wl.rotation.y = f; b.userData.wr.rotation.y = -f; }
 }
 function jellyWave(c) { const tn = c.ud.tent; if (tn) tn.children.forEach(t => { t.rotation.x = Math.sin(c.t * 0.006 + t.userData.p) * 0.3; t.rotation.y = Math.cos(c.t * 0.005 + t.userData.p) * 0.2; }); }
-function gearAnim(ud, t, moving) { // gear that moves: the knight's visor and the melting ice cream
-  if (ud.skis) { ud.skiA = (ud.skiA || 0) + ((moving ? 0 : 1) - (ud.skiA || 0)) * 0.2; for (const sk of ud.skis) sk.rotation.z = sk.userData.side * ud.skiA * sk.userData.pz; } // stopped: the skis make a pizza wedge, tips together
+function gearAnim(ud, t, moving) { // gear that moves: the knight's visor, the melting ice cream, the snowboard and the skis
+  if (moving) ud.lastMove = t; const going = moving || t - (ud.lastMove || -1e9) < 450; // still counts as on the move between quick hops
+  if (ud.board) { const b = ud.board; b.k = (b.k || 0) + ((going ? 1 : 0) - (b.k || 0)) * 0.25; b.g.rotation.z = (1 - b.k) * PI / 2; } // the snowboard stays on the snow: turned sideways to stop, pointing the way you go when moving
+  if (ud.skis) { ud.skiA = (ud.skiA || 0) + ((going ? 0 : 1) - (ud.skiA || 0)) * 0.2; for (const sk of ud.skis) sk.rotation.z = sk.userData.side * ud.skiA * sk.userData.pz; } // stopped: the skis make a pizza wedge, tips together
   if (ud.visor) ud.visor.rotation.x += ((moving ? 2.3 : 0) - ud.visor.rotation.x) * 0.15;
   if (ud.drips) for (const d of ud.drips) { const f = 0.3 + ((t * 0.00025 + d.userData.o) % 1) * 1.3; d.scale.z = f; d.position.z = (d.userData.z0 - d.userData.len * f / 2) * Z; }
 }
@@ -8065,6 +8171,7 @@ function showOver() {
 /* characters + gear shop */
 let shopTab = 'chars';
 function lockedPrizes() { return SKINS.filter(s => !save.owned.includes(s.id)).map(s => ({ kind: 'char', it: s })).concat(GEAR.filter(g => !save.gearOwned.includes(g.id)).map(g => ({ kind: 'gear', it: g }))); }
+const abc = list => list.slice().sort((a, b) => (a.secret ? 1 : 0) - (b.secret ? 1 : 0) || String(a.name).localeCompare(String(b.name), undefined, { sensitivity: 'base' })); // the shop lists go A to Z
 function renderChars() {
   $('cCoins').textContent = save.coins;
   $('eggBtn').disabled = !lockedPrizes().length || save.coins < 100;
@@ -8074,7 +8181,7 @@ function renderChars() {
   if (shopTab === 'chars') {
     $('gearPrev').hidden = true;
     makeThumbs(SKINS.map(s => [s.id, () => buildCharacter(s.id, [])]));
-    $('charGrid').innerHTML = SKINS.map(s => {
+    $('charGrid').innerHTML = abc(SKINS).map(s => {
       const own = save.owned.includes(s.id), sel = save.skin === s.id;
       if (s.secret && !own) return `<div class="char locked">${pic(s.id)}<b>???</b><span class="secret">${t('secret')}</span></div>`;
       return `<div class="char ${sel ? 'sel' : ''} ${own ? '' : 'locked'}">${pic(s.id)}<b>${s.name}</b><button class="btn sm ${sel ? 'gray' : own ? 'green' : 'orange'}" data-id="${s.id}" ${(!own && save.coins < s.cost) || sel ? 'disabled' : ''}>${sel ? t('selected') : own ? t('select') : coinLbl(s.cost)}</button></div>`;
@@ -8084,7 +8191,7 @@ function renderChars() {
     makeThumbs([[look, () => buildCharacter(save.skin)]].concat(GEAR.map(gr => ['g:' + save.skin + ':' + gr.id, () => buildCharacter(save.skin, [gr.id]), gr.slot === 'back' ? 0.6 : undefined])));
     $('gearPrev').hidden = false; $('gearPrevImg').src = THUMBS[look] || NO_PIC; $('gearPrevImg').dataset.k = look;
     $('gearPrevTxt').textContent = t('wears', skinById(save.skin).name);
-    $('charGrid').innerHTML = GEAR.map(gr => {
+    $('charGrid').innerHTML = abc(GEAR).map(gr => {
       const own = save.gearOwned.includes(gr.id), on = save.gear[gr.slot] === gr.id;
       if (gr.secret && !own) return `<div class="char locked">${pic('g:' + save.skin + ':' + gr.id)}<b>???</b><span class="secret">${t('secret')}</span></div>`;
       return `<div class="char ${on ? 'sel' : ''} ${own ? '' : 'locked dim'}">${pic('g:' + save.skin + ':' + gr.id)}<b>${gr.name}</b><small class="slot">${t('slot_' + gr.slot)}</small><button class="btn sm ${on ? 'blue' : own ? 'green' : 'orange'}" data-gear="${gr.id}" data-id="g-${gr.id}" ${!own && save.coins < gr.cost ? 'disabled' : ''}>${on ? t('takeOff') : own ? t('wear') : coinLbl(gr.cost)}</button></div>`;
@@ -8150,7 +8257,7 @@ function renderWorlds() {
   $('wCoins').textContent = save.coins;
   makeThumbs(WORLDS.map(w => ['w:' + w.id, () => { const g = new THREE.Group(), isl = makeIsland(THEME[w.id]); isl.scale.setScalar(0.62); g.add(isl); g.userData = { spin: [], flame: [], rig: g }; return g; }, 0]));
   const coinLbl = c => `<span style="display:flex;align-items:center;gap:5px"><i class="coin"></i>${c}</span>`;
-  $('worldGrid').innerHTML = WORLDS.map(w => {
+  $('worldGrid').innerHTML = abc(WORLDS).map(w => {
     const own = save.worlds.includes(w.id), sel = save.world === w.id;
     return `<div class="world ${sel ? 'sel' : ''} ${own ? '' : 'locked'}">${pic('w:' + w.id)}<b>${w.name}</b><small>${w.desc}</small><button class="btn sm ${sel ? 'gray' : own ? 'green' : 'orange'}" data-world="${w.id}" ${sel || (!own && save.coins < w.cost) ? 'disabled' : ''}>${sel ? t('playingHere') : own ? t('playHere') : coinLbl(w.cost)}</button></div>`;
   }).join('');
