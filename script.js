@@ -206,6 +206,8 @@ const ES_NAMES = {
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
   rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', skimountain: 'Montaña de Esquí', london: 'Londres', paris: 'París', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', snowboarder: 'J-Mac', skier: 'Esquiador', emu: 'Emú', sabretooth: 'Tigre Dientes de Sable', longrooster: 'Gallo Cuellilargo', platypus: 'Ornitorrinco', friedchicken: 'Pollo Frito', roastturkey: 'Pavo Asado', skates: 'Patines de Hielo', heels: 'Tacones Altos', chucks: 'Chuck Taylor', rainboots: 'Botas de Lluvia', grizzly: 'Oso', salamander: 'Salamandra', minieiffel: 'Mini Torre Eiffel', mime: 'Mimo', doubledecker: 'Autobús de Dos Pisos', phonebox: 'Cabina Roja', royalguard: 'Guardia Real', bearskin: 'Gorro de Guardia Real', tiara: 'Tiara de la Reina', beanie: 'Gorro de Invierno', snowboard: 'Tabla de Snowboard', skis: 'Esquís', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  skunk: 'Zorrillo', armadillo: 'Armadillo', pufferfish: 'Pez Globo', chameleon: 'Camaleón', woodpecker: 'Pájaro Carpintero', aardvark: 'Cerdo Hormiguero', alpaca: 'Alpaca', dodo: 'Dodo', kookaburra: 'Cucaburra', komodo: 'Dragón de Komodo', spider: 'Araña', scorpion: 'Escorpión', lobster: 'Langosta', orangutan: 'Orangután', gorilla: 'Gorila', toucan: 'Tucán', raccoon: 'Mapache', snowleopard: 'Leopardo de las Nieves', cheetah: 'Guepardo', lemur: 'Lémur', porcupine: 'Puercoespín', thimble: 'Dedal', iron: 'Plancha', battleship: 'Acorazado', racecar: 'Auto de Carreras', wheelbarrow: 'Carretilla', tophatpiece: 'Sombrero de Copa', boot: 'Bota', scottie: 'Terrier Escocés',
+  headphones: 'Audífonos', newsboy: 'Gorra Newsboy', trapper: 'Gorro de Trampero', fedora: 'Fedora', bowler: 'Bombín', porkpie: 'Sombrero Pork Pie', buckethat: 'Gorro de Pescador', beret: 'Boina', yarmulke: 'Kipá', hijab: 'Hiyab', keffiyeh: 'Kufiya', veil: 'Velo de Novia', conical: 'Sombrero Cónico', aviators: 'Lentes de Aviador', xray: 'Lentes de Rayos X', clogs: 'Zuecos', ballet: 'Zapatillas de Ballet', kimono: 'Kimono', dashiki: 'Dashiki', poncho: 'Poncho Mexicano', kilt: 'Falda Escocesa', diaper: 'Pañal', weddingdress: 'Vestido de Novia',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
   clownnose: 'Nariz de Payaso', conehead: 'Cono de Tráfico', redtie: 'Corbata Roja', lei: 'Collar de Flores', hula: 'Falda Hawaiana',
   nutcracker: 'Cascanueces', gummy: 'Osito de Goma', pinata: 'Piñata', meerkat: 'Suricata', riverboatmouse: 'Ratón Capitán', elf: 'Duende Navideño',
@@ -643,6 +645,307 @@ function RoastTurkey() { // a cooked turkey: golden and glistening, no head, str
   for (const s of [-1, 1]) wing(r, g, 3, 7, 10, Br2, s * 10, 1, 16.5);                                                 /* wings, swung like arms */
   return A(r, [0, 0, 24.1, 13, 15], [9.8, 19, 12], [6, 22, 10, 8], [0, 16, 17, 19, 11], [-9.7, 17, 17]);
 }
+/* ---------- new animals ---------- */
+function Skunk() { /* a skunk: black with a white stripe and a big bushy tail it raises to make a stink */
+  const r = rigged(), g = r.userData.rig, K = 0x1d1d26, Wt = 0xf4f4f4;
+  legs4(r, K, 4, 4, 4, -4);
+  box(g, 12, 16, 9, K, 0, -1, 8.5); box(g, 3, 15, 0.8, Wt, 0, -2, 13.3, { ns: 1 });
+  box(g, 10, 8, 8, K, 0, 10, 11); box(g, 4, 3, 3, K, 0, 15, 9.5); box(g, 1.6, 0.8, 1.2, 0xf06292, 0, 16.6, 10.4, { ns: 1 }); box(g, 2, 8.4, 0.8, Wt, 0, 10, 15.3, { ns: 1 });
+  for (const s of [-1, 1]) box(g, 2.4, 1.6, 2.4, K, s * 3.6, 9, 16);
+  frontEyes(g, 2.4, 14, 12.4, 0.75);
+  const tl = new THREE.Group(); tl.position.set(0, -8 * Z, 11 * Z); tl.rotation.x = -0.35; g.add(tl); r.userData.tail = tl;
+  box(tl, 8, 6, 12, K, 0, -3, 6); box(tl, 9, 7, 6, K, 0, -2, 13); box(tl, 2.6, 7.2, 17, Wt, 0, -2.6, 8.4, { ns: 1 });
+  return A(r, [0, 10, 15, 10, 8], [14, 12.4, 10], [8, 12, 10.4, 8.4], [-1, 8.5, 12, 16, 9], [-2, 13, 12, 1]);
+}
+function Armadillo() { /* an armadillo: a banded shell, a long snout and big ears; it rolls up into a ball */
+  const r = rigged(), g = r.userData.rig, S = 0xa89478, S2 = 0x8a765c, Sk = 0xd8b8a0;
+  legs4(r, Sk, 3, 4, 4, -4);
+  box(g, 13, 18, 9, S, 0, -1, 7.5); for (let y = -7; y <= 5; y += 3) box(g, 13.4, 1, 9.4, S2, 0, y, 7.7, { ns: 1 }); box(g, 11, 16, 2, S, 0, -1, 12.6);
+  box(g, 7, 6, 6, Sk, 0, 10, 7); box(g, 3, 6, 3, Sk, 0, 15, 6); box(g, 1.6, 0.6, 1, 0x5a3a2a, 0, 18.1, 6.4, { ns: 1 });
+  for (const s of [-1, 1]) box(g, 1, 2.4, 4, Sk, s * 2.4, 8.4, 11.6);
+  sideEyes(g, 7, 11.6, 8.4, 0.7);
+  const tl = box(g, 2, 9, 2, S2, 0, -13, 5); tl.rotation.x = 0.25;
+  return A(r, [0, 10, 10, 7, 6], [13, 8.4, 7], [8, 10, 8, 6], [-1, 7.5, 13, 18, 9], [-1, 13.6, 11, 1]);
+}
+function Pufferfish() { /* a pufferfish: round, spotted and spiky; it puffs itself up */
+  const r = rigged(), g = r.userData.rig, Y = 0xe8c860, Wb = 0xf6f0dc, Br = 0x8a6a3a, Sp = 0xc8a040;
+  const bd = new THREE.Group(); bd.position.z = 9 * Z; g.add(bd); r.userData.puff = bd;
+  box(bd, 14, 15, 13, Y, 0, 0, 0); box(bd, 12, 13, 1.6, Wb, 0, 0, -6.4);
+  for (let k = 0; k < 20; k++) { const a = k * 2.4, e = ((k * 7) % 5 - 2) * 2.6, ry = Math.sin(a) * 8.2, rx = Math.cos(a) * 7.7; if (ry > 6 && Math.abs(rx) < 4 && e > -2) continue; box(bd, 1.2, 1.2, 1.2, Sp, rx, ry, e, { ns: 1 }); }
+  for (let k = 0; k < 6; k++) box(bd, 1.2, 1.2, 1.4, Sp, ((k * 5) % 11) - 5, ((k * 7) % 11) - 6, 7.1, { ns: 1 });
+  for (const [x, y] of [[-4, -3], [3, 2], [-2, 4], [5, -4], [0, -6]]) box(bd, 1.6, 1.6, 0.4, Br, x, y, 6.6, { ns: 1 });
+  box(bd, 4, 1, 2.4, 0xd88a5a, 0, 7.8, -1.4);
+  for (const s of [-1, 1]) { box(bd, 0.6, 3, 2.8, 0x1d1d26, s * 7.2, 4, 2); box(bd, 0.7, 1, 1, 0xffffff, s * 7.3, 4.6, 2.9, { ns: 1 }); wing(r, bd, 1, 4, 4, Sp, s * 7.6, -2, -1); }
+  box(bd, 2, 5, 7, Sp, 0, -9.5, 0);
+  return A(r, [0, 0, 15.5, 14, 15], [7.5, 11, 14], [0, 9, 14, 15], [0, 9, 14, 15, 13], [-7.5, 11, 14]);
+}
+function Chameleon() { /* a chameleon: a curly tail, turret eyes and a long sticky tongue; it changes colour */
+  const r = rigged(), g = r.userData.rig, C = 0x5cb85c, mats = [];
+  const B = (w, d, h, c, x, y, z) => { const m = box(g, w, d, h, c, x, y, z, { mat: new THREE.MeshLambertMaterial({ color: c }) }); m.material.userData.c0 = c; m.material.userData.o = mats.length * 0.07; mats.push(m.material); return m; };
+  for (const [x, y] of [[-4, 4], [4, 4], [-4, -4], [4, -4]]) leg(r, x, y, 5, 0x4a9a4a, 0x3a7a3a, 2.6, 2.4);
+  B(10, 16, 9, C, 0, 0, 10); B(2, 15, 2, 0x4a9a4a, 0, 0, 15.4); for (const y of [-5, 0, 5]) B(10.4, 1.4, 6, 0x9ad89a, 0, y, 10);
+  B(8, 8, 8, C, 0, 10, 11.5); B(4, 6, 3, 0x4a9a4a, 0, 8, 16.5);
+  for (const s of [-1, 1]) { B(2.6, 3.4, 3.4, 0x8ad08a, s * 4.6, 11, 13); box(g, 0.6, 1.4, 1.4, 0x1d1d26, s * 6, 11.6, 13.4, { ns: 1 }); }
+  box(g, 6, 0.4, 0.6, 0x2a5a2a, 0, 14.1, 9.6, { ns: 1 });
+  B(3, 6, 3, C, 0, -10, 10); B(3, 3, 5, C, 0, -13.5, 8); B(3, 4, 3, C, 0, -12.5, 5); B(3, 3, 3, C, 0, -10.5, 6.4);
+  const tg = box(g, 1.4, 1, 1.4, 0xf06292, 0, 14.5, 10.4, { ns: 1 }); r.userData.tongue = tg; r.userData.chamMats = mats;
+  return A(r, [0, 10, 18, 8, 8], [14, 13, 8], [8, 13, 8.4, 8.4], [0, 10, 10, 16, 9], [-1, 14.5, 10, 1]);
+}
+function Woodpecker() { /* a woodpecker: black and white with a red cap; it drums its beak like a jackhammer */
+  const r = rigged(), g = r.userData.rig, K = 0x1d1d26, Wt = 0xf4f4f4, R = 0xd62828;
+  leg(r, -2.5, 0, 5, 0x5a5a5a, 0x5a5a5a, 3, 3.6); leg(r, 2.5, 0, 5, 0x5a5a5a, 0x5a5a5a, 3, 3.6);
+  box(g, 10, 12, 11, K, 0, -1, 10.5); box(g, 7, 2, 8, Wt, 0, 5.2, 10, { ns: 1 });
+  for (const s of [-1, 1]) { wing(r, g, 1.6, 9, 8, K, s * 5.6, -1, 11); for (const z of [8.5, 11, 13.5]) box(g, 1.8, 7, 0.8, Wt, s * 5.7, -1, z, { ns: 1 }); }
+  box(g, 8, 8, 8, K, 0, 3, 20); box(g, 8.4, 7, 2.4, R, 0, 2, 24.6); box(g, 8.4, 4, 2, Wt, 0, 4, 18.6, { ns: 1 });
+  box(g, 2, 7, 2, 0x6a6a6a, 0, 10, 20); sideEyes(g, 8, 5, 21, 0.8);
+  const tl = box(g, 4, 8, 2, K, 0, -9, 8); tl.rotation.x = 0.6;
+  return A(r, [0, 3, 25.8, 8, 8], [7, 21, 8], [2, 16, 8, 8], [-1, 10.5, 10, 12, 11], [-6.5, 11, 10]);
+}
+function Aardvark() { /* an aardvark: a pig's snout, a rabbit's ears and a long sticky tongue for ants */
+  const r = rigged(), g = r.userData.rig, C = 0xc8a898, C2 = 0xa88878;
+  legs4(r, C2, 5, 4.5, 5, -5, 0x5a4a3a);
+  box(g, 13, 20, 11, C, 0, -1, 11); box(g, 9, 8, 8, C, 0, 12, 12); box(g, 5, 8, 4, C, 0, 19, 10.4); box(g, 4.4, 0.6, 3.4, 0xe0b0a8, 0, 23.2, 10.4, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 0.8, 0.5, 0.8, 0x5a3a3a, s, 23.6, 10.6, { ns: 1 }); const e = box(g, 2, 1.4, 8, C2, s * 3, 9, 19); e.rotation.y = s * 0.25; }
+  sideEyes(g, 9, 14, 14, 0.7);
+  const tl = box(g, 3.4, 12, 3.4, C2, 0, -14, 9); tl.rotation.x = 0.4;
+  const tg = box(g, 1, 1, 0.8, 0xf06292, 0, 23.4, 8.8, { ns: 1 }); r.userData.tongue = tg;
+  return A(r, [0, 12, 16, 9, 8], [16, 14, 9], [10, 12, 9.4, 8.4], [-1, 11, 13, 20, 11], [-2, 16.5, 12, 1]);
+}
+function Alpaca() { /* an alpaca: all fluff, a long neck and a woolly topknot; it hums */
+  const r = rigged(), g = r.userData.rig, W = 0xf2e6d0, W2 = 0xe0d0b4;
+  legs4(r, W2, 7, 4, 5, -5, 0x5a4a3a);
+  box(g, 13, 18, 10, W, 0, -1, 12); for (const [x, y, z] of [[-5.6, -6, 15], [5.6, 2, 14], [-5.6, 5, 9], [5.6, -7, 10], [0, -9, 15]]) box(g, 4, 4, 4, W2, x, y, z);
+  box(g, 6, 6, 13, W, 0, 7, 22); box(g, 7, 8, 7, W, 0, 9, 31); box(g, 7.6, 6, 4, W2, 0, 8, 35.6); box(g, 4, 3, 3, 0xd8c4a4, 0, 13.5, 29.6); box(g, 1.6, 0.5, 1, 0x5a3a2a, 0, 15.1, 30.4, { ns: 1 });
+  for (const s of [-1, 1]) box(g, 1.6, 1.6, 5, W2, s * 2.6, 7, 37);
+  frontEyes(g, 2, 13, 32, 0.7);
+  box(g, 4, 4, 5, W2, 0, -11, 15);
+  return A(r, [0, 9, 37.6, 7, 8], [13, 32, 7], [7, 24, 6.4, 6.4], [-1, 12, 13, 18, 10], [-2, 17, 12, 1]);
+}
+function Dodo() { /* a dodo: plump and blue-grey, a big hooked beak and a curly tuft of a tail */
+  const r = rigged(), g = r.userData.rig, G = 0x8a96a8, G2 = 0x6a7688, Y = 0xf2c94c;
+  leg(r, -3.5, 0, 4, Y, Y, 3.6, 4.6); leg(r, 3.5, 0, 4, Y, Y, 3.6, 4.6);
+  box(g, 16, 17, 13, G, 0, -1, 10.5); box(g, 12, 2, 9, 0xb0b8c4, 0, 7.6, 9.5, { ns: 1 });
+  for (const s of [-1, 1]) wing(r, g, 1.6, 6, 6, G2, s * 8.6, 0, 12);
+  box(g, 9, 9, 9, 0xb8bcc4, 0, 5, 21); box(g, 4, 7, 4, 0xd8c870, 0, 12, 20); box(g, 4, 3, 3, 0x9ab84a, 0, 15, 18.6);
+  sideEyes(g, 9, 7, 22.6, 0.8);
+  for (const [x, z] of [[-2, 16], [0, 17.5], [2, 16]]) { const f = box(g, 2, 3, 6, 0xf4f4f0, x, -10, z); f.rotation.x = -0.6; }
+  return A(r, [0, 5, 25.5, 9, 9], [9.5, 22.6, 9], [4, 17.5, 10, 9], [-1, 10.5, 16, 17, 13], [-9.5, 12, 16]);
+}
+function Kookaburra() { /* a kookaburra: a big head, a big beak and the loudest laugh in the bush */
+  const r = rigged(), g = r.userData.rig, Br = 0x7a5a3a, Cr = 0xf2e8d4, Bl = 0x5a8ab8;
+  leg(r, -2.5, 0, 4, 0x8a8a8a, 0x8a8a8a, 3, 3.6); leg(r, 2.5, 0, 4, 0x8a8a8a, 0x8a8a8a, 3, 3.6);
+  box(g, 11, 12, 11, Cr, 0, -1, 9.5);
+  for (const s of [-1, 1]) { wing(r, g, 1.8, 10, 8, Br, s * 6, -1.5, 11); box(g, 1.9, 3, 2, Bl, s * 6.1, 1.5, 13, { ns: 1 }); }
+  box(g, 11, 10, 10, Cr, 0, 2, 19.5); box(g, 11.4, 8, 3, Br, 0, 1, 23.4); box(g, 11.4, 1.6, 2, Br, 0, 3, 19.6, { ns: 1 });
+  box(g, 3, 9, 3, 0x3a3a3a, 0, 10, 18.4); box(g, 2.6, 8, 1.4, 0xd8c8a8, 0, 10, 16.6);
+  sideEyes(g, 11, 4.4, 20.8, 0.8);
+  const tl = box(g, 5, 9, 2, Br, 0, -10, 9); tl.rotation.x = 0.5;
+  return A(r, [0, 2, 24.9, 11, 10], [7, 20.6, 11], [1, 14.5, 11, 11], [-1, 9.5, 11, 12, 11], [-7.5, 10, 11]);
+}
+function KomodoDragon() { /* a Komodo dragon: the biggest lizard there is, with a flickering forked tongue */
+  const r = rigged(), g = r.userData.rig, C = 0x7a6a4a, C2 = 0x5a4c34;
+  for (const [x, y] of [[-6, 6], [6, 6], [-6, -5], [6, -5]]) leg(r, x, y, 4, C2, 0x3a3428, 3.4, 3.6);
+  box(g, 12, 22, 7, C, 0, -1, 7.5); for (let k = 0; k < 12; k++) box(g, 1.4, 1.4, 0.6, C2, ((k * 5) % 9) - 4, -10 + k * 1.8, 11.2, { ns: 1 });
+  box(g, 9, 10, 6, C, 0, 14, 8); box(g, 7, 6, 4, C, 0, 21, 7); box(g, 7.2, 0.6, 1, 0x3a2a1a, 0, 21, 5.8, { ns: 1 });
+  sideEyes(g, 9, 15, 10, 0.7);
+  const tl = new THREE.Group(); tl.position.set(0, -12 * Z, 7 * Z); g.add(tl); box(tl, 8, 8, 5, C, 0, -4, -0.5); box(tl, 5, 8, 3.6, C, 0, -11, -1.5); box(tl, 3, 7, 2.4, C2, 0, -18, -2.4); r.userData.tail = tl;
+  const tg = new THREE.Group(); tg.position.set(0, 24 * Z, 6.6 * Z); tg.scale.set(1, 0.01, 1); g.add(tg); for (const s of [-1, 1]) { const f = box(tg, 0.6, 3, 0.4, 0xf2c94c, s * 0.5, 1.5, 0, { ns: 1 }); f.rotation.z = s * 0.3; } r.userData.tongue = tg;
+  return A(r, [0, 14, 11, 9, 10], [19, 10, 9], [10, 9, 9.4, 6.4], [-1, 7.5, 12, 22, 7], [-2, 11, 12, 1]);
+}
+function Spider() { /* a fuzzy tarantula on eight legs; it climbs its own silk thread */
+  const r = rigged(), g = r.userData.rig, Br = 0x5a3a2a, Or = 0xd8742a;
+  for (let i = 0; i < 8; i++) { const s = i % 2 ? 1 : -1, y = 4.5 - Math.floor(i / 2) * 3; const lg = new THREE.Group(); lg.position.set(s * 3.6 * Z, y * Z, 7 * Z); g.add(lg);
+    const up = box(lg, 1.4, 1.4, 5.8, Br, s * 2.5, 0, 1.5); up.rotation.y = s * 1.03; box(lg, 1.8, 1.8, 1.8, Or, s * 5, 0, 3); const dn = box(lg, 1.2, 1.2, 10, Br, s * 5.5, 0, -2); dn.rotation.y = -s * 0.1;
+    lg.userData.h = 7; r.userData.legs.push(lg); }
+  box(g, 10, 11, 8, Br, 0, -6, 9); box(g, 4, 5, 0.6, Or, 0, -6, 13.3, { ns: 1 }); box(g, 8, 8, 6, Br, 0, 2.5, 8);
+  for (const s of [-1, 1]) { box(g, 1.2, 1.2, 2.6, Or, s * 1.6, 6.8, 5.4); box(g, 1.4, 0.5, 1.4, 0x1d1d26, s * 1.4, 6.6, 9.6, { ns: 1 }); box(g, 0.8, 0.5, 0.8, 0x1d1d26, s * 3, 6.6, 10.4, { ns: 1 }); box(g, 0.5, 0.6, 0.5, 0xffffff, s * 1.2, 6.7, 10, { ns: 1 }); }
+  const th = box(g, 0.4, 0.4, 44, 0xf4f4f4, 0, -6, 35, { ns: 1 }); th.visible = false; r.userData.thread = th;
+  return A(r, [0, 2.5, 11, 8, 8], [6.5, 9.6, 8], [2.5, 11, 8, 8], [-2, 8.5, 10, 18, 8], [-6, 13, 10, 1]);
+}
+function clawPair(r, g, c, c2, y, z, sz) { /* two big pincers that can snap */
+  const out = []; for (const s of [-1, 1]) { box(g, 2, 6, 2, c, s * 5, y - 4, z); const cl = new THREE.Group(); cl.position.set(s * 6 * Z, y * Z, z * Z); g.add(cl); cl.userData.s = s;
+    box(cl, 4 * sz, 4 * sz, 3 * sz, c, 0, 0, 0); for (const e of [-1, 1]) box(cl, 1.4 * sz, 4 * sz, 2 * sz, c2, e * 0.9 * sz, 3.4 * sz, 0); out.push(cl); }
+  r.userData.claws = out;
+}
+function Scorpion() { /* a scorpion: two big pincers and a curled tail with a stinger */
+  const r = rigged(), g = r.userData.rig, C = 0xb8742a, C2 = 0x8a5418;
+  for (let i = 0; i < 6; i++) { const s = i % 2 ? 1 : -1; leg(r, s * 6, 2 - Math.floor(i / 2) * 3.5, 3, C2, C2, 2, 2); }
+  box(g, 11, 14, 5, C, 0, -1, 5.5); for (let y = -6; y <= 4; y += 2.5) box(g, 11.4, 0.6, 5.4, C2, 0, y, 5.6, { ns: 1 });
+  box(g, 8, 6, 4, C, 0, 8, 5); frontEyes(g, 1.6, 11, 6.4, 0.6);
+  clawPair(r, g, C, C2, 15, 5, 1);
+  const tl = new THREE.Group(); tl.position.set(0, -8 * Z, 6 * Z); g.add(tl); r.userData.tail = tl;
+  for (const [y, z] of [[-2, 1], [-5, 3], [-7, 7], [-6.5, 11], [-4, 13.5], [-1, 14]]) box(tl, 3.4, 3, 3, C, 0, y, z);
+  const st = box(tl, 1.4, 3, 1.4, 0x3a2a1a, 0, 1.6, 12.6); st.rotation.x = -0.8;
+  return A(r, [0, 8, 7, 8, 6], [11, 6.4, 8], [6, 6, 8, 6], [-1, 5.5, 11, 14, 5], [-1, 8, 11, 1]);
+}
+function Lobster() { /* a lobster: bright red, two big crusher claws, long feelers and a fan tail */
+  const r = rigged(), g = r.userData.rig, R = 0xd8342a, R2 = 0xa8241a;
+  for (let i = 0; i < 6; i++) { const s = i % 2 ? 1 : -1; leg(r, s * 5, 3 - Math.floor(i / 2) * 3.5, 3, R2, R2, 2, 2); }
+  box(g, 9, 12, 6, R, 0, 2, 6); for (let k = 0; k < 4; k++) box(g, 8 - k, 3, 5 - k * 0.4, k % 2 ? R2 : R, 0, -5.5 - k * 3, 5.5);
+  box(g, 9, 3, 1.4, R2, 0, -17.5, 4.2);
+  box(g, 6, 5, 5, R, 0, 10, 6.5); frontEyes(g, 1.8, 12.6, 8.6, 0.6);
+  for (const s of [-1, 1]) { const a = box(g, 0.5, 16, 0.5, R2, s * 2, 18, 10, { ns: 1 }); a.rotation.x = 0.4; a.rotation.z = s * 0.3; }
+  clawPair(r, g, R, R2, 17, 6, 1.4);
+  return A(r, [0, 10, 9, 6, 5], [12.6, 8.6, 6], [6, 8, 7, 6], [0, 6, 9, 12, 6], [-1, 9, 9, 1]);
+}
+function apeArms(r, g, C, C2, F, armLen, armW) { /* long, swinging ape arms (they count as the wings) */
+  for (const s of [-1, 1]) { const arm = new THREE.Group(); arm.position.set(s * 8.4 * Z, 0, 16 * Z); arm.userData.s = s; g.add(arm); box(arm, armW, armW, armLen, C, 0, 0, -armLen / 2 + 1); box(arm, armW + 0.4, armW + 0.6, 2, F, 0, 0.4, -armLen + 0.2); r.userData.wings.push(arm); }
+}
+function Orangutan() { /* an orangutan: shaggy orange hair, a wise face with cheek pads and very long arms */
+  const r = rigged(), g = r.userData.rig, O = 0xc8581e, O2 = 0xa8441a, F = 0x6a4a3a;
+  leg(r, -3, 0, 5, O2, F, 3, 3.4); leg(r, 3, 0, 5, O2, F, 3, 3.4);
+  box(g, 14, 11, 12, O, 0, 0, 11); for (const [x, z] of [[-7.2, 8], [7.2, 8], [-7.2, 13], [7.2, 13]]) box(g, 1, 7, 3, O2, x, 0, z, { ns: 1 });
+  apeArms(r, g, O, O2, F, 16, 3);
+  box(g, 10, 9, 9, O, 0, 1, 21.5); box(g, 7, 1, 6, 0x8a6a5a, 0, 5.6, 21, { ns: 1 }); for (const s of [-1, 1]) box(g, 2.4, 1.2, 6, 0x9a7a6a, s * 4.6, 5.4, 21, { ns: 1 });
+  frontEyes(g, 1.6, 6.2, 22.6, 0.6); box(g, 3, 0.4, 0.6, 0x3a2a1a, 0, 6.2, 19.2, { ns: 1 });
+  box(g, 10.4, 9.4, 2, O2, 0, 1, 26.2);
+  return A(r, [0, 1, 27.2, 10, 9], [6.2, 22.6, 8], [1, 17, 10, 9], [0, 11, 14, 11, 12], [-5.5, 12, 14]);
+}
+function Gorilla() { /* a silverback gorilla: big chest, big arms, and it beats its chest */
+  const r = rigged(), g = r.userData.rig, K = 0x2a2a30, K2 = 0x3a3a42, F = 0x4a4048;
+  leg(r, -3.5, 0, 5, K, F, 3.4, 3.6); leg(r, 3.5, 0, 5, K, F, 3.4, 3.6);
+  box(g, 16, 12, 13, K, 0, 0, 11.5); box(g, 12, 1, 8, F, 0, 6.2, 13, { ns: 1 }); box(g, 14, 2, 8, 0xa8a8b0, 0, -6.2, 13, { ns: 1 });
+  apeArms(r, g, K, K2, F, 15, 4.2); r.userData.wings.forEach(a => { a.position.x = a.userData.s * 9.8 * Z; a.position.z = 17 * Z; });
+  box(g, 10, 9, 9, K, 0, 2, 22); box(g, 8, 2, 5, F, 0, 6.6, 21); box(g, 10.4, 2, 2, K2, 0, 6, 24.4); box(g, 3, 0.6, 1.4, 0x1d1d26, 0, 7.7, 21.6, { ns: 1 });
+  frontEyes(g, 2, 6.8, 23, 0.6); box(g, 6, 6, 3, K, 0, 1, 27.4);
+  return A(r, [0, 2, 28.9, 10, 9], [7, 23, 10], [2, 17.5, 10, 9], [0, 11.5, 16, 12, 13], [-6, 12, 16]);
+}
+function Toucan() { /* a toucan: glossy black, a yellow bib and an enormous rainbow beak */
+  const r = rigged(), g = r.userData.rig, K = 0x1d1d26;
+  leg(r, -2.5, 0, 4, 0x4a7ab8, 0x4a7ab8, 3, 3.6); leg(r, 2.5, 0, 4, 0x4a7ab8, 0x4a7ab8, 3, 3.6);
+  box(g, 10, 12, 12, K, 0, -1, 10); box(g, 8, 2, 6, 0xfff4c8, 0, 5.2, 13, { ns: 1 }); box(g, 5, 2, 2, 0xd62828, 0, 4.4, 4.6, { ns: 1 });
+  for (const s of [-1, 1]) wing(r, g, 1.6, 10, 9, K, s * 5.6, -1.5, 10);
+  box(g, 9, 9, 8, K, 0, 2, 20); box(g, 9.4, 3, 4, 0xfff4c8, 0, 5, 18.4, { ns: 1 });
+  box(g, 5, 10, 5, 0xff9f1c, 0, 11, 20); box(g, 5.2, 4, 5.2, 0xffd23f, 0, 8, 20.1, { ns: 1 }); box(g, 4.4, 3, 3, 0xd62828, 0, 16.4, 19.4); box(g, 5.4, 1, 1, 0x1d1d26, 0, 11, 18.6, { ns: 1 });
+  for (const s of [-1, 1]) box(g, 0.5, 3, 3, 0x7ac8f0, s * 4.6, 4, 21, { ns: 1 }); sideEyes(g, 9.2, 4, 21, 0.7);
+  const tl = box(g, 4, 9, 2, K, 0, -9, 7); tl.rotation.x = 0.5;
+  const be = box(g, 1.8, 1.8, 1.8, 0x8a2be2, 0, 16, 23, { ns: 1 }); be.visible = false; r.userData.berry = be;
+  return A(r, [0, 2, 24, 9, 9], [6.5, 21, 9], [1, 15.5, 9, 9], [-1, 10, 10, 12, 12], [-7, 10, 10]);
+}
+function Raccoon() { /* a raccoon: a bandit's mask, a ringed tail and busy little hands */
+  const r = rigged(), g = r.userData.rig, Gr = 0x8a8a92, Gr2 = 0x6a6a72, K = 0x1d1d26, Wt = 0xf0f0f0;
+  legs4(r, Gr2, 4, 4, 5, -5, K);
+  box(g, 12, 15, 10, Gr, 0, -2, 9);
+  box(g, 11, 9, 9, Gr, 0, 9, 13); box(g, 9.4, 0.6, 3.2, K, 0, 13.6, 14.4, { ns: 1 }); box(g, 9.4, 0.6, 1.2, Wt, 0, 13.6, 16.8, { ns: 1 });
+  box(g, 5, 4, 4, 0xd8d8dc, 0, 15, 11.4); box(g, 2, 1, 1.4, K, 0, 17.1, 12.4, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 3, 2, 3, Gr, s * 3.8, 8, 18.6); box(g, 1.6, 0.4, 1.6, K, s * 3.8, 9.1, 18.6, { ns: 1 }); box(g, 1.6, 0.6, 1.6, 0x1d1d26, s * 2.6, 13.8, 14.6, { ns: 1 }); box(g, 0.7, 0.7, 0.7, 0xffffff, s * 2.3, 14.1, 15, { ns: 1 }); }
+  for (let k = 0; k < 5; k++) box(g, 4.4 - k * 0.3, 3, 4.4 - k * 0.3, k % 2 ? K : Gr, 0, -10.5 - k * 2.8, 10 + k * 1.2);
+  return A(r, [0, 9, 17.5, 11, 9], [13.6, 14.5, 11], [9, 12.6, 11.4, 9.4], [-2, 9, 12, 15, 10], [-3, 14, 12, 1]);
+}
+function bigCat(r, g, C, C2, K, spots, eye) { /* the shared body of the new big cats */
+  legs4(r, C, 6, 4.5, 5, -5, C2);
+  box(g, 12, 20, 9, C, 0, -1, 11); box(g, 11, 10, 9, C, 0, 12, 15); box(g, 7, 3, 4, C2, 0, 17.6, 12.6); box(g, 2.4, 1, 1.4, 0x3a2a2a, 0, 19.2, 14, { ns: 1 });
+  for (const [x, y, z] of spots) box(g, Math.abs(x) > 1 ? 0.6 : 1.8, 1.8, Math.abs(x) > 1 ? 1.8 : 0.6, K, x, y, z, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 3, 2, 3, C, s * 4, 10, 21); box(g, 1.6, 0.4, 1.6, C2, s * 4, 11.1, 21, { ns: 1 }); }
+  frontEyes(g, 2.6, 17, 17.6, 0.75); for (const s of [-1, 1]) box(g, 1, 0.6, 1, eye, s * 2.6, 17.4, 17.6, { ns: 1 });
+}
+function SnowLeopard() { /* a snow leopard: smoky grey fur with dark rosettes and a huge fluffy tail */
+  const r = rigged(), g = r.userData.rig, C = 0xdcdcd4, C2 = 0xf4f4ee, K = 0x4a4a52;
+  bigCat(r, g, C, C2, K, [[-6.1, -6, 11], [6.1, -2, 9], [-6.1, 3, 12], [6.1, 5, 11], [-6.1, -1, 8], [6.1, -7, 12], [0, -5, 15.6], [0, 2, 15.6], [0, -8, 15.6], [0, 12, 19.6]], 0x8ac8d8);
+  const tl = new THREE.Group(); tl.position.set(0, -11 * Z, 12 * Z); g.add(tl); r.userData.tail = tl;
+  box(tl, 5, 12, 5, C, 0, -5, 0); box(tl, 5.4, 5.4, 9, C, 0, -10.5, 4); for (const z of [1, 5]) box(tl, 5.6, 5.6, 1, K, 0, -10.5, z, { ns: 1 }); box(tl, 5.2, 1, 5.2, K, 0, -3, 0, { ns: 1 });
+  return A(r, [0, 12, 19.5, 11, 10], [17, 17.6, 11], [11, 15, 11.4, 9.4], [-1, 11, 12, 20, 9], [-2, 15.5, 12, 1]);
+}
+function Cheetah() { /* a cheetah: golden with black spots and black tear lines; the fastest runner of all */
+  const r = rigged(), g = r.userData.rig, C = 0xe0b050, C2 = 0xf8ecc8, K = 0x1d1d26;
+  bigCat(r, g, C, C2, K, [[-6.1, -6, 11], [6.1, -2, 9], [-6.1, 3, 12], [6.1, 5, 11], [-6.1, -1, 8], [6.1, -7, 12], [-6.1, -9, 9], [6.1, 1, 13], [0, -5, 15.6], [0, 2, 15.6], [0, -8, 15.6], [0, 6, 15.6]], 0xffb000);
+  for (const s of [-1, 1]) box(g, 0.8, 0.5, 4, K, s * 2.2, 17.2, 14.4, { ns: 1 });
+  const tl = box(g, 2, 2, 13, C, 0, -12, 12); tl.rotation.x = -0.9; for (const k of [0, 1, 2]) box(g, 2.4, 2.4, 1.2, K, 0, -14 - k * 2.4, 13.4 + k * 1.7, { ns: 1 });
+  return A(r, [0, 12, 19.5, 11, 10], [17, 17.6, 11], [11, 15, 11.4, 9.4], [-1, 11, 12, 20, 9], [-2, 15.5, 12, 1]);
+}
+function Lemur() { /* a ring-tailed lemur: big orange eyes and a striped tail held high; it sunbathes */
+  const r = rigged(), g = r.userData.rig, Gr = 0x9a9aa2, Wt = 0xf0f0ea, K = 0x1d1d26;
+  legs4(r, Gr, 6, 3.5, 4, -4, K);
+  box(g, 10, 14, 8, Gr, 0, -1, 10); box(g, 8, 10, 1, Wt, 0, 0, 5.8, { ns: 1 });
+  box(g, 8, 7, 7, Wt, 0, 9, 14); box(g, 4, 4, 3.4, K, 0, 13.5, 12.6);
+  for (const s of [-1, 1]) { box(g, 2.6, 0.6, 2.6, K, s * 2, 12.6, 15, { ns: 1 }); box(g, 1.8, 0.6, 1.8, 0xff9f1c, s * 2, 12.8, 15.1, { ns: 1 }); box(g, 0.8, 0.6, 0.8, K, s * 2, 13, 15.1, { ns: 1 }); box(g, 2, 1.6, 3, Gr, s * 3, 8, 18.6); }
+  for (let k = 0; k < 8; k++) box(g, 3, 3, 3.4, k % 2 ? K : Wt, 0, -9 - Math.min(k, 3) * 1.4, 12 + k * 3);
+  return A(r, [0, 9, 17.5, 8, 7], [12.6, 15, 8], [8, 12, 8.4, 7.4], [-1, 10, 10, 14, 8], [-2, 14, 10, 1]);
+}
+function Porcupine() { /* a porcupine: a round brown body bristling with quills that stand on end */
+  const r = rigged(), g = r.userData.rig, Br = 0x6a4a32, Br2 = 0x4a3222;
+  legs4(r, Br2, 3, 4, 4, -4, Br2);
+  box(g, 13, 17, 9, Br, 0, -1, 7.5); box(g, 7, 6, 6, 0x8a6a52, 0, 9, 7); box(g, 3, 3, 3, 0x8a6a52, 0, 12.6, 6.6); box(g, 1.4, 0.5, 1, 0x1d1d26, 0, 14.2, 7.2, { ns: 1 }); sideEyes(g, 7, 10.6, 8.6, 0.7);
+  const q = new THREE.Group(); q.position.set(0, -1 * Z, 10 * Z); g.add(q); r.userData.quills = q;
+  for (let x = -5; x <= 5; x += 2.5) for (let y = -7; y <= 5; y += 3) { const k = Math.round(x + y * 3), m = box(q, 0.8, 0.8, 7, k % 3 ? 0xf0e8d8 : Br2, x, y, 2.6); m.rotation.y = x * 0.1; m.rotation.x = -0.7 - (5 - y) * 0.03; m.userData.rx = m.rotation.x; }
+  return A(r, [0, 9, 10, 7, 6], [12, 8.6, 7], [8, 9, 7.4, 6.4], [-1, 7.5, 13, 17, 9], [-1, 15, 12, 1]);
+}
+/* ---------- game-piece characters (painted bright, not pewter) ---------- */
+function Thimble() { /* a thimble with a dimpled top, a happy face and stubby legs */
+  const r = rigged(), g = r.userData.rig, C = 0xe84a8a, C2 = 0xc8306a;
+  leg(r, -3, 0, 4, 0x1d1d26, 0x1d1d26, 3, 3.6); leg(r, 3, 0, 4, 0x1d1d26, 0x1d1d26, 3, 3.6);
+  const th = new THREE.Mesh(new THREE.CylinderGeometry(6 * Z, 7.4 * Z, 16 * Z, 16), mat(C)); th.rotation.x = PI / 2; th.position.z = 12 * Z; th.castShadow = true; g.add(th);
+  const rim = new THREE.Mesh(new THREE.CylinderGeometry(7.9 * Z, 7.9 * Z, 1.8 * Z, 16), mat(C2)); rim.rotation.x = PI / 2; rim.position.z = 4.9 * Z; rim.castShadow = true; g.add(rim);
+  for (let x = -4; x <= 4; x += 2) for (let y = -4; y <= 4; y += 2) if (x * x + y * y < 22) box(g, 1, 1, 0.4, C2, x, y, 20.1, { ns: 1 });
+  for (const z of [8.5, 12, 15.5, 18.5]) for (let k = 0; k < 14; k++) { const a = k / 14 * PI * 2, rr = 7.4 - (z - 4) / 16 * 1.4 + 0.05, x = Math.cos(a) * rr, y = Math.sin(a) * rr; if (y > 2 && Math.abs(x) < 5 && z < 17 && z > 9) continue; box(g, 0.8, 0.8, 0.8, C2, x, y, z, { ns: 1 }); }
+  for (const s of [-1, 1]) { box(g, 2.2, 0.5, 2.6, 0xffffff, s * 2.4, 6.9, 14, { ns: 1 }); box(g, 1.2, 0.6, 1.6, 0x1d1d26, s * 2.4, 7.1, 13.6, { ns: 1 }); }
+  box(g, 3.4, 0.5, 0.8, 0x7a1040, 0, 7.1, 10.6, { ns: 1 });
+  return A(r, [0, 0, 20.3, 12, 12], [7, 14, 12], [0, 18, 12, 12], [0, 12, 14, 14, 16], [-7, 12, 13]);
+}
+function Iron() { /* a steam iron: a pointed shiny sole plate, a handle on top and puffs of steam */
+  const r = rigged(), g = r.userData.rig, C = 0x3a86ff, C2 = 0x2a66d0, S = 0xd8dde4, sh = { m: { shininess: 120, specular: 0xffffff } };
+  box(g, 12, 13, 2, S, 0, -2.5, 1.2, sh); const tp = box(g, 8.5, 8.5, 2, S, 0, 4, 1.2, sh); tp.rotation.z = PI / 4;
+  box(g, 11, 12, 6, C, 0, -2.5, 5.2); const f = box(g, 7.6, 7.6, 6, C, 0, 3.4, 5.2); f.rotation.z = PI / 4;
+  box(g, 3, 12, 2.4, C2, 0, -3, 14.6); for (const y of [-8, 2]) box(g, 3, 2.4, 6, C2, 0, y, 10.6);
+  box(g, 4, 4, 1, 0xffd23f, 0, -6.4, 8.6); box(g, 1, 2, 1.2, 0x1d1d26, 0, -6.4, 9, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 2.4, 2.4, 0.4, 0xffffff, s * 1.8, 3, 8.4, { ns: 1 }); box(g, 1.2, 1.2, 0.5, 0x1d1d26, s * 1.8, 3.4, 8.6, { ns: 1 }); }
+  box(g, 1, 8, 1, 0x1d1d26, 0, -12.5, 5);
+  return A(r, [0, -3, 15.8, 4, 12], [5, 8.4, 6], [-3, 10, 8, 10], [-2, 5.2, 11, 12, 6], [-9, 6, 11]);
+}
+function Battleship() { /* a battleship: grey decks, a red hull, gun turrets and a smokestack */
+  const r = rigged(), g = r.userData.rig, Gr = 0x7a8a9a, Gr2 = 0x5a6a7a, R = 0xc0392b;
+  box(g, 9, 24, 3, R, 0, -1, 1.8); box(g, 9, 24, 4, Gr, 0, -1, 5.2); const bw = box(g, 6.4, 6.4, 7, Gr, 0, 11, 3.6); bw.rotation.z = PI / 4; box(g, 4.4, 4.4, 3, R, 0, 11, 1.6).rotation.z = PI / 4;
+  box(g, 6, 7, 5, Gr2, 0, -1, 9.7); box(g, 5, 4, 4, Gr, 0, 0, 14); box(g, 5.2, 0.4, 1, 0x1d1d26, 0, 2.1, 14.6, { ns: 1 });
+  box(g, 3, 3, 7, 0x3a3a3a, 0, -4.4, 15); box(g, 3.2, 3.2, 1, R, 0, -4.4, 18); box(g, 0.6, 0.6, 9, 0x3a3a3a, 0, 1, 20.5); box(g, 0.4, 3, 2, 0xd62828, 0, 2.6, 23.6, { ns: 1 });
+  const tur = []; for (const y of [8, -9]) { const tr = new THREE.Group(); tr.position.set(0, y * Z, 7.2 * Z); tr.userData.d = y > 0 ? 1 : -1; g.add(tr); box(tr, 5, 5, 2.4, Gr2, 0, 0, 1.2); for (const s of [-1, 1]) box(tr, 0.8, 7, 0.8, 0x3a3a3a, s, 4 * tr.userData.d, 1.6); tur.push(tr); }
+  r.userData.turrets = tur;
+  for (const s of [-1, 1]) { box(g, 1.4, 0.4, 1.6, 0xffffff, s * 1.2, 2.1, 15.2, { ns: 1 }); box(g, 0.7, 0.5, 0.9, 0x1d1d26, s * 1.2, 2.2, 15, { ns: 1 }); }
+  return A(r, [0, 0, 16, 5, 4], [2.1, 15, 5], [0, 12, 6, 7], [-1, 6, 9, 24, 8], [-12, 7, 9, 1]);
+}
+function Racecar() { /* an old-time racing car: open cockpit, big wheels, a racing number and a driver in goggles */
+  const r = rigged(), g = r.userData.rig, R = 0xd62828, K = 0x1d1d26;
+  box(g, 7, 20, 5, R, 0, 0, 6); box(g, 5, 6, 4, R, 0, 12, 5.6); box(g, 4, 1, 3, 0x9aa0a8, 0, 15.2, 5.6); box(g, 6.4, 5, 6, R, 0, -10, 7);
+  for (const s of [-1, 1]) { box(g, 0.4, 4, 4, 0xffffff, s * 3.6, -1, 6.4, { ns: 1 }); box(g, 0.5, 0.8, 2.6, K, s * 3.7, -1, 6.4, { ns: 1 }); box(g, 1.2, 9, 1.2, 0x9aa0a8, s * 4, -6, 4.4); }
+  box(g, 5, 5, 1, K, 0, -3, 8.6); box(g, 4, 4, 4, 0xf2c9a0, 0, -3.4, 11); box(g, 4.4, 4.4, 2.4, 0xf4f4f4, 0, -3.4, 13.4); box(g, 4.6, 0.6, 1.2, 0x3a3a3a, 0, -1.2, 11.8, { ns: 1 }); box(g, 4, 0.6, 1, 0xf4f4f4, 0, -6, 9.6);
+  for (const [y, rr] of [[8, 3.4], [-8, 4]]) for (const s of [-1, 1]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(rr * Z, rr * Z, 2.6 * Z, 14), mat(K)); w.rotation.z = PI / 2; w.position.set(s * 5.4 * Z, y * Z, rr * Z); w.castShadow = true; g.add(w); box(g, 0.6, 2, 2, 0xd8dde4, s * 6.8, y, rr, { ns: 1 }); }
+  return A(r, [0, -3.4, 14.6, 4.4, 4.4], [-1.2, 11.8, 4.4], [-3.4, 9, 5, 5], [0, 6, 7, 20, 5], [-9, 10, 6.4, 1]);
+}
+function Wheelbarrow() { /* a garden wheelbarrow: a green tub of dirt, one wheel up front and two handles */
+  const r = rigged(), g = r.userData.rig, Gn = 0x3ccf6e, Gn2 = 0x2aa858;
+  box(g, 12, 14, 1, Gn2, 0, 0, 8); for (const e of [-1, 1]) box(g, 1, 14, 6, Gn, e * 6, 0, 11); const fp = box(g, 12, 1, 7, Gn, 0, 7.6, 11.5); fp.rotation.x = -0.5; box(g, 12, 1, 6, Gn, 0, -7, 11);
+  box(g, 10.4, 12, 2, 0x6b4a2e, 0, 0, 13.4); for (const [x, y] of [[-2, 2], [3, -3], [1, 4]]) box(g, 2, 2, 1.4, 0x5a3a20, x, y, 14.8);
+  const wh = new THREE.Mesh(new THREE.CylinderGeometry(4 * Z, 4 * Z, 2 * Z, 14), mat(0x1d1d26)); wh.rotation.z = PI / 2; wh.position.set(0, 11 * Z, 4 * Z); wh.castShadow = true; g.add(wh); box(g, 2.2, 1.6, 1.6, 0xd8dde4, 0, 11, 4, { ns: 1 });
+  for (const e of [-1, 1]) { box(g, 1, 6, 1, 0x3a3a3a, e * 2, 8.6, 6); box(g, 1, 1, 6, 0x3a3a3a, e * 4, -5, 3); box(g, 1.2, 14, 1.2, 0x8b5a2b, e * 4.6, -10, 9); box(g, 1.6, 3, 1.6, 0x1d1d26, e * 4.6, -16.6, 9); }
+  for (const s of [-1, 1]) { box(g, 2.4, 0.5, 2.6, 0xffffff, s * 2.6, 8.4, 12, { ns: 1 }).rotation.x = -0.5; box(g, 1.2, 0.6, 1.4, 0x1d1d26, s * 2.6, 8.7, 11.8, { ns: 1 }).rotation.x = -0.5; }
+  return A(r, [0, 0, 15.5, 10, 12], [8.6, 12, 10], [0, 12, 12, 14], [0, 11, 12, 14, 7], [-8, 11, 12]);
+}
+function TopHatPiece() { /* a top hat on little legs; a rabbit pops out of it */
+  const r = rigged(), g = r.userData.rig, K = 0x1d1d26;
+  leg(r, -3, 0, 4, K, K, 3, 3.6); leg(r, 3, 0, 4, K, K, 3, 3.6);
+  box(g, 18, 18, 1.6, K, 0, 0, 4.8); box(g, 13, 13, 15, K, 0, 0, 13); box(g, 13.4, 13.4, 2.6, 0xd62828, 0, 0, 7.6); box(g, 13.4, 13.4, 0.8, 0x2a2a34, 0, 0, 20.4);
+  for (const s of [-1, 1]) { box(g, 3, 0.5, 3.4, 0xffffff, s * 2.6, 6.6, 15, { ns: 1 }); box(g, 1.4, 0.6, 1.8, K, s * 2.6, 6.8, 14.6, { ns: 1 }); }
+  box(g, 4, 0.5, 0.8, 0xffffff, 0, 6.6, 11.4, { ns: 1 });
+  const bn = new THREE.Group(); bn.position.z = 14 * Z; bn.visible = false; g.add(bn); r.userData.bunny = bn;
+  box(bn, 7, 6, 6, 0xf4f0ea, 0, 0, 3); for (const s of [-1, 1]) { box(bn, 1.6, 1.4, 7, 0xf4f0ea, s * 1.8, 0, 9.4); box(bn, 0.8, 0.4, 5, 0xffb0c8, s * 1.8, 0.7, 9.4, { ns: 1 }); } frontEyes(bn, 1.6, 3, 4, 0.5); box(bn, 1, 0.4, 0.8, 0xff8ab0, 0, 3.1, 2.4, { ns: 1 });
+  return A(r, [0, 0, 20.8, 13, 13], [6.5, 15, 13], [0, 19, 13, 13], [0, 13, 13, 13, 15], [-6.5, 12, 13]);
+}
+function BootPiece() { /* a lace-up boot with a thick sole, a face on the toe cap and a big stomp */
+  const r = rigged(), g = r.userData.rig, Br = 0x8b5a2b, Br2 = 0x6b4420, K = 0x2a1a10;
+  box(g, 10, 22, 2.4, K, 0, 2, 1.2); box(g, 10, 20, 6, Br, 0, 2, 5.4); box(g, 9.4, 6, 5, Br2, 0, 10, 5); box(g, 10, 9, 16, Br, 0, -4.5, 15); box(g, 10.6, 9.6, 1.6, Br2, 0, -4.5, 23.2);
+  for (let z = 10; z <= 21; z += 2.2) { for (const e of [-1, 1]) { const l = box(g, 5, 0.4, 0.6, 0xf4e8c8, 0, 0.1, z, { ns: 1 }); l.rotation.y = e * 0.35; box(g, 0.8, 0.5, 0.8, 0xd4af37, e * 2.6, 0.2, z, { ns: 1 }); } }
+  for (const s of [-1, 1]) { box(g, 2.2, 0.5, 2.6, 0xffffff, s * 2.2, 13.1, 6.4, { ns: 1 }); box(g, 1.2, 0.6, 1.6, 0x1d1d26, s * 2.2, 13.3, 6.2, { ns: 1 }); }
+  return A(r, [0, -4.5, 24, 10, 9], [13.1, 6.4, 9], [-4.5, 21, 10, 9], [0, 10, 10, 20, 12], [-9, 14, 10]);
+}
+function Scottie() { /* a Scottish terrier: a wiry black coat, bushy eyebrows, a beard and a red collar */
+  const r = rigged(), g = r.userData.rig, K = 0x24242a, K2 = 0x3a3a44;
+  legs4(r, K, 4, 4, 5, -5, K2);
+  box(g, 12, 20, 9, K, 0, -1, 9.5); box(g, 12.6, 18, 3, K2, 0, -1, 5.6);
+  box(g, 8, 10, 8, K, 0, 13, 13); box(g, 6, 6, 5, K, 0, 19, 11.6); box(g, 6.4, 4, 4, K2, 0, 19.4, 8.6); box(g, 2, 1, 1.6, 0x0a0a0e, 0, 22.3, 13); box(g, 7, 2, 1.6, K2, 0, 16.6, 16.6);
+  for (const s of [-1, 1]) { box(g, 2.4, 1.6, 4, K, s * 2.6, 10, 18.6); box(g, 1.4, 0.5, 1.4, 0x0a0a0e, s * 2, 17.9, 15.2, { ns: 1 }); box(g, 0.6, 0.5, 0.6, 0xffffff, s * 1.8, 18, 15.6, { ns: 1 }); }
+  box(g, 8.6, 3, 1.6, 0xd62828, 0, 10, 9.8); box(g, 1.4, 0.6, 1.4, 0xffd23f, 0, 11.6, 9.2, { ns: 1 });
+  const tl = box(g, 2, 2, 6, K, 0, -11, 15); tl.rotation.x = -0.3;
+  return A(r, [0, 13, 17.4, 8, 10], [18, 15.2, 8], [11, 10.4, 9, 9], [-1, 9.5, 12, 20, 9], [-2, 14, 12, 1]);
+}
 function wearShoes(r, g, a, make) { // put a pair of shoes on: on the feet of every leg, or under the body if there are no legs
   const legs = r.userData.legs || [], sc = clamp(a[2] / 13, 0.75, 1.25);
   if (legs.length) for (const lg of legs) { const h = lg.userData.h || 6, sh = new THREE.Group(); sh.position.set(0, 0.6 * Z, (-h + 0.2) * Z); sh.scale.setScalar(sc * (legs.length > 2 ? 0.8 : 1)); lg.add(sh); make(sh); }
@@ -657,6 +960,8 @@ const SHOES = {
     for (const e of [-1, 1]) { const d = new THREE.Mesh(new THREE.CylinderGeometry(1.4 * Z, 1.4 * Z, 0.3 * Z, 12), mat(0xf4f4f4)); d.rotation.z = PI / 2; d.position.set(e * 2.2 * Z, -1.4 * Z, 3.8 * Z); sh.add(d); // the star patch on the side
       for (const rz of [0, 1.26, 2.51]) { const st = box(sh, 0.3, 2, 0.5, 0x1d3a8a, e * 2.4, -1.4, 3.8, { ns: 1 }); st.rotation.x = rz; } } },
   rainboots: sh => { box(sh, 4.6, 6.6, 1.2, 0x3a3a3a, 0, 0, 0.6); box(sh, 4.4, 6.2, 7.6, 0xffd23f, 0, -0.2, 4.6); box(sh, 4.6, 2.6, 2.4, 0xffd23f, 0, 2.4, 1.8); box(sh, 4.8, 4.6, 1, 0xe0b020, 0, -0.6, 8.2, { ns: 1 }); }, // yellow rain boots
+  clogs: sh => { const Y = 0xe8b830; box(sh, 4.6, 7, 3.2, Y, 0, 0.4, 1.6); box(sh, 3.8, 2.6, 2.4, Y, 0, 4.2, 2.4).rotation.x = 0.45; box(sh, 3, 3, 0.4, 0x5a3a1a, 0, -1.4, 3.25, { ns: 1 }); box(sh, 1.4, 1.4, 0.4, 0xd62828, 0, 1.8, 3.3, { ns: 1 }); box(sh, 0.6, 1.6, 0.4, 0x2a9d4a, 0, 0.6, 3.3, { ns: 1 }); }, /* wooden Dutch clogs with a painted tulip */
+  ballet: sh => { const P2 = 0xf6b8c8; box(sh, 3.6, 6, 1.6, P2, 0, 0.4, 0.8); box(sh, 3, 2, 2, P2, 0, 3, 1.2); for (const e of [-1, 1]) box(sh, 0.4, 0.4, 6, P2, e * 1.1, 0, 4.4, { ns: 1 }).rotation.y = e * 0.45; }, /* pink satin ballet slippers with ribbons */
 };
 function GiftBox() {
   const r = rigged(), g = r.userData.rig;
@@ -1999,6 +2304,12 @@ const SKINS = [
   ['santa', 'Santa', 150, Santa, 0xd62828], ['ghost', 'Ghost', 100, Ghost, 0xf4f6ff], ['car', 'Car', 110, CarBuddy, 0x2b8ff0],
   ['snowman', 'Snowman', 100, Snowman, 0xffffff], ['emu', 'Emu', 90, Emu, 0x7a5a3a], ['sabretooth', 'Sabretooth Tiger', 130, Sabretooth, 0xc89a5a], ['longrooster', 'Long-Necked Rooster', 90, LongRooster, 0xd96a1a],
   ['platypus', 'Platypus', 90, Platypus, 0x7a5232], ['friedchicken', 'Ready-to-Eat Chicken', 80, FriedChicken, 0xc8861e], ['roastturkey', 'Cooked Turkey', 80, RoastTurkey, 0xb8661e], ['snowboarder', 'J-Mac', 100, SnowboarderBuddy, 0x2ec4b6], ['skier', 'Skier', 100, SkierBuddy, 0xe63946], ['grizzly', 'Bear', 90, GrizzlyBear, 0x7a4e2c],
+  ['skunk', 'Skunk', 70, Skunk, 0x1d1d26], ['armadillo', 'Armadillo', 70, Armadillo, 0xa89478], ['pufferfish', 'Pufferfish', 80, Pufferfish, 0xe8c860], ['chameleon', 'Chameleon', 90, Chameleon, 0x5cb85c], ['woodpecker', 'Woodpecker', 70, Woodpecker, 0xd62828],
+  ['aardvark', 'Aardvark', 80, Aardvark, 0xc8a898], ['alpaca', 'Alpaca', 80, Alpaca, 0xf2e6d0], ['dodo', 'Dodo', 90, Dodo, 0x8a96a8], ['kookaburra', 'Kookaburra', 80, Kookaburra, 0x7a5a3a], ['komodo', 'Komodo Dragon', 100, KomodoDragon, 0x7a6a4a],
+  ['spider', 'Spider', 80, Spider, 0x5a3a2a], ['scorpion', 'Scorpion', 90, Scorpion, 0xb8742a], ['lobster', 'Lobster', 80, Lobster, 0xd8342a], ['orangutan', 'Orangutan', 100, Orangutan, 0xc8581e], ['gorilla', 'Gorilla', 100, Gorilla, 0x2a2a30],
+  ['toucan', 'Toucan', 80, Toucan, 0xff9f1c], ['raccoon', 'Raccoon', 70, Raccoon, 0x8a8a92], ['snowleopard', 'Snow Leopard', 110, SnowLeopard, 0xdcdcd4], ['cheetah', 'Cheetah', 110, Cheetah, 0xe0b050], ['lemur', 'Lemur', 80, Lemur, 0x9a9aa2], ['porcupine', 'Porcupine', 70, Porcupine, 0x6a4a32],
+  ['thimble', 'Thimble', 80, Thimble, 0xe84a8a], ['iron', 'Iron', 80, Iron, 0x3a86ff], ['battleship', 'Battleship', 90, Battleship, 0x7a8a9a], ['racecar', 'Racecar', 90, Racecar, 0xd62828], ['wheelbarrow', 'Wheelbarrow', 80, Wheelbarrow, 0x3ccf6e],
+  ['tophatpiece', 'Top Hat', 80, TopHatPiece, 0x1d1d26], ['boot', 'Boot', 80, BootPiece, 0x8b5a2b], ['scottie', 'Scottish Terrier', 90, Scottie, 0x24242a],
   ['salamander', 'Salamander', 80, Salamander, 0x1d1d26], ['minieiffel', 'Mini Eiffel Tower', 120, MiniEiffel, 0x8a6a4a], ['mime', 'Mime', 90, Mime, 0xf6f6f6], ['leprechaun', 'Leprechaun', 120, Leprechaun, 0x2e8b3e], ['turkey', 'Turkey', 70, Turkey, 0x6b4226],
   ['fox', 'Fox', 60, Fox, 0xf07a1e], ['panda', 'Panda', 90, Panda, 0xffffff], ['cat', 'Cat', 50, Cat, 0xb0b0b8],
   ['dog', 'Dog', 50, Dog, 0xe0aa6e], ['owl', 'Owl', 70, Owl, 0x8b5a2b], ['koala', 'Koala', 80, Koala, 0x9aa0a8],
@@ -2040,7 +2351,6 @@ const GEAR = [
   ['crown', 'Crown', 'head', 80, (g, [x, y, t, w, d]) => { const s = sq(w, d) - 1, m = { m: { emissive: 0x5a4000 } }; box(g, s, s, 3, 0xffc81f, x, y, t + 1.5, m); for (const a of [-1, 0, 1]) for (const b of [-1, 1]) { box(g, 1.8, 1.8, 3, 0xffc81f, x + a * (s / 2 - 0.9), y + b * (s / 2 - 0.9), t + 4.5, m); box(g, 1.8, 1.8, 3, 0xffc81f, x + b * (s / 2 - 0.9), y + a * (s / 2 - 0.9), t + 4.5, m); } box(g, 2, 0.5, 2, 0xe63946, x, y + s / 2 + 0.1, t + 1.6, { ns: 1 }); box(g, 1.6, 0.5, 1.6, 0x3a86ff, x - s / 3, y + s / 2 + 0.1, t + 1.6, { ns: 1 }); box(g, 1.6, 0.5, 1.6, 0x3ccf6e, x + s / 3, y + s / 2 + 0.1, t + 1.6, { ns: 1 }); }],
   ['cowboy', 'Cowboy Hat', 'head', 50, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s + 8, s + 6, 1, 0x9c6b3c, x, y, t + 0.6); for (const k of [-1, 1]) { const e = box(g, 3, s + 6, 1, 0x9c6b3c, x + k * (s / 2 + 3.5), y, t + 1.6); e.rotation.y = k * 0.6; } box(g, s - 1, s - 2, 6, 0xb07a45, x, y, t + 4); box(g, s - 0.6, s - 1.6, 1.6, 0x4a2e20, x, y, t + 2); box(g, s - 1.2, 1, 1.4, 0x9c6b3c, x, y, t + 7.2); }],
   ['cap', 'Baseball Cap', 'head', 25, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s + 0.4, d + 0.4, 4, 0x3a86ff, x, y, t + 1.6); box(g, s * 0.8, 6, 1, 0x1d4fae, x, y + d / 2 + 2.6, t + 0.2); box(g, 1.6, 1.6, 1, 0xffffff, x, y, t + 4); box(g, 3, 0.4, 2, 0xffffff, x, y + d / 2 + 0.3, t + 2, { ns: 1 }); }],
-  ['beanie', 'Winter Beanie', 'head', 25, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s + 1, d + 1, 5, 0xe63946, x, y, t + 1.8); box(g, s + 1.4, d + 1.4, 1.8, 0xffffff, x, y, t - 0.2); box(g, s + 1.2, d + 1.2, 1, 0xffffff, x, y, t + 2.5); box(g, 3.4, 3.4, 3.4, 0xffffff, x, y, t + 5.6); }],
   ['viking', 'Viking Helmet', 'head', 60, (g, [x, y, t, w, d]) => { const s = sq(w, d); box(g, s + 1, d + 1, 3.5, 0x9ea7b0, x, y, t + 1); box(g, s - 2, d - 2, 2, 0xb7c0c7, x, y, t + 3.5); box(g, s + 1.4, d + 1.4, 1.2, 0xc8963e, x, y, t - 0.4); for (const k of [-1, 1]) { const h = box(g, 2, 2, 6, 0xfff3d6, x + k * (s / 2 + 1.5), y, t + 4); h.rotation.y = k * 0.6; box(g, 1.4, 1.4, 2.4, 0xfff3d6, x + k * (s / 2 + 3.3), y, t + 7.4); } }],
   ['propeller', 'Propeller Cap', 'head', 45, (g, [x, y, t, w, d], r) => { const s = sq(w, d); [0xe63946, 0xffd23f, 0x3a86ff, 0x3ccf6e].forEach((c, i) => box(g, (s + 0.4) / 2, (d + 0.4) / 2, 3, c, x + (i % 2 ? 1 : -1) * (s + 0.4) / 4, y + (i < 2 ? 1 : -1) * (d + 0.4) / 4, t + 1.3)); box(g, 1, 1, 3, 0x777777, x, y, t + 4.2); const p = new THREE.Group(); p.position.set(x * Z, y * Z, (t + 5.8) * Z); g.add(p); box(p, 12, 1.6, 0.6, 0xff5d7a, 0, 0, 0); box(p, 1.6, 12, 0.6, 0xff5d7a, 0, 0, 0); r.userData.spin.push(p); }],
   ['bow', 'Hair Bow', 'head', 20, (g, [x, y, t, w]) => { const bx = x + w / 2 - 2.2; for (const k of [-1, 1]) { const l = box(g, 4, 2, 3.4, 0xff5d9e, bx + k * 2.6, y, t + 1.6); l.rotation.y = k * 0.35; } box(g, 1.8, 2.2, 1.8, 0xe0357a, bx, y, t + 1.6); }],
@@ -2139,6 +2449,74 @@ const GEAR = [
   ['heels', 'High Heels', 'feet', 60, (g, a, r) => wearShoes(r, g, a, SHOES.heels)],
   ['chucks', 'Chuck Taylors', 'feet', 60, (g, a, r) => wearShoes(r, g, a, SHOES.chucks)],
   ['rainboots', 'Rain Boots', 'feet', 50, (g, a, r) => wearShoes(r, g, a, SHOES.rainboots)],
+  ['headphones', 'Headphones', 'head', 45, (g, [x, y, t, w, d], r) => { const s = sq(w, d), K = 0x1d1d26, C = 0x3a86ff; box(g, s + 3, 1.8, 1.4, K, x, y, t + 1.2); /* the headband, and big ear cups; you bob along to the music */
+    for (const e of [-1, 1]) { box(g, 1.4, 1.8, 4.4, K, x + e * (s / 2 + 1.6), y, t - 1); box(g, 2.6, 4.6, 4.8, C, x + e * (s / 2 + 1.5), y, t - 4.6); box(g, 0.6, 3, 3, K, x + e * (s / 2 + 2.9), y, t - 4.6, { ns: 1 }); } r.userData.phones = true; }],
+  ['newsboy', 'Newsboy Cap', 'head', 35, (g, [x, y, t, w, d]) => { const s = sq(w, d), C = 0x7a7a6a, C2 = 0x5a5a4a; box(g, s + 1, d + 1, 2.4, C, x, y, t + 1.1); box(g, s + 2, d + 2, 1.8, 0x8a8a7a, x, y + 0.6, t + 3); /* a soft, round, eight-panel cap with a button on top */
+    for (let k = -1; k <= 1; k++) box(g, 0.4, d + 2.1, 1.85, C2, x + k * s / 4, y + 0.6, t + 3, { ns: 1 }); box(g, 1.6, 1.6, 0.8, C2, x, y + 0.6, t + 4.2); box(g, s * 0.8, 4, 0.8, C2, x, y + d / 2 + 1.8, t + 0.6); }],
+  ['trapper', 'Trapper Hat', 'head', 45, (g, [x, y, t, w, d]) => { const s = sq(w, d), C = 0x7a4a2a, F = 0xe8dcc4; box(g, s + 1.2, d + 1.2, 5, C, x, y, t + 2.2); box(g, s + 2, 2, 3, F, x, y + d / 2 + 0.8, t + 1.6); /* a furry hat with flaps over the ears */
+    box(g, s + 1.4, 2, 5, F, x, y - d / 2 - 0.8, t - 0.6); for (const e of [-1, 1]) { box(g, 2, d * 0.8, 7, F, x + e * (s / 2 + 1.2), y, t - 2.4); box(g, 0.6, 0.6, 4, C, x + e * (s / 2 + 1.2), y + 1, t - 7.6, { ns: 1 }); } }],
+  ['fedora', 'Fedora', 'head', 45, (g, [x, y, t, w, d]) => { const s = sq(w, d), C = 0x6a5a4a; box(g, s + 6, d + 6, 0.8, C, x, y, t + 0.4); box(g, s, d - 1, 5.6, C, x, y, t + 3.4); /* a felt fedora with a pinched crown, a band and a little feather */
+    box(g, 1.6, d - 3, 0.6, 0x4a3a2a, x, y, t + 6.3, { ns: 1 }); box(g, s + 0.3, d - 0.7, 1.4, 0x1d1d26, x, y, t + 1.6); box(g, 0.6, 1, 3, 0xd62828, x + s / 2 + 0.3, y - 1, t + 2.6, { ns: 1 }); }],
+  ['bowler', 'Bowler Hat', 'head', 45, (g, [x, y, t, w, d]) => { const s = sq(w, d), R = s * 0.56; /* a round black bowler (derby) */
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(R * Z, 16, 8, 0, PI * 2, 0, PI / 2), mat(0x1d1d26)); dome.rotation.x = PI / 2; dome.scale.set(1, 0.9, 1); dome.position.set(x * Z, y * Z, (t + 0.6) * Z); dome.castShadow = true; g.add(dome);
+    for (const [rr, h, z, c] of [[R + 2.2, 0.7, 0.4, 0x1d1d26], [R + 0.15, 1.4, 1.2, 0x3a3a44]]) { const c1 = new THREE.Mesh(new THREE.CylinderGeometry(rr * Z, rr * Z, h * Z, 18), mat(c)); c1.rotation.x = PI / 2; c1.position.set(x * Z, y * Z, (t + z) * Z); c1.castShadow = true; g.add(c1); } }],
+  ['porkpie', 'Pork Pie Hat', 'head', 40, (g, [x, y, t, w, d]) => { const s = sq(w, d), C = 0x3a4a5a; box(g, s + 4, d + 4, 0.7, C, x, y, t + 0.35); box(g, s, d, 3.6, C, x, y, t + 2.2); /* a short, flat-topped pork pie hat */
+    box(g, s - 2, d - 2, 0.4, 0x2a3a4a, x, y, t + 4.1, { ns: 1 }); box(g, s + 0.3, d + 0.3, 1.2, 0x1d1d26, x, y, t + 1.1); }],
+  ['buckethat', 'Bucket Hat', 'head', 35, (g, [x, y, t, w, d]) => { const s = sq(w, d), C = 0xc8b88a; box(g, s + 1, d + 1, 4.4, C, x, y, t + 2.2); box(g, s, d, 0.6, 0xb8a87a, x, y, t + 4.6); /* a floppy bucket hat with a sloping brim */
+    for (const e of [-1, 1]) { box(g, s + 5, 3, 0.7, C, x, y + e * (d / 2 + 1.8), t - 0.2).rotation.x = -e * 0.45; box(g, 3, d + 5, 0.7, C, x + e * (s / 2 + 1.8), y, t - 0.2).rotation.y = e * 0.45; }
+    box(g, s + 1.1, d + 1.1, 0.4, 0xa89868, x, y, t + 1.2, { ns: 1 }); }],
+  ['beret', 'Beret', 'head', 35, (g, [x, y, t, w, d]) => { const s = sq(w, d), C = 0x1d1d26; /* a soft French beret, worn at a tilt */
+    const bg = new THREE.Group(); bg.position.set((x + 1) * Z, y * Z, (t + 1.3) * Z); bg.rotation.y = -0.22; g.add(bg);
+    const disk = new THREE.Mesh(new THREE.CylinderGeometry(s * 0.64 * Z, s * 0.56 * Z, 2.2 * Z, 18), mat(C)); disk.rotation.x = PI / 2; disk.castShadow = true; bg.add(disk); box(bg, 0.8, 0.8, 1.6, C, 0, 0, 1.8); }],
+  ['yarmulke', 'Yarmulke', 'head', 30, (g, [x, y, t, w, d]) => { const s = sq(w, d), R = s * 0.5; /* a small round kippah on the crown of the head */
+    const cap = new THREE.Mesh(new THREE.SphereGeometry(R * Z, 16, 6, 0, PI * 2, 0, 0.62), mat(0x1d3a8a)); cap.rotation.x = PI / 2; cap.position.set(x * Z, (y - 1) * Z, (t - R * Math.cos(0.62) + 0.5) * Z); cap.castShadow = true; g.add(cap);
+    const rim = new THREE.Mesh(new THREE.CylinderGeometry(R * Math.sin(0.62) * Z, R * Math.sin(0.62) * Z, 0.5 * Z, 16, 1, true), mat(0xd4af37, { side: THREE.DoubleSide })); rim.rotation.x = PI / 2; rim.position.set(x * Z, (y - 1) * Z, (t + 0.7) * Z); g.add(rim); }],
+  ['hijab', 'Hijab', 'head', 45, (g, [x, y, t, w, d], r) => { const s = sq(w, d), C = 0x3a8a8a, C2 = 0x2e7272, n = r.userData.A.n, nz = Math.min(n[1], t - 4), H = t - nz + 1.6, mid = (t + nz) / 2; /* a headscarf covering the head and neck, leaving the face open */
+    box(g, s + 1.8, d + 1.8, 2, C, x, y, t + 0.8); box(g, s + 1.8, 2, H, C, x, y - d / 2 - 0.9, mid); for (const e of [-1, 1]) box(g, 1.6, d + 1.4, H, C, x + e * (s / 2 + 0.9), y - 0.2, mid);
+    box(g, s + 2.4, 1.6, 2, C2, x, y + d / 2 + 0.4, t - 0.2); box(g, Math.max(s, n[2]) + 3, Math.max(d, n[3]) + 3, 3.4, C, x, n[0] - 0.4, nz); }],
+  ['keffiyeh', 'Keffiyeh', 'head', 45, (g, [x, y, t, w, d], r) => { const s = sq(w, d), Wt = 0xf4f4f4, R = 0xc0392b, n = r.userData.A.n, nz = Math.min(n[1], t - 4) - 2, H = t - nz + 1.4, mid = (t + nz) / 2; /* a checked headdress held on by a black cord ring */
+    box(g, s + 1.8, d + 1.8, 1.6, Wt, x, y, t + 0.6); box(g, s + 3, 2, H, Wt, x, y - d / 2 - 1, mid); for (const e of [-1, 1]) box(g, 1.6, d + 1.6, H, Wt, x + e * (s / 2 + 1), y - 0.3, mid);
+    for (let k = 0; k < 18; k++) { const side = k % 3, u = ((k * 7) % 9) / 8 - 0.5, v = ((k * 5) % 7) / 6; if (side === 0) box(g, 1.2, 1.2, 0.4, R, x + u * s, y + (v - 0.5) * d, t + 1.5, { ns: 1 }); else if (side === 1) box(g, 1.2, 0.4, 1.2, R, x + u * (s + 2), y - d / 2 - 2.05, nz + v * H, { ns: 1 }); else box(g, 0.4, 1.2, 1.2, R, x + (k % 2 ? 1 : -1) * (s / 2 + 1.85), y + u * d, nz + v * H, { ns: 1 }); }
+    for (const z of [1.9, 2.9]) { for (const e of [-1, 1]) { box(g, s * 0.8, 1, 0.8, 0x1d1d26, x, y + e * d * 0.4, t + z); box(g, 1, d * 0.8, 0.8, 0x1d1d26, x + e * s * 0.4, y, t + z); } } }],
+  ['veil', 'Wedding Veil', 'head', 60, (g, [x, y, t, w, d]) => { const s = sq(w, d), vm = { m: { transparent: true, opacity: 0.55, depthWrite: false, side: THREE.DoubleSide } }; /* a long, see-through bridal veil with a pearl comb */
+    for (let k = 0; k < 6; k++) box(g, 1.2, 1.2, 1.2, 0xfff4f8, x + (k - 2.5) * s * 0.16, y - 0.5, t + 0.7, { m: { emissive: 0x332830 } });
+    const tiers = 3, Ht = Math.max(6, t - 1); for (let k = 0; k < tiers; k++) { const h = Ht / tiers, z = t - h * (k + 0.5), wd = s + 2 + k * 4; box(g, wd, 0.6, h, 0xffffff, x, y - d / 2 - 1.2 - k * 1.6, z, vm); for (const e of [-1, 1]) box(g, 0.6, d * 0.5 + k * 1.6, h, 0xffffff, x + e * wd / 2, y - d / 2 - 1.2 - k * 0.8 + d * 0.25, z, vm); } }],
+  ['conical', 'Conical Rice Hat', 'head', 40, (g, [x, y, t, w, d]) => { const s = sq(w, d), R = s * 1.05, C = 0xe0c070; /* a wide woven conical hat with a chin strap */
+    const cn = new THREE.Mesh(new THREE.ConeGeometry(R * Z, 6.5 * Z, 20), mat(C)); cn.rotation.x = PI / 2; cn.position.set(x * Z, y * Z, (t + 3.25) * Z); cn.castShadow = true; g.add(cn);
+    for (const h of [1.6, 3.4]) { const rr = R * (1 - h / 6.5) + 0.12, ring = new THREE.Mesh(new THREE.CylinderGeometry(rr * Z, rr * Z, 0.4 * Z, 20, 1, true), mat(0xa88a40, { side: THREE.DoubleSide })); ring.rotation.x = PI / 2; ring.position.set(x * Z, y * Z, (t + h) * Z); g.add(ring); }
+    for (const e of [-1, 1]) box(g, 0.5, 0.5, 6, 0x8a6a3a, x + e * (s / 2 + 0.3), y, t - 2.6, { ns: 1 }); }],
+  ['aviators', 'Aviator Glasses', 'face', 40, (g, [yf, z, w]) => { const Gd = 0xd4af37, L = { m: { shininess: 140, specular: 0xffffff } }; /* gold-framed aviators with teardrop lenses */
+    for (const k of [-1, 1]) { box(g, w * 0.38, 0.6, 2.6, 0x2a4a3a, k * w * 0.24, yf + 0.5, z + 0.3, Object.assign({ ns: 1 }, L)); box(g, w * 0.3, 0.6, 1.6, 0x2a4a3a, k * w * 0.27, yf + 0.5, z - 1.4, Object.assign({ ns: 1 }, L)); box(g, w * 0.4, 0.7, 0.4, Gd, k * w * 0.24, yf + 0.55, z + 1.7, { ns: 1 }); box(g, 0.5, 6, 0.6, Gd, k * (w / 2 + 0.4), yf - 2.5, z + 1.2, { ns: 1 }); }
+    box(g, w * 0.16, 0.6, 0.4, Gd, 0, yf + 0.55, z + 1.7, { ns: 1 }); box(g, w * 0.12, 0.6, 0.4, Gd, 0, yf + 0.55, z + 0.6, { ns: 1 }); }],
+  ['xray', 'X-Ray Specs', 'face', 60, (g, [yf, z, w], r) => { /* novelty X-ray specs: wear them and you show up as an X-ray */
+    const keep = m => { m.userData.keepLook = true; return m; };
+    for (const k of [-1, 1]) { keep(box(g, w * 0.4, 0.5, 3.6, 0xf4f4f4, k * w * 0.24, yf + 0.4, z, { ns: 1 })); for (const [sz, c] of [[0.3, 0xd62828], [0.2, 0xf4f4f4], [0.1, 0x1d1d26]]) keep(box(g, w * sz, 0.6, w * sz, c, k * w * 0.24, yf + 0.5 + (0.3 - sz), z, { ns: 1 })); keep(box(g, 0.6, 6, 0.8, 0xf4f4f4, k * (w / 2 + 0.4), yf - 2.5, z + 1, { ns: 1 })); }
+    keep(box(g, w * 0.14, 0.6, 0.8, 0xf4f4f4, 0, yf + 0.4, z + 0.6, { ns: 1 })); r.userData.xray = true; }],
+  ['clogs', 'Wooden Clogs', 'feet', 45, (g, a, r) => wearShoes(r, g, a, SHOES.clogs)],
+  ['ballet', 'Ballet Shoes', 'feet', 60, (g, a, r) => { wearShoes(r, g, a, SHOES.ballet); r.userData.ballet = true; }],
+  ['kimono', 'Kimono', 'body', 60, (g, [y, z, w, d, h]) => { const C = 0xd62870; box(g, w + 0.8, d + 0.8, h * 0.95, C, 0, y, z - h * 0.02); /* a silk kimono with wide sleeves, a crossed collar and an obi sash */
+    for (const e of [-1, 1]) { box(g, 1.4, 0.5, h * 0.6, 0xf4f4f4, e * w * 0.13, y + d / 2 + 0.5, z + h * 0.14, { ns: 1 }).rotation.y = e * 0.5; box(g, 2, d * 0.7, h * 0.7, C, e * (w / 2 + 1.2), y, z - h * 0.05); }
+    box(g, w + 1.2, d + 1.2, h * 0.22, 0xffd23f, 0, y, z - h * 0.1); box(g, w * 0.5, 2.4, h * 0.25, 0xffd23f, 0, y - d / 2 - 1.6, z - h * 0.06);
+    for (const [x, zz] of [[-0.3, -0.35], [0.28, 0.25], [0.12, -0.36], [-0.22, 0.32]]) box(g, 1.6, 0.4, 1.6, 0xffc0d8, x * w, y + d / 2 + 0.45, z + zz * h, { ns: 1 }); }],
+  ['dashiki', 'Dashiki Shirt', 'body', 55, (g, [y, z, w, d, h]) => { const B = 0xf28c1a, K = 0x1d1d26, Gd = 0xffd23f; box(g, w + 0.7, d + 0.7, h * 0.85, B, 0, y, z + h * 0.02); /* a bright dashiki with an embroidered neckline */
+    box(g, w * 0.6, 0.5, h * 0.45, K, 0, y + d / 2 + 0.4, z + h * 0.18, { ns: 1 }); box(g, w * 0.42, 0.6, h * 0.32, Gd, 0, y + d / 2 + 0.5, z + h * 0.2, { ns: 1 }); box(g, w * 0.16, 0.7, w * 0.16, 0xd62828, 0, y + d / 2 + 0.6, z + h * 0.22, { ns: 1 }).rotation.y = PI / 4;
+    box(g, w + 0.9, d + 0.9, h * 0.1, K, 0, y, z - h * 0.36); for (let k = -2; k <= 2; k++) box(g, 1, 0.4, 1, Gd, k * w * 0.18, y + d / 2 + 0.85, z - h * 0.36, { ns: 1 }); for (const e of [-1, 1]) box(g, 0.5, d * 0.6, h * 0.3, K, e * (w / 2 + 0.55), y, z + h * 0.1, { ns: 1 }); }],
+  ['poncho', 'Mexican Poncho', 'body', 50, (g, [y, z, w, d, h]) => { const cols = [0xd62828, 0xffd23f, 0x2a9d4a, 0x1d1d26, 0xf28c1a, 0x3a86ff, 0xf4f4f4], n = 7, sh = h * 0.8 / n; /* a striped serape poncho with a fringe */
+    for (let k = 0; k < n; k++) box(g, w + 3, d + 3, sh, cols[k % cols.length], 0, y, z + h * 0.35 - sh * (k + 0.5));
+    const zb = z + h * 0.35 - h * 0.8; for (let k = 0; k < 9; k++) for (const e of [-1, 1]) box(g, 0.5, 0.5, 2, 0xf4e8d0, (k - 4) * (w + 2) / 9, y + e * (d / 2 + 1.5), zb - 1, { ns: 1 }); }],
+  ['kilt', 'Scottish Kilt', 'body', 55, (g, [y, z, w, d, h]) => { const zz = z - h * 0.3, R = 0xc0392b, Gn = 0x1d6a3a, K = 0x1d1d26; box(g, w + 1.4, d + 1.4, h * 0.5, R, 0, y, zz); /* a tartan kilt with a sporran and a kilt pin */
+    for (const [c, dz] of [[Gn, 0.08], [K, -0.1]]) box(g, w + 1.5, d + 1.5, 0.8, c, 0, y, zz + dz * h, { ns: 1 });
+    for (const k of [-0.25, 0.25]) { box(g, 0.8, d + 1.5, h * 0.5, Gn, k * w, y, zz, { ns: 1 }); box(g, w + 1.5, 0.8, h * 0.5, Gn, 0, y + k * d, zz, { ns: 1 }); }
+    box(g, w + 1.6, d + 1.6, 1.2, K, 0, y, zz + h * 0.26); box(g, 1.6, 0.6, 1.4, 0xd4af37, 0, y + d / 2 + 0.9, zz + h * 0.26, { ns: 1 });
+    box(g, w * 0.3, 1.2, h * 0.28, 0x6b4420, 0, y + d / 2 + 1.2, zz + h * 0.04); for (const e of [-1, 1]) box(g, 0.6, 0.6, 2, 0xf4f4f4, e * w * 0.07, y + d / 2 + 1.9, zz - h * 0.06, { ns: 1 }); box(g, 0.6, 0.6, h * 0.22, 0xd8dde4, w * 0.36, y + d / 2 + 0.85, zz - h * 0.08, { ns: 1 }); }],
+  ['diaper', 'Diaper', 'body', 30, (g, [y, z, w, d, h]) => { const zz = z - h * 0.32; box(g, w + 1.4, d + 1.4, h * 0.4, 0xf8f8f8, 0, y, zz); box(g, w + 1.6, d + 1.6, 1, 0xd8ecff, 0, y, zz + h * 0.2); /* a puffy diaper fastened with a big safety pin */
+    const yp = y + d / 2 + 1, L = Math.max(4, w * 0.45); box(g, L, 0.6, 0.6, 0xc8ccd4, 0, yp, zz + h * 0.06, { ns: 1, m: { shininess: 120, specular: 0xffffff } }); box(g, L, 0.6, 0.6, 0xc8ccd4, 0, yp, zz - h * 0.03, { ns: 1, m: { shininess: 120, specular: 0xffffff } });
+    box(g, 2.4, 1.4, 2.8, 0xff8ac0, L / 2 + 1, yp, zz + h * 0.015); box(g, 1.4, 0.8, 2.4, 0xc8ccd4, -L / 2 - 0.6, yp, zz + h * 0.015, { ns: 1 }); }],
+  ['weddingdress', 'Wedding Dress', 'body', 80, (g, [y, z, w, d, h]) => { const Wt = 0xffffff, top = z - h * 0.15, tot = Math.max(3, top - 0.6), hk = tot / 3; /* a white gown: lace bodice, a satin sash, a full skirt down to the ground and a train */
+    box(g, w + 0.7, d + 0.7, h * 0.6, 0xfdfdfd, 0, y, z + h * 0.15); for (const [x, zz] of [[-0.25, 0.3], [0.25, 0.3], [0, 0.15], [-0.15, 0.02], [0.15, 0.02]]) box(g, 1.2, 0.4, 1.2, 0xf0e4ec, x * w, y + d / 2 + 0.4, z + zz * h, { ns: 1 });
+    box(g, w + 0.9, d + 0.9, 1.2, 0xf4d8e4, 0, y, top + 0.4);
+    for (let k = 0; k < 3; k++) { const zc = top - hk * (k + 0.5); box(g, w + 2 + k * 3, d + 2 + k * 3, hk, Wt, 0, y, zc); box(g, w + 2.2 + k * 3, d + 2.2 + k * 3, 0.6, 0xf0e4ec, 0, y, zc - hk / 2 + 0.3, { ns: 1 }); }
+    box(g, w + 6, 10, 0.8, Wt, 0, y - (d + 8) / 2 - 5, 0.5); }],
   ['skis', 'Skis', 'feet', 70, (g, [y, z, w, d], r) => { const L = Math.max(26, d * 1.9), gap = Math.max(3, w * 0.24), skis = [];     // two skis (they make a pizza wedge when you stop)
     for (const e of [-1, 1]) { const sk = new THREE.Group(); sk.position.set(e * gap * Z, (y - 2) * Z, 0.6 * Z); g.add(sk); box(sk, 3, L, 1, 0x1d5fd8, 0, 2, 0); box(sk, 3, 3, 2, 0x1d5fd8, 0, L / 2 + 2.6, 1); box(sk, 3.6, 5, 2.6, 0x1d1d26, 0, 0, 1.4); sk.userData.side = e; sk.userData.pz = Math.atan2(gap * 0.95, L / 2 + 2); skis.push(sk); }
     r.userData.skis = (r.userData.skis || []).concat(skis); }],
@@ -2174,8 +2552,20 @@ function buildCharacter(skinId, gearIds, live) {
     if (it.slot === 'head') r.userData.hat.forEach(m => { m.visible = false; });
     it.make((it.slot === 'head' || it.slot === 'face') && r.userData.headG || g, a, r); // a head that moves (the rooster's) takes its hats and glasses with it
   }
+  if (r.userData.xray) applyXray(r);
   snapPose(r);
   return r;
+}
+const XRAY_SKIN = new THREE.MeshBasicMaterial({ color: 0x5ab8ff, transparent: true, opacity: 0.26, depthWrite: false }), XRAY_BONE = new THREE.MeshBasicMaterial({ color: 0xf2fbff }), XRAY_DARK = new THREE.MeshBasicMaterial({ color: 0x0a2a44 });
+function applyXray(r) { /* the X-ray specs: the body turns see-through blue and the skeleton shows */
+  const ud = r.userData, A = ud.A, g = ud.rig, hg = ud.headG || g;
+  r.traverse(o => { if (o.isMesh && !o.userData.keepLook) { o.material = XRAY_SKIN; o.castShadow = false; } });
+  const bone = (p, w, d, h, x, y, z, m) => { const b = box(p, w, d, h, 0, x, y, z, { mat: m || XRAY_BONE, ns: 1 }); b.userData.keepLook = true; return b; };
+  const [hx, hy, ht, hw, hd] = A.h, [by, bz, bw, bd, bh] = A.b, ny = A.n[0], sw = Math.max(3, Math.min(hw, hd) * 0.55);
+  bone(hg, sw, sw, sw * 0.9, hx, hy, ht - sw * 0.65); for (const e of [-1, 1]) bone(hg, sw * 0.26, 0.6, sw * 0.26, hx + e * sw * 0.22, hy + sw / 2, ht - sw * 0.55, XRAY_DARK);
+  bone(g, 1.4, bd * 0.85, 1.4, 0, by, bz + bh * 0.15); for (let k = 0; k < 4; k++) bone(g, bw * 0.7, 0.8, 0.8, 0, by + bd * (0.25 - k * 0.15), bz + bh * 0.05); bone(g, bw * 0.5, 1.4, 1, 0, by - bd * 0.32, bz - bh * 0.28);
+  const z0 = bz + bh * 0.3, z1 = ht - sw * 1.1; if (z1 > z0 + 1) bone(g, 1.2, 1.2, z1 - z0, 0, (ny + hy) / 2, (z0 + z1) / 2);
+  for (const lg of ud.legs) { const h = lg.userData.h || 5; bone(lg, 0.9, 0.9, h * 0.9, 0, 0, -h / 2); }
 }
 function snapPose(r) { // remember how every part of the character looks at rest
   const ud = r.userData, parts = [], mats = new Map();
@@ -6828,7 +7218,7 @@ const MOVE = {
   cow: 'stomp', bull: 'stomp', dino: 'stomp', polarbear: 'stomp', yeti: 'stomp', elephant: 'stomp',
   bunny: 'bounce', frog: 'bounce', kangaroo: 'bounce', flea: 'bounce',
   santa: 'walk', frankenstein: 'walk', leprechaun: 'walk', clown: 'walk', gingerbread: 'walk', captain: 'walk', elf: 'walk', koala: 'walk',
-  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', snowboarder: 'walk', emu: 'sprint', sabretooth: 'gallop', longrooster: 'hop', platypus: 'scurry', friedchicken: 'hop', roastturkey: 'walk', skier: 'roll', grizzly: 'gallop', salamander: 'scurry', minieiffel: 'bounce', mime: 'walk', doubledecker: 'roll', phonebox: 'hobble', royalguard: 'march', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', junior: 'walk', bubi: 'walk', snail: 'crawl', turtle: 'plod',
+  nutcracker: 'march', robot: 'hobble', car: 'roll', policecar: 'roll', kiwi: 'sprint', balloondog: 'bounce', taxi: 'roll', snowboarder: 'walk', emu: 'sprint', sabretooth: 'gallop', longrooster: 'hop', platypus: 'scurry', friedchicken: 'hop', roastturkey: 'walk', skunk: 'scurry', armadillo: 'scurry', pufferfish: 'flop', chameleon: 'plod', aardvark: 'plod', alpaca: 'pronk', dodo: 'waddle', komodo: 'slither', spider: 'scurry', scorpion: 'scurry', lobster: 'scurry', orangutan: 'hobble', gorilla: 'stomp', raccoon: 'scurry', snowleopard: 'pounce', cheetah: 'gallop', lemur: 'bounce', porcupine: 'scurry', thimble: 'bounce', iron: 'glide', battleship: 'sway', racecar: 'roll', wheelbarrow: 'roll', boot: 'stomp', scottie: 'scurry', skier: 'roll', grizzly: 'gallop', salamander: 'scurry', minieiffel: 'bounce', mime: 'walk', doubledecker: 'roll', phonebox: 'hobble', royalguard: 'march', hamster: 'roll', statuelady: 'walk', pizzachef: 'walk', warthog: 'gallop', camel: 'gallop', reindeer: 'gallop', flamingo: 'strut', hyena: 'scurry', popcorn: 'bounce', jellyfish: 'float', goldengoose: 'fly', octopus: 'jiggle', trex: 'stomp', cowpoke: 'walk', parrot: 'fly', poodle: 'strut', horseknight: 'gallop', seaturtle: 'waddle', narwhal: 'flop', sloth: 'crawl', bee: 'fly', mermaid: 'flop', mariachi: 'walk', junior: 'walk', bubi: 'walk', snail: 'crawl', turtle: 'plod',
   fox: 'pounce', cat: 'pounce', tiger: 'pounce',
   capybara: 'scurry', beaver: 'scurry', monkey: 'scurry', squirrel: 'scurry', meerkat: 'scurry', chipmunk: 'scurry', crab: 'scuttle',
   alligator: 'slither', axolotl: 'slither', fish: 'flop', whale: 'flop',
@@ -6877,6 +7267,9 @@ function moveAnim(style, t, ud) {
     default: z = 20 * s; rig.scale.set(1 - 0.08 * s, 1 - 0.08 * s, 1 + 0.16 * s); legs.forEach(l => { l.rotation.x = -0.7 * s; }); flap(0.7 * s);
   }
   if (ud.fan) ud.fan.rotation.x = -0.25 - (style === 'strut' ? 0.75 * s : 0);
+  if (ud.ballet) { const sb = Math.sin(t * PI); /* in ballet shoes every hop is a dance step: a pirouette, then a grand jete */
+    if ((ud.bN || 0) % 2) { z = Math.max(z, 26 * sb); rig.rotation.set(-0.12 * sb, 0, 0); rig.scale.set(1, 1, 1); legs.forEach((l, i) => { l.rotation.x = (i % 2 ? -1.3 : 1.3) * sb; }); flap(2 * sb); }
+    else { z = Math.max(z, 14 * sb); rig.rotation.set(0, 0, t * PI * 2); rig.scale.set(1, 1, 1 + 0.08 * sb); legs.forEach((l, i) => { l.rotation.x = i ? 0 : -0.9 * sb; }); flap(1.6 * sb); } }
   return { z, p };
 }
 function settle(ud) { // ease the body back to rest between moves
@@ -6912,7 +7305,7 @@ function trailNote(i) { const g = new THREE.Group(), c = [0x9b5de5, 0x2b8ff0, 0x
 function trailHeart() { const g = new THREE.Group(), m = { ns: 1, m: { emissive: 0x6a1020 } }; for (const k of [-1, 1]) box(g, 2.2, 1, 2.2, 0xff3d6e, k * 1, 0, 1, m); const b = box(g, 2.6, 1, 2.6, 0xff3d6e, 0, 0, -0.4, m); b.rotation.y = PI / 4; return g; }
 function trailStar() { const g = new THREE.Group(), m = { ns: 1, m: { emissive: 0xaa8800 } }; box(g, 11, 1, 2, 0xffe066, 0, 0, 0, m); box(g, 2, 1, 11, 0xffe066, 0, 0, 0, m); const d = box(g, 4.4, 1.2, 4.4, 0xffffff, 0, 0, 0, { ns: 1, m: { emissive: 0xffffff } }); d.rotation.y = PI / 4; return g; }
 function feetFx() { // footwear makes itself heard (and seen) as you hop
-  const f = save.gear.feet; if (!f) return; const v = { heels: 'clack', chucks: 'sneaker', rainboots: 'splash', skates: 'swish', skis: 'swish', snowboard: 'whoosh' }[f]; if (v) voice(v);
+  const f = save.gear.feet; if (!f) return; const v = { heels: 'clack', chucks: 'sneaker', rainboots: 'splash', skates: 'swish', skis: 'swish', snowboard: 'whoosh', clogs: 'clop', ballet: 'twinkle' }[f]; if (v) voice(v); if (f === 'ballet') P.mesh.userData.bN = (P.mesh.userData.bN || 0) + 1;
   if (save.fancy) { const col = { rainboots: 0x8ad0f0, skates: 0xeaf6ff, skis: 0xffffff, snowboard: 0xffffff }[f]; if (col) for (let i = 0; i < 6; i++) particle(P.x, P.y, P.z + 1, col, 0.16, 0.14, 500, 0.8); }
 }
 function trailFx(kind, x0, y0, x1, y1, z) { // the trails you can wear: footprints, a rainbow, bubbles or confetti
@@ -7649,6 +8042,13 @@ function voice(n) {
     chirp: () => { T(2200, 0.05); T(2600, 0.05, { when: 0.07 }); },
     zap: () => T(1400, 0.15, { type: 'square', to: 300 }),
     ding: () => T(1600, 0.35, { type: 'triangle' }),
+    peck: () => { for (let k = 0; k < 10; k++) T(1700, 0.025, { type: 'square', v: 0.05, when: k * 0.06 }); },
+    hum: () => { T(196, 0.7, { type: 'sine', to: 220, v: 0.09 }); T(220, 0.6, { type: 'sine', to: 196, v: 0.08, when: 0.7 }); },
+    hiss: () => T(3200, 0.5, { type: 'sawtooth', to: 2600, v: 0.025 }),
+    thump: () => { for (let k = 0; k < 6; k++) T(90, 0.1, { type: 'sine', to: 60, v: 0.14, when: k * 0.16 }); },
+    vroom: () => { T(90, 0.35, { type: 'sawtooth', to: 220, v: 0.07 }); T(220, 0.4, { type: 'sawtooth', to: 120, v: 0.06, when: 0.35 }); },
+    clop: () => { T(420, 0.05, { type: 'square', to: 300, v: 0.07 }); T(360, 0.05, { type: 'square', to: 260, v: 0.06, when: 0.09 }); },
+    zip: () => T(500, 0.45, { type: 'triangle', to: 1500 }),
     boom: () => { for (let i = 0; i < 3; i++) T(70, 0.18, { type: 'sine', to: 55, v: 0.12, when: i * 0.22 }); },
     crow: () => { T(520, 0.12, { type: 'square', to: 700 }); T(700, 0.12, { type: 'square', to: 760, when: 0.14 }); T(760, 0.12, { type: 'square', to: 820, when: 0.28 }); T(820, 0.4, { type: 'square', to: 560, when: 0.42 }); },
     slap: () => { T(160, 0.05, { type: 'square', v: 0.1 }); T(90, 0.08, { type: 'triangle', when: 0.04 }); },
@@ -7705,6 +8105,7 @@ const ACT = { // whole-body moves; k runs 0 → 1 over the action
 };
 // one line per character: what they do when you stand still (act), plus a sound and/or something that appears
 const TR = (act, opt = {}) => Object.assign({ act }, opt);
+const BALLET_TR = TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.4), L = c.ud.legs; c.rig.position.z = 2.5 * s * Z; c.rig.rotation.z = c.k * PI * 2; if (L.length) L[L.length > 2 ? 2 : 0].rotation.x = -1.4 * s; c.ud.wings.forEach((w, i) => { w.rotation.y = (i % 2 ? -1 : 1) * 2.3 * s; }); }, { say: 'twinkle', sym: ['BRAVO!', '#ff8ac0'], dur: 2000 }); /* in ballet shoes: an arabesque and a pirouette on tiptoe */
 const TRAITS = {
   chicken: TR(c => ACT.peck(c), { say: 'cluck' }),
   pig: TR(c => { const a = Math.sin(c.k * PI * 4) * 0.9 * Math.sin(c.k * PI); c.rig.rotation.y = a; c.rig.position.z = Math.abs(Math.sin(a)) * 6 * Z; /* rolls from side to side in the mud, never under it */ if (c.k > 0.3 && Math.random() < 0.3) puff(c, 0, 0, 2, 0x6b4a2e, 1, 0.15, 0.1); }, { say: 'oink', dur: 1300 }),
@@ -7798,6 +8199,35 @@ const TRAITS = {
   platypus: TR(c => { const tl = c.ud.tail; if (tl) tl.rotation.x = Math.max(0, Math.sin(c.k * PI * 3)) * 0.9; if (c.k > 0.3 && c.k < 0.36) puff(c, 0, -14, 2, 0x8ad0f0, 6, 0.14, 0.2, 600, 1.2); }, { say: 'slap', sym: ['SLAP!', '#7a5232'], dur: 1300 }), // slaps its tail
   friedchicken: TR(c => { ACT.shake(c, 0.05, 0.25); if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 10, 0, 22, 0xf4f4f4, 1, 0.04, 0.08, 1200, 2); if (Math.random() < 0.2) puff(c, 0, 4, 10, 0xc8861e, 1, 0.12, 0.1, 600, 0.8); }, { say: 'sizzle', sym: ['SIZZLE!', '#c8861e'], dur: 1600 }), // still sizzling: steam and crumbs
   roastturkey: TR(c => { ACT.wiggle(c); if (Math.random() < 0.6) puff(c, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 8, 26, 0xf4f4f4, 1, 0.04, 0.09, 1300, 2.2); }, { say: 'sizzle', sym: ['STEAMING HOT!', '#b8661e'], dur: 1700 }), // wobbles like jelly, steaming
+  skunk: TR(c => { const tl = c.ud.tail, s = Math.sin(c.k * PI); if (tl) tl.rotation.x = -0.35 + 0.35 * s + Math.sin(c.t * 0.05) * 0.1 * s; if (c.k > 0.3 && Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 10, -12, 18, 0x9acd32, 1, 0.05, 0.05, 1500, 2.4); }, { say: 'fart', sym: ['P-U!', '#7cb342'], dur: 1800 }), // raises its tail and lets off a green stink cloud
+  armadillo: TR(c => { const s = Math.sin(c.k * PI), b = Math.min(1, s * 1.6); c.rig.scale.set(1 + 0.1 * b, 1 - 0.38 * b, 1 - 0.1 * b); c.rig.rotation.y = Math.sin(c.k * PI * 4) * 0.55 * b; c.rig.position.z = Math.abs(Math.sin(c.rig.rotation.y)) * 6 * Z; }, { say: 'squeak', sym: ['ROLL UP!', '#a89478'], dur: 1600 }), // curls up into a ball and rocks
+  pufferfish: TR(c => { const p = c.ud.puff, s = Math.min(1, Math.sin(c.k * PI) * 1.5); if (p) { p.scale.setScalar(1 + 0.55 * s); p.position.z = (9 + 4 * s) * Z; } if (Math.random() < 0.2) puff(c, 0, 10, 12, 0xbfe8ff, 1, 0.05, 0.12, 700, 1); }, { say: 'bubble', sym: ['PUFF!', '#e8c860'], dur: 1700 }), // blows itself up like a spiky balloon
+  chameleon: TR(c => { const s = Math.sin(c.k * PI); for (const m of c.ud.chamMats || []) { if (s > 0.08 && c.k < 0.8) m.color.setHSL((c.k * 1.8 + m.userData.o) % 1, 0.7, 0.52); else m.color.setHex(m.userData.c0); } const tg = c.ud.tongue; if (tg) { const f = c.k > 0.78 && c.k < 0.98 ? Math.sin((c.k - 0.78) / 0.2 * PI) : 0; tg.scale.y = 1 + 22 * f; tg.position.y = (14.5 + 11 * f) * Z; } }, { say: 'twinkle', sym: ['NOW YOU SEE ME!', '#5cb85c'], dur: 2400, move: c => (c.ud.chamMats || []).forEach(m => m.color.setHex(m.userData.c0)) }), // cycles through the colours, then shoots out its tongue
+  woodpecker: TR(c => { ACT.peck(c, 0.35, 12); if (Math.random() < 0.3) puff(c, 0, 14, 18, 0xa8784a, 1, 0.12, 0.12, 500, 0.8); }, { say: 'peck', sym: ['RAT-A-TAT!', '#d62828'], dur: 1400 }), // drums so fast the wood chips fly
+  aardvark: TR(c => { ACT.graze(c); const tg = c.ud.tongue; if (tg) { const f = Math.max(0, Math.sin(c.k * PI * 5)) * Math.sin(c.k * PI); tg.scale.y = 1 + 9 * f; tg.position.y = (23.4 + 4.5 * f) * Z; } if (Math.random() < 0.25) puff(c, (Math.random() - 0.5) * 8, 26, 1, 0x1d1d26, 1, 0.05, 0.03, 600, 0.5); }, { say: 'snort', sym: ['SLURP!', '#c8a898'], dur: 1800 }), // snuffles the ground, licking up ants
+  alpaca: TR(c => { ACT.sway(c); ACT.wiggle(c); }, { say: 'hum', sym: ['HMMMM ♪', '#c8b48a'], dur: 1800 }), // hums to itself, fluff wobbling
+  dodo: TR(c => { ACT.look(c); ACT.flap(c); }, { say: 'honk', sym: ['NOT EXTINCT!', '#6a7688'], dur: 1600 }),
+  kookaburra: TR(c => { ACT.rear(c, 0.25); c.rig.rotation.y = Math.sin(c.t * 0.06) * 0.1 * Math.sin(c.k * PI); ACT.flap(c); }, { say: 'laugh', sym: ['HA-HA-HA-HA!', '#7a5a3a'], dur: 1800 }), // throws its head back and laughs
+  komodo: TR(c => { const s = Math.sin(c.k * PI), tg = c.ud.tongue, tl = c.ud.tail; if (tg) tg.scale.y = 0.01 + Math.max(0, Math.sin(c.k * PI * 6)) * 1.4 * s; if (tl) tl.rotation.z = Math.sin(c.t * 0.01) * 0.35 * s; }, { say: 'hiss', sym: ['HISSS!', '#7a6a4a'], dur: 1600 }), // flicks its forked tongue and swishes its tail
+  spider: TR(c => { const s = Math.sin(c.k * PI); if (c.ud.thread) c.ud.thread.visible = s > 0.02; c.rig.position.z = s * 20 * Z; c.ud.legs.forEach((l, i) => { l.rotation.x = Math.sin(c.t * 0.03 + i) * 0.3 * s; }); }, { say: 'zip', sym: ['WHEEE!', '#5a3a2a'], dur: 1800 }), // climbs up its silk thread and drops back down
+  scorpion: TR(c => { const tl = c.ud.tail, f = Math.max(0, Math.sin(c.k * PI * 2)); if (tl) tl.rotation.x = -0.7 * f; for (const cl of c.ud.claws || []) cl.rotation.z = cl.userData.s * 0.4 * Math.sin(c.k * PI); }, { say: 'zap', sym: ['STING!', '#b8742a'], dur: 1300 }), // strikes with its stinger
+  lobster: TR(c => { const s = Math.sin(c.k * PI); for (const cl of c.ud.claws || []) { cl.rotation.x = 0.6 * s; cl.rotation.z = cl.userData.s * Math.abs(Math.sin(c.k * PI * 4)) * 0.5; } }, { say: 'chomp', sym: ['SNAP SNAP!', '#d8342a'], dur: 1500 }), // raises and snaps its big claws
+  orangutan: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.5); c.ud.wings.forEach(w => { w.rotation.y = -w.userData.s * 2.6 * s; w.rotation.x = Math.sin(c.t * 0.02) * 0.3 * s; }); ACT.sway(c); }, { say: 'squeak', sym: ['OOK OOK!', '#c8581e'], dur: 1800 }), // stretches its long arms way up over its head
+  gorilla: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6); c.ud.wings.forEach(w => { const beat = Math.max(0, Math.sin(c.t * 0.03 + (w.userData.s > 0 ? 0 : PI))); w.rotation.x = (1.2 + 0.5 * beat) * s; w.rotation.y = w.userData.s * 0.6 * s; }); ACT.rear(c, 0.12); }, { say: 'thump', sym: ['THUMP THUMP!', '#3a3a44'], dur: 1700 }), // beats its chest
+  toucan: TR(c => { const be = c.ud.berry; if (be) { be.visible = c.k > 0.1 && c.k < 0.85; const q = Math.min(1, Math.max(0, (c.k - 0.1) / 0.75)); be.position.z = (23 + 20 * Math.sin(q * PI)) * Z; be.position.y = (16 - 4 * q) * Z; } c.rig.rotation.x = 0.25 * Math.sin(c.k * PI); }, { say: 'chirp', sym: ['GULP!', '#ff9f1c'], dur: 1600 }), // tosses a berry up and catches it
+  raccoon: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.5 * s; c.rig.position.z = 3 * s * Z; if (L[0] && L[1]) { L[0].rotation.x = (1.3 + Math.sin(c.t * 0.05) * 0.3) * s; L[1].rotation.x = (1.3 - Math.sin(c.t * 0.05) * 0.3) * s; } if (Math.random() < 0.25) puff(c, 0, 14, 12, 0x7ac8f0, 1, 0.08, 0.08, 500, 0.7); }, { say: 'squeak', sym: ['SCRUB SCRUB!', '#6a6a72'], dur: 1700 }), // sits up and washes its hands
+  snowleopard: TR(c => { const tl = c.ud.tail, s = Math.sin(c.k * PI); if (tl) { tl.rotation.z = 1.6 * s; tl.rotation.x = 0.3 * s; } ACT.squat(c, 0.12); if (Math.random() < 0.25) puff(c, (Math.random() - 0.5) * 30, (Math.random() - 0.5) * 20, 34, 0xffffff, 1, 0.02, -0.04, 1400, 0.9); }, { say: 'meow', sym: ['PURRR...', '#8a8a92'], dur: 1900 }), // curls its huge tail around itself as snow falls
+  cheetah: TR(c => { const s = Math.sin(c.k * PI); c.ud.legs.forEach((l, i) => { l.rotation.x = (i < 2 ? -1 : 1) * Math.sin(c.t * 0.07) * 0.9 * s; }); c.rig.rotation.x = Math.sin(c.t * 0.07) * 0.1 * s; if (Math.random() < 0.4) puff(c, (Math.random() - 0.5) * 8, -12, 2, 0xc8a878, 1, 0.1, 0.06, 500, 1.2); }, { say: 'whoosh', sym: ['ZOOM!', '#e0b050'], dur: 1300 }), // sprints on the spot in a cloud of dust
+  lemur: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.85 * s; c.rig.position.z = 5 * s * Z; if (L[0] && L[1]) { L[0].rotation.y = 1.3 * s; L[1].rotation.y = -1.3 * s; } }, { say: 'chirp', sym: ['AHH, SUN!', '#ffb000'], dur: 2000 }), // sits up with its arms out to sunbathe
+  porcupine: TR(c => { const q = c.ud.quills, s = Math.min(1, Math.sin(c.k * PI) * 1.6); if (q) { q.scale.set(1 + 0.15 * s, 1 + 0.15 * s, 1 + 0.35 * s); q.children.forEach(m => { m.rotation.x = m.userData.rx * (1 - s); }); } ACT.shake(c, 0.15, 0.08); }, { say: 'snort', sym: ['BACK OFF!', '#6a4a32'], dur: 1500 }), // its quills stand on end
+  thimble: TR(c => { ACT.spin(c); c.rig.position.z = Math.abs(Math.sin(c.k * PI * 3)) * 4 * Z; }, { say: 'clack', sym: ['TAP TAP!', '#e84a8a'], dur: 1300 }),
+  iron: TR(c => { c.rig.position.y = Math.sin(c.k * PI * 4) * 4 * Z; if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 6, 6, 2, 0xf4f4f4, 1, 0.06, 0.14, 900, 1.6); }, { say: 'sizzle', sym: ['PSSSHH!', '#3a86ff'], dur: 1600 }), // irons back and forth in clouds of steam
+  battleship: TR(c => { const s = Math.sin(c.k * PI); for (const tr of c.ud.turrets || []) tr.rotation.z = 0.7 * s * tr.userData.d; if (c.k > 0.45 && c.k < 0.52) for (const y of [14, -15]) puff(c, 0, y, 9, 0x8a8a8a, 4, 0.12, 0.14, 800, 1.6); }, { say: 'boom', sym: ['BOOM!', '#c0392b'], dur: 1500 }), // swings its turrets round and fires
+  racecar: TR(c => { c.rig.rotation.y = Math.sin(c.t * 0.12) * 0.04 * Math.sin(c.k * PI); c.rig.rotation.x = -0.05 * Math.sin(c.k * PI); if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 6, -14, 5, 0x9a9a9a, 1, 0.08, 0.06, 600, 1.2); }, { say: 'vroom', sym: ['VROOM!', '#d62828'], dur: 1400 }), // revs its engine
+  wheelbarrow: TR(c => { const s = Math.sin(c.k * PI); c.rig.rotation.x = -0.35 * s; c.rig.position.z = 4 * s * Z; if (s > 0.6 && Math.random() < 0.6) puff(c, (Math.random() - 0.5) * 8, 12, 10, 0x6b4a2e, 1, 0.1, 0.05, 700, 1.2); }, { say: 'whoosh', sym: ['DUMP!', '#6b4a2e'], dur: 1500 }), // tips forward and dumps its dirt
+  tophatpiece: TR(c => { const bn = c.ud.bunny, s = Math.min(1, Math.sin(c.k * PI) * 1.4); if (bn) { bn.visible = s > 0.05; bn.position.z = (14 + 10 * s) * Z; } if (c.k > 0.2 && c.k < 0.3) puff(c, 0, 0, 24, 0xffd23f, 3, 0.15, 0.2, 700, 1); }, { say: 'twinkle', sym: ['TA-DA!', '#d62828'], dur: 1800 }), // a rabbit pops out of the hat
+  boot: TR(c => { ACT.hop(c, 8); if (Math.abs(Math.sin(c.k * PI * 2)) < 0.08 && c.k > 0.2) puff(c, 0, 0, 1, 0xc8b08a, 3, 0.15, 0.06, 500, 1.4); }, { say: 'stamp', sym: ['STOMP!', '#8b5a2b'], dur: 1300 }),
+  scottie: TR(c => { const s = Math.sin(c.k * PI), L = c.ud.legs; c.rig.rotation.x = -0.25 * s; if (L[0] && L[1]) { L[0].rotation.x = Math.sin(c.t * 0.06) * s; L[1].rotation.x = -Math.sin(c.t * 0.06) * s; } if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 6, -6, 2, 0x6b4a2e, 1, 0.14, 0.14, 600, 1); }, { say: 'woof', sym: ['DIG DIG!', '#6b4a2e'], dur: 1500 }), // digs, sending dirt flying
   snowboarder: TR(c => { ACT.hop(c, 12); c.rig.rotation.z = Math.sin(c.k * PI) > 0.2 ? Math.min(1, (c.k - 0.1) / 0.8) * PI * 2 : 0; }, { say: 'whoosh', sym: ['OLLIE!', '#2ec4b6'], dur: 1300 }), // an ollie with a spin
   skier: TR(c => { ACT.wiggle(c); (c.ud.wings || []).forEach((w, k) => { w.rotation.x = -Math.abs(Math.sin(c.k * PI * 3 + k)) * 0.8; }); }, { say: 'whoosh', sym: ['SWOOSH!', '#e63946'], dur: 1400 }), // plants the poles
   grizzly: TR(c => ACT.rear(c, 0.6), { say: 'roar', sym: ['ROAR!', '#7a4e2c'], dur: 1300 }),
@@ -7848,12 +8278,13 @@ function gearAnim(ud, t, moving) { // gear that moves: the knight's visor, the m
   if (moving) ud.lastMove = t; const going = moving || t - (ud.lastMove || -1e9) < 450; // still counts as on the move between quick hops
   if (ud.board) { const b = ud.board; b.k = (b.k || 0) + ((going ? 1 : 0) - (b.k || 0)) * 0.25; b.g.rotation.z = (1 - b.k) * PI / 2; } // the snowboard stays on the snow: turned sideways to stop, pointing the way you go when moving
   if (ud.skis) { ud.skiA = (ud.skiA || 0) + ((going ? 0 : 1) - (ud.skiA || 0)) * 0.2; for (const sk of ud.skis) sk.rotation.z = sk.userData.side * ud.skiA * sk.userData.pz; } // stopped: the skis make a pizza wedge, tips together
+  if (ud.phones && !going && (ud.tAct === null || ud.tAct === undefined)) ud.rig.rotation.x = Math.sin(t * 0.012) * 0.07; // headphones on: nodding along to the beat
   if (ud.visor) ud.visor.rotation.x += ((moving ? 2.3 : 0) - ud.visor.rotation.x) * 0.15;
   if (ud.drips) for (const d of ud.drips) { const f = 0.3 + ((t * 0.00025 + d.userData.o) % 1) * 1.3; d.scale.z = f; d.position.z = (d.userData.z0 - d.userData.len * f / 2) * Z; }
 }
 function runTrait(root, ud, t, moving, local) {
   if (root) gearAnim(ud, t, moving);
-  const T = TRAITS[ud.id]; if (!T || !root) return;
+  const T = ud.ballet ? BALLET_TR : TRAITS[ud.id]; if (!T || !root) return;
   if (moving) { if (ud.tAct !== null && ud.tAct !== undefined) restorePose(ud); ud.still = t; ud.tAct = null; if (T.move) T.move(tctx(root, ud, t, 0, false, local)); return; } // cut short by moving: back to normal first
   if (ud.still === undefined) ud.still = t;
   if (ud.tAct === null || ud.tAct === undefined) {
@@ -8914,7 +9345,7 @@ function mazePath(l0, c0) { // breadth-first search over rows and columns, boxes
 if (TEST) { // test mode: unlock every character, piece of gear and world
   save.owned = SKINS.map(x => x.id); save.gearOwned = GEAR.map(x => x.id); save.worlds = WORLDS.map(x => x.id);
   save.coins = Math.max(save.coins, 9999); save.gift = ''; persist();
-  window.__hop = { lanes: () => lanes.slice(0, 30).map(L => [L.type, ...(L.type === 'road' || L.type === 'river' ? L.items.map(v => Math.round(v.position.x)) : []), L.train ? (L.active ? Math.round(L.train.position.x) : L.warn ? 'w' : '-') : '', ...(L.pads ? L.pads.map(p => (p.phase || 'p')[0]) : [])]), gt: () => gt, state: () => state, rv: () => [...RIV.values()].map(R => ({ nick: R.nick, lane: R.lane, x: Math.round(R.x), st: R.st, sc: R.sc })), stand: () => standings().map(e => [e.nick, e.place, e.sc, e.st]), paid: () => MPG && MPG.paid, me: () => ({ lane: P.lane, x: Math.round(P.x), score }), out: () => MPG && MPG.result, move: d => tryMove(d), shadowBox: () => { const c = sun.shadow.camera; return [c.left, c.right, c.bottom, c.top].map(Math.round); }, camlog: () => new Promise(res => { const out = []; const f = () => { out.push([Math.round(performance.now()), +camT.y.toFixed(1), +P.y.toFixed(1), +camera.position.y.toFixed(1), Math.round(gt)]); if (out.length < 40) requestAnimationFrame(f); else res(out); }; tryMove('up'); requestAnimationFrame(f); }), showcase3: () => { const g = new THREE.Group(); const a = PressUnit(), b = PressUnit(), c = HammerUnit(), d = HammerUnit(); a.userData.pose(1); b.userData.pose(0); c.userData.pose(1); d.userData.pose(0); a.position.set(colX(MID - 3), 3 * LW, TOP.grass * Z); b.position.set(colX(MID + 2), 3 * LW, TOP.grass * Z); c.position.set(colX(MID - 3), 5 * LW, TOP.grass * Z); d.position.set(colX(MID + 2), 5 * LW, TOP.grass * Z); g.add(a, b, c, d); scene.add(g); camT.y = 3.5 * LW; return 1; }, hang: () => { const b = new THREE.Box3().setFromObject(eagle); return { hang: grabHang(), ez: eagle.position.z, min: b.min.z, max: b.max.z, sx: eagle.scale.x, kids: eagle.children.length }; }, grab: () => { save.god = false; die('eagle'); return 1; }, zdebug: () => { for (let r = 0; r < 40; r++) { const m = THEME.mansion.wall(); fixZ(m); m.updateMatrixWorld(true); const it = []; m.traverse(o => { if (o.isMesh) { o.geometry.computeBoundingBox(); it.push([o.material.color.getHexString(), o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld)]); } }); const n = fixZPass(m); if (n) return { n, parts: it.map(([c, b]) => c + ' ' + ['x','y','z'].map(a => b.min[a].toFixed(1) + '..' + b.max[a].toFixed(1)).join(' ')) }; } return 'clean'; }, zcheck: () => { const out = {}; for (const [id, T] of Object.entries(THEME)) for (const k of ['car', 'truck', 'train', 'floater', 'roller', 'wall', 'police']) { const f = T[k]; if (typeof f !== 'function') continue; let first = 0, again = 0; for (let r = 0; r < 12; r++) { const m = f(); if (!m || !m.isObject3D) continue; first += fixZ(m); again += fixZ(m); } out[id + '.' + k] = first + ' -> ' + again; } return out; }, showcase2: () => { const g = new THREE.Group(); const a = SleighTrain(), b = Elf({ row: true }), c = MansionWall(), d = MansionWall(), e = MansionWall(); a.position.set(-40 * Z, 3 * LW, TOP.road * Z); b.position.set(-60 * Z, 4.5 * LW, TOP.road * Z); [c, d, e].forEach((w, i) => w.position.set(colX(MID + 2 + i), 6 * LW, TOP.grass * Z)); g.add(a, b, c, d, e); scene.add(g); camT.y = 4.5 * LW; return 1; },
+  window.__hop = { acting: () => P.mesh.userData.tAct != null, lanes: () => lanes.slice(0, 30).map(L => [L.type, ...(L.type === 'road' || L.type === 'river' ? L.items.map(v => Math.round(v.position.x)) : []), L.train ? (L.active ? Math.round(L.train.position.x) : L.warn ? 'w' : '-') : '', ...(L.pads ? L.pads.map(p => (p.phase || 'p')[0]) : [])]), gt: () => gt, state: () => state, rv: () => [...RIV.values()].map(R => ({ nick: R.nick, lane: R.lane, x: Math.round(R.x), st: R.st, sc: R.sc })), stand: () => standings().map(e => [e.nick, e.place, e.sc, e.st]), paid: () => MPG && MPG.paid, me: () => ({ lane: P.lane, x: Math.round(P.x), score }), out: () => MPG && MPG.result, move: d => tryMove(d), shadowBox: () => { const c = sun.shadow.camera; return [c.left, c.right, c.bottom, c.top].map(Math.round); }, camlog: () => new Promise(res => { const out = []; const f = () => { out.push([Math.round(performance.now()), +camT.y.toFixed(1), +P.y.toFixed(1), +camera.position.y.toFixed(1), Math.round(gt)]); if (out.length < 40) requestAnimationFrame(f); else res(out); }; tryMove('up'); requestAnimationFrame(f); }), showcase3: () => { const g = new THREE.Group(); const a = PressUnit(), b = PressUnit(), c = HammerUnit(), d = HammerUnit(); a.userData.pose(1); b.userData.pose(0); c.userData.pose(1); d.userData.pose(0); a.position.set(colX(MID - 3), 3 * LW, TOP.grass * Z); b.position.set(colX(MID + 2), 3 * LW, TOP.grass * Z); c.position.set(colX(MID - 3), 5 * LW, TOP.grass * Z); d.position.set(colX(MID + 2), 5 * LW, TOP.grass * Z); g.add(a, b, c, d); scene.add(g); camT.y = 3.5 * LW; return 1; }, hang: () => { const b = new THREE.Box3().setFromObject(eagle); return { hang: grabHang(), ez: eagle.position.z, min: b.min.z, max: b.max.z, sx: eagle.scale.x, kids: eagle.children.length }; }, grab: () => { save.god = false; die('eagle'); return 1; }, zdebug: () => { for (let r = 0; r < 40; r++) { const m = THEME.mansion.wall(); fixZ(m); m.updateMatrixWorld(true); const it = []; m.traverse(o => { if (o.isMesh) { o.geometry.computeBoundingBox(); it.push([o.material.color.getHexString(), o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld)]); } }); const n = fixZPass(m); if (n) return { n, parts: it.map(([c, b]) => c + ' ' + ['x','y','z'].map(a => b.min[a].toFixed(1) + '..' + b.max[a].toFixed(1)).join(' ')) }; } return 'clean'; }, zcheck: () => { const out = {}; for (const [id, T] of Object.entries(THEME)) for (const k of ['car', 'truck', 'train', 'floater', 'roller', 'wall', 'police']) { const f = T[k]; if (typeof f !== 'function') continue; let first = 0, again = 0; for (let r = 0; r < 12; r++) { const m = f(); if (!m || !m.isObject3D) continue; first += fixZ(m); again += fixZ(m); } out[id + '.' + k] = first + ' -> ' + again; } return out; }, showcase2: () => { const g = new THREE.Group(); const a = SleighTrain(), b = Elf({ row: true }), c = MansionWall(), d = MansionWall(), e = MansionWall(); a.position.set(-40 * Z, 3 * LW, TOP.road * Z); b.position.set(-60 * Z, 4.5 * LW, TOP.road * Z); [c, d, e].forEach((w, i) => w.position.set(colX(MID + 2 + i), 6 * LW, TOP.grass * Z)); g.add(a, b, c, d, e); scene.add(g); camT.y = 4.5 * LW; return 1; },
     solve: () => { // test: walk the whole Cannery maze on paper (boxes only) and find the way to the EXIT
       if (!SPD || !SPD.exit) return null;
       while (lanes.length <= SPD.goal + 1) lanes.push(makeLane(lanes.length));
