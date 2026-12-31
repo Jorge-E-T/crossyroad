@@ -8290,12 +8290,13 @@ function gearAnim(ud, t, moving) { // gear that moves: the knight's visor, the m
 }
 function runTrait(root, ud, t, moving, local) {
   if (root) gearAnim(ud, t, moving);
-  const T = ud.ballet ? BALLET_TR : TRAITS[ud.id]; if (!T || !root) return;
+  const own = TRAITS[ud.id], pick = () => ud.ballet && (!own || (ud.bTurn || 0) % 2 === 0 && ud.bTurn) ? BALLET_TR : own; /* ballet shoes ADD a dance: the character's own move first, then a ballet move, taking turns */
+  let T = pick(); if (!T || !root) return;
   if (moving) { if (ud.tAct !== null && ud.tAct !== undefined) restorePose(ud); ud.still = t; ud.tAct = null; if (T.move) T.move(tctx(root, ud, t, 0, false, local)); return; } // cut short by moving: back to normal first
   if (ud.still === undefined) ud.still = t;
   if (ud.tAct === null || ud.tAct === undefined) {
     if (T.still) T.still(tctx(root, ud, t, 0, false, local));
-    if (!T.noAct && t - ud.still > 900 && (!ud.nextAct || t > ud.nextAct)) { ud.tAct = t; ud.nextAct = t + (T.dur || 1200) + 2400 + Math.random() * 1600; const c = tctx(root, ud, t, 0, true, local); if (T.say) say(c, T.say); if (T.sym) sym(c, T.sym[0], T.sym[1]); T.act(c); }
+    if (!T.noAct && t - ud.still > 900 && (!ud.nextAct || t > ud.nextAct)) { if (ud.ballet && own) { ud.bTurn = (ud.bTurn || 0) + 1; T = pick(); } ud.tAct = t; ud.nextAct = t + (T.dur || 1200) + 2400 + Math.random() * 1600; const c = tctx(root, ud, t, 0, true, local); if (T.say) say(c, T.say); if (T.sym) sym(c, T.sym[0], T.sym[1]); T.act(c); }
     else if (!ud.float && ud.rig.position.z !== 0) ud.rig.position.z *= 0.7;
     return;
   }
