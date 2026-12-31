@@ -413,6 +413,7 @@ scene.background = new THREE.Color(0x6cc6ee);
 
 const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 1, 12000); // the camera sits far back so tall things near the bottom of the screen are never cut off
 camera.rotation.set(50 * PI / 180, 20 * PI / 180, 10 * PI / 180);
+const CAM_ROT = camera.rotation.clone(); // the normal view angle: previews always use this, never Ski Mountain's tilted one
 const CAM_D = 1800, CAM_Y0 = -Math.tan(camera.rotation.x) * CAM_D, CAM_X0 = Math.tan(camera.rotation.y) * Math.sqrt(CAM_D ** 2 + CAM_Y0 ** 2);
 const camT = { x: 0, y: 0 };
 
@@ -759,7 +760,11 @@ function Spider() { /* a fuzzy tarantula on eight legs; it climbs its own silk t
     lg.userData.h = 7; r.userData.legs.push(lg); }
   box(g, 10, 11, 8, Br, 0, -6, 9); box(g, 4, 5, 0.6, Or, 0, -6, 13.3, { ns: 1 }); box(g, 8, 8, 6, Br, 0, 2.5, 8);
   for (const s of [-1, 1]) { box(g, 1.2, 1.2, 2.6, Or, s * 1.6, 6.8, 5.4); box(g, 1.4, 0.5, 1.4, 0x1d1d26, s * 1.4, 6.6, 9.6, { ns: 1 }); box(g, 0.8, 0.5, 0.8, 0x1d1d26, s * 3, 6.6, 10.4, { ns: 1 }); box(g, 0.5, 0.6, 0.5, 0xffffff, s * 1.2, 6.7, 10, { ns: 1 }); }
-  const th = box(g, 0.4, 0.4, 44, 0xf4f4f4, 0, -6, 35, { ns: 1 }); th.visible = false; r.userData.thread = th;
+  const web = new THREE.Group(); web.position.set(0, -3 * Z, 0.3 * Z); g.add(web); const parts = []; /* a web it spins on the ground around itself: spokes first, then rings */
+  const piece = (rot, w, y, at) => { const pv = new THREE.Group(); pv.rotation.z = rot; web.add(pv); const m = box(pv, w, w === 0.5 ? 24 : 0.5, 0.2, 0xf8f8f8, 0, y, 0, { ns: 1 }); m.visible = false; m.userData.at = at; parts.push(m); };
+  for (let i = 0; i < 8; i++) piece(i * PI / 4, 0.5, 12, 0.06 + i * 0.03);
+  for (let j = 0; j < 4; j++) { const rr = 6 + j * 5; for (let i = 0; i < 8; i++) piece(i * PI / 4 + PI / 8, 2 * rr * Math.sin(PI / 8) + 0.2, rr * Math.cos(PI / 8), 0.32 + (j * 8 + i) * 0.018); }
+  r.userData.web = parts;
   return A(r, [0, 2.5, 11, 8, 8], [6.5, 9.6, 8], [2.5, 11, 8, 8], [-2, 8.5, 10, 18, 8], [-6, 13, 10, 1]);
 }
 function clawPair(r, g, c, c2, y, z, sz) { /* two big pincers that can snap */
@@ -880,6 +885,7 @@ function Thimble() { /* a thimble with a dimpled top, a happy face and stubby le
   for (const z of [8.5, 12, 15.5, 18.5]) for (let k = 0; k < 14; k++) { const a = k / 14 * PI * 2, rr = 7.4 - (z - 4) / 16 * 1.4 + 0.05, x = Math.cos(a) * rr, y = Math.sin(a) * rr; if (y > 2 && Math.abs(x) < 5 && z < 17 && z > 9) continue; box(g, 0.8, 0.8, 0.8, C2, x, y, z, { ns: 1 }); }
   for (const s of [-1, 1]) { box(g, 2.2, 0.5, 2.6, 0xffffff, s * 2.4, 6.9, 14, { ns: 1 }); box(g, 1.2, 0.6, 1.6, 0x1d1d26, s * 2.4, 7.1, 13.6, { ns: 1 }); }
   box(g, 3.4, 0.5, 0.8, 0x7a1040, 0, 7.1, 10.6, { ns: 1 });
+  const nd = new THREE.Group(); nd.visible = false; g.add(nd); r.userData.needle = nd; box(nd, 0.8, 0.8, 16, 0xd8dde4, 0, 0, 8, { m: { shininess: 140, specular: 0xffffff } }); box(nd, 0.5, 0.5, 2, 0xd8dde4, 0, 0, -0.6); box(nd, 0.4, 2.4, 0.4, 0xd62828, 0, -1.2, 15.4, { ns: 1 }); /* a sewing needle with red thread */
   return A(r, [0, 0, 20.3, 12, 12], [7, 14, 12], [0, 18, 12, 12], [0, 12, 14, 14, 16], [-7, 12, 13]);
 }
 function Iron() { /* a steam iron: a pointed shiny sole plate, a handle on top and puffs of steam */
@@ -8200,16 +8206,16 @@ const TRAITS = {
   friedchicken: TR(c => { ACT.shake(c, 0.05, 0.25); if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 10, 0, 22, 0xf4f4f4, 1, 0.04, 0.08, 1200, 2); if (Math.random() < 0.2) puff(c, 0, 4, 10, 0xc8861e, 1, 0.12, 0.1, 600, 0.8); }, { say: 'sizzle', sym: ['SIZZLE!', '#c8861e'], dur: 1600 }), // still sizzling: steam and crumbs
   roastturkey: TR(c => { ACT.wiggle(c); if (Math.random() < 0.6) puff(c, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 8, 26, 0xf4f4f4, 1, 0.04, 0.09, 1300, 2.2); }, { say: 'sizzle', sym: ['STEAMING HOT!', '#b8661e'], dur: 1700 }), // wobbles like jelly, steaming
   skunk: TR(c => { const tl = c.ud.tail, s = Math.sin(c.k * PI); if (tl) tl.rotation.x = -0.35 + 0.35 * s + Math.sin(c.t * 0.05) * 0.1 * s; if (c.k > 0.3 && Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 10, -12, 18, 0x9acd32, 1, 0.05, 0.05, 1500, 2.4); }, { say: 'fart', sym: ['P-U!', '#7cb342'], dur: 1800 }), // raises its tail and lets off a green stink cloud
-  armadillo: TR(c => { const s = Math.sin(c.k * PI), b = Math.min(1, s * 1.6); c.rig.scale.set(1 + 0.1 * b, 1 - 0.38 * b, 1 - 0.1 * b); c.rig.rotation.y = Math.sin(c.k * PI * 4) * 0.55 * b; c.rig.position.z = Math.abs(Math.sin(c.rig.rotation.y)) * 6 * Z; }, { say: 'squeak', sym: ['ROLL UP!', '#a89478'], dur: 1600 }), // curls up into a ball and rocks
+  armadillo: TR(c => { const b = Math.min(1, Math.sin(c.k * PI) * 4), th = (c.k < 0.5 ? c.k * 2 : 2 - c.k * 2) * PI * 2 * Math.min(1, Math.max(0, (Math.sin(c.k * PI) - 0.15) * 1.6)), hc = 7.5; c.ud.legs.forEach(l => { l.scale.z = 1 - 0.9 * b; }); c.rig.scale.set(1, 1 - 0.3 * b, 1 + 0.12 * b); c.rig.rotation.x = -th; c.rig.position.y = (3 * th - hc * Math.sin(th)) * Z; c.rig.position.z = (hc - hc * Math.cos(th)) * Z; }, { say: 'squeak', sym: ['ROLL UP!', '#a89478'], dur: 2000 }), // tucks its legs in, rolls forward like a ball and rolls back
   pufferfish: TR(c => { const p = c.ud.puff, s = Math.min(1, Math.sin(c.k * PI) * 1.5); if (p) { p.scale.setScalar(1 + 0.55 * s); p.position.z = (9 + 4 * s) * Z; } if (Math.random() < 0.2) puff(c, 0, 10, 12, 0xbfe8ff, 1, 0.05, 0.12, 700, 1); }, { say: 'bubble', sym: ['PUFF!', '#e8c860'], dur: 1700 }), // blows itself up like a spiky balloon
   chameleon: TR(c => { const s = Math.sin(c.k * PI); for (const m of c.ud.chamMats || []) { if (s > 0.08 && c.k < 0.8) m.color.setHSL((c.k * 1.8 + m.userData.o) % 1, 0.7, 0.52); else m.color.setHex(m.userData.c0); } const tg = c.ud.tongue; if (tg) { const f = c.k > 0.78 && c.k < 0.98 ? Math.sin((c.k - 0.78) / 0.2 * PI) : 0; tg.scale.y = 1 + 22 * f; tg.position.y = (14.5 + 11 * f) * Z; } }, { say: 'twinkle', sym: ['NOW YOU SEE ME!', '#5cb85c'], dur: 2400, move: c => (c.ud.chamMats || []).forEach(m => m.color.setHex(m.userData.c0)) }), // cycles through the colours, then shoots out its tongue
-  woodpecker: TR(c => { ACT.peck(c, 0.35, 12); if (Math.random() < 0.3) puff(c, 0, 14, 18, 0xa8784a, 1, 0.12, 0.12, 500, 0.8); }, { say: 'peck', sym: ['RAT-A-TAT!', '#d62828'], dur: 1400 }), // drums so fast the wood chips fly
+  woodpecker: TR(c => { const env = Math.min(1, Math.sin(c.k * PI) * 2.2), dr = Math.abs(Math.sin(c.k * PI * 14)); c.rig.rotation.x = -(0.95 + 0.22 * dr) * env; c.rig.position.y = -3 * env * Z; if (env > 0.9 && dr > 0.9 && Math.random() < 0.6) puff(c, (Math.random() - 0.5) * 4, 15, 1, 0xa8784a, 2, 0.14, 0.12, 500, 0.8); }, { say: 'peck', sym: ['RAT-A-TAT!', '#d62828'], dur: 1800 }), // bends right down and drills the ground with its beak, chips flying
   aardvark: TR(c => { ACT.graze(c); const tg = c.ud.tongue; if (tg) { const f = Math.max(0, Math.sin(c.k * PI * 5)) * Math.sin(c.k * PI); tg.scale.y = 1 + 9 * f; tg.position.y = (23.4 + 4.5 * f) * Z; } if (Math.random() < 0.25) puff(c, (Math.random() - 0.5) * 8, 26, 1, 0x1d1d26, 1, 0.05, 0.03, 600, 0.5); }, { say: 'snort', sym: ['SLURP!', '#c8a898'], dur: 1800 }), // snuffles the ground, licking up ants
   alpaca: TR(c => { ACT.sway(c); ACT.wiggle(c); }, { say: 'hum', sym: ['HMMMM ♪', '#c8b48a'], dur: 1800 }), // hums to itself, fluff wobbling
   dodo: TR(c => { ACT.look(c); ACT.flap(c); }, { say: 'honk', sym: ['NOT EXTINCT!', '#6a7688'], dur: 1600 }),
   kookaburra: TR(c => { ACT.rear(c, 0.25); c.rig.rotation.y = Math.sin(c.t * 0.06) * 0.1 * Math.sin(c.k * PI); ACT.flap(c); }, { say: 'laugh', sym: ['HA-HA-HA-HA!', '#7a5a3a'], dur: 1800 }), // throws its head back and laughs
   komodo: TR(c => { const s = Math.sin(c.k * PI), tg = c.ud.tongue, tl = c.ud.tail; if (tg) tg.scale.y = 0.01 + Math.max(0, Math.sin(c.k * PI * 6)) * 1.4 * s; if (tl) tl.rotation.z = Math.sin(c.t * 0.01) * 0.35 * s; }, { say: 'hiss', sym: ['HISSS!', '#7a6a4a'], dur: 1600 }), // flicks its forked tongue and swishes its tail
-  spider: TR(c => { const s = Math.sin(c.k * PI); if (c.ud.thread) c.ud.thread.visible = s > 0.02; c.rig.position.z = s * 20 * Z; c.ud.legs.forEach((l, i) => { l.rotation.x = Math.sin(c.t * 0.03 + i) * 0.3 * s; }); }, { say: 'zip', sym: ['WHEEE!', '#5a3a2a'], dur: 1800 }), // climbs up its silk thread and drops back down
+  spider: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 3); for (const m of c.ud.web || []) m.visible = c.k > m.userData.at && c.k < 0.97; c.ud.legs.forEach((l, i) => { const back = i >= 4, ph = c.t * (back ? 0.025 : 0.012) + i * 1.7; l.rotation.x = Math.sin(ph) * (back ? 0.55 : 0.12) * s; l.rotation.y = Math.cos(ph) * (back ? 0.35 : 0.05) * s; }); c.rig.position.z = Math.abs(Math.sin(c.t * 0.012)) * 0.6 * s * Z; }, { say: 'twinkle', sym: ['SPIN SPIN!', '#5a3a2a'], dur: 3200 }), // stays put, working its back legs as a web grows on the ground around it
   scorpion: TR(c => { const tl = c.ud.tail, f = Math.max(0, Math.sin(c.k * PI * 2)); if (tl) tl.rotation.x = -0.7 * f; for (const cl of c.ud.claws || []) cl.rotation.z = cl.userData.s * 0.4 * Math.sin(c.k * PI); }, { say: 'zap', sym: ['STING!', '#b8742a'], dur: 1300 }), // strikes with its stinger
   lobster: TR(c => { const s = Math.sin(c.k * PI); for (const cl of c.ud.claws || []) { cl.rotation.x = 0.6 * s; cl.rotation.z = cl.userData.s * Math.abs(Math.sin(c.k * PI * 4)) * 0.5; } }, { say: 'chomp', sym: ['SNAP SNAP!', '#d8342a'], dur: 1500 }), // raises and snaps its big claws
   orangutan: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.5); c.ud.wings.forEach(w => { w.rotation.y = -w.userData.s * 2.6 * s; w.rotation.x = Math.sin(c.t * 0.02) * 0.3 * s; }); ACT.sway(c); }, { say: 'squeak', sym: ['OOK OOK!', '#c8581e'], dur: 1800 }), // stretches its long arms way up over its head
@@ -8220,7 +8226,7 @@ const TRAITS = {
   cheetah: TR(c => { const s = Math.sin(c.k * PI); c.ud.legs.forEach((l, i) => { l.rotation.x = (i < 2 ? -1 : 1) * Math.sin(c.t * 0.07) * 0.9 * s; }); c.rig.rotation.x = Math.sin(c.t * 0.07) * 0.1 * s; if (Math.random() < 0.4) puff(c, (Math.random() - 0.5) * 8, -12, 2, 0xc8a878, 1, 0.1, 0.06, 500, 1.2); }, { say: 'whoosh', sym: ['ZOOM!', '#e0b050'], dur: 1300 }), // sprints on the spot in a cloud of dust
   lemur: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.85 * s; c.rig.position.z = 5 * s * Z; if (L[0] && L[1]) { L[0].rotation.y = 1.3 * s; L[1].rotation.y = -1.3 * s; } }, { say: 'chirp', sym: ['AHH, SUN!', '#ffb000'], dur: 2000 }), // sits up with its arms out to sunbathe
   porcupine: TR(c => { const q = c.ud.quills, s = Math.min(1, Math.sin(c.k * PI) * 1.6); if (q) { q.scale.set(1 + 0.15 * s, 1 + 0.15 * s, 1 + 0.35 * s); q.children.forEach(m => { m.rotation.x = m.userData.rx * (1 - s); }); } ACT.shake(c, 0.15, 0.08); }, { say: 'snort', sym: ['BACK OFF!', '#6a4a32'], dur: 1500 }), // its quills stand on end
-  thimble: TR(c => { ACT.spin(c); c.rig.position.z = Math.abs(Math.sin(c.k * PI * 3)) * 4 * Z; }, { say: 'clack', sym: ['TAP TAP!', '#e84a8a'], dur: 1300 }),
+  thimble: TR(c => { const nd = c.ud.needle, q = Math.abs(Math.sin(c.k * PI * 3)), hit = q < 0.12; if (nd) { nd.visible = c.k > 0.04 && c.k < 0.96; nd.position.z = (21.5 + 14 * q) * Z; } c.rig.scale.set(1 + (hit ? 0.06 : 0), 1 + (hit ? 0.06 : 0), 1 - (hit ? 0.1 : 0)); if (hit && Math.random() < 0.5) puff(c, 0, 0, 21, 0xfff4a0, 2, 0.15, 0.1, 300, 0.6); }, { say: 'clack', sym: ['TINK TINK!', '#e84a8a'], dur: 1800 }), // a needle jabs down and bounces off its dimpled top
   iron: TR(c => { c.rig.position.y = Math.sin(c.k * PI * 4) * 4 * Z; if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 6, 6, 2, 0xf4f4f4, 1, 0.06, 0.14, 900, 1.6); }, { say: 'sizzle', sym: ['PSSSHH!', '#3a86ff'], dur: 1600 }), // irons back and forth in clouds of steam
   battleship: TR(c => { const s = Math.sin(c.k * PI); for (const tr of c.ud.turrets || []) tr.rotation.z = 0.7 * s * tr.userData.d; if (c.k > 0.45 && c.k < 0.52) for (const y of [14, -15]) puff(c, 0, y, 9, 0x8a8a8a, 4, 0.12, 0.14, 800, 1.6); }, { say: 'boom', sym: ['BOOM!', '#c0392b'], dur: 1500 }), // swings its turrets round and fires
   racecar: TR(c => { c.rig.rotation.y = Math.sin(c.t * 0.12) * 0.04 * Math.sin(c.k * PI); c.rig.rotation.x = -0.05 * Math.sin(c.k * PI); if (Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 6, -14, 5, 0x9a9a9a, 1, 0.08, 0.06, 600, 1.2); }, { say: 'vroom', sym: ['VROOM!', '#d62828'], dur: 1400 }), // revs its engine
@@ -8407,7 +8413,7 @@ function initHero() {
   const s = new THREE.Scene();
   s.add(new THREE.HemisphereLight(0xffffff, 0x9bb070, 0.7));
   const dl = new THREE.DirectionalLight(0xfff3dc, 0.6); dl.position.set(-120, -160, 300); s.add(dl);
-  const c = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 5000); c.rotation.copy(camera.rotation);
+  const c = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 5000); c.rotation.copy(CAM_ROT);
   c.position.set(CAM_X0 * 0.6, CAM_Y0 * 0.6, CAM_D * 0.6 + 30);
   const sh = new THREE.Mesh(new THREE.CircleGeometry(9 * Z, 20), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.18 }));
   sh.position.z = 0.3; s.add(sh);
@@ -8451,7 +8457,7 @@ function thumbRenderer() { // draws with the game's own renderer into an off-scr
   const s = new THREE.Scene();
   s.add(new THREE.HemisphereLight(0xffffff, 0x9bb070, 0.75));
   const dl = new THREE.DirectionalLight(0xfff3dc, 0.55); dl.position.set(-120, -160, 300); s.add(dl);
-  const c = new THREE.OrthographicCamera(-44, 44, 44, -44, 0.1, 5000); c.rotation.copy(camera.rotation);
+  const c = new THREE.OrthographicCamera(-44, 44, 44, -44, 0.1, 5000); c.rotation.copy(CAM_ROT);
   c.position.set(CAM_X0 * 0.6, CAM_Y0 * 0.6 + 8, CAM_D * 0.6 + 34);
   const oldClear = renderer.getClearColor(new THREE.Color()), oldAlpha = renderer.getClearAlpha(), oldShadow = renderer.shadowMap.enabled;
   return {
@@ -8723,7 +8729,7 @@ function machineView() {
   const s = new THREE.Scene();
   s.add(new THREE.HemisphereLight(0xffffff, 0x9bb0c8, 0.78));
   const dl = new THREE.DirectionalLight(0xfff3dc, 0.6); dl.position.set(-150, -220, 320); s.add(dl);
-  const c = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 5000); c.rotation.copy(camera.rotation);
+  const c = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 5000); c.rotation.copy(CAM_ROT);
   c.position.set(CAM_X0, -12 * Z + CAM_Y0, 36 * Z + CAM_D);
   const m = new THREE.Group(); s.add(m);
   upright(cyl(44, 1.5, 36), 0xe3eefa, 0, -10, -0.75, s, { ns: 1 });
