@@ -476,3 +476,13 @@ html[lang=es]:not(.r1) #speedBtn>span{font-size:.64em;white-space:nowrap}
 .jbtn:active{transform:translateY(3px);box-shadow:0 1px 0 #1d5fa8}
 .jbtn.off{opacity:0;pointer-events:none}
 .r1 .jbtn{width:36px;height:36px;line-height:36px;font-size:15px}
+/* Atlantic City start screen: the pale mint of the board, with a red GO-corner sun */
+[data-world=atlantic] #title{background:linear-gradient(#7cc4ec,#bfe4f6 55%,#e4f2e2)}
+[data-world=atlantic] .h1{background:linear-gradient(#d8ecd6,#b8d4b6)}[data-world=atlantic] .h2{background:linear-gradient(#c8a070,#a8804f)}
+/* home-turf badge on the character and gear cards: this one hops a little faster in the chosen world */
+.char{position:relative}
+.char .home{position:absolute;top:6px;left:6px;z-index:1;background:#ffd23f;color:#6b4500;font:700 11px/1 Fredoka,system-ui;padding:3px 7px;border-radius:9px;box-shadow:0 2px 0 #c99a00;white-space:nowrap}
+.r1 .char .home{top:3px;left:3px;font-size:8px;padding:2px 4px;border-radius:6px}
+/* San Francisco start screen: fog-blue sky over the bay, Golden Gate orange hills */
+[data-world=sanfrancisco] #title{background:linear-gradient(#8ec4e4,#c8e2f0 55%,#eef2f4)}
+[data-world=sanfrancisco] .h1{background:linear-gradient(#7cc35a,#5a8a3c)}[data-world=sanfrancisco] .h2{background:linear-gradient(#c0471c,#8a3010)}
