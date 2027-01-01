@@ -206,6 +206,7 @@ const ES_NAMES = {
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
   rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', skimountain: 'Montaña de Esquí', london: 'Londres', paris: 'París', atlantic: 'Atlantic City', sanfrancisco: 'San Francisco', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', snowboarder: 'J-Mac', skier: 'Esquiador', emu: 'Emú', sabretooth: 'Tigre Dientes de Sable', longrooster: 'Gallo Cuellilargo', platypus: 'Ornitorrinco', friedchicken: 'Pollo Frito', roastturkey: 'Pavo Asado', skates: 'Patines de Hielo', heels: 'Tacones Altos', chucks: 'Chuck Taylor', rainboots: 'Botas de Lluvia', grizzly: 'Oso', salamander: 'Salamandra', minieiffel: 'Mini Torre Eiffel', mime: 'Mimo', doubledecker: 'Autobús de Dos Pisos', phonebox: 'Cabina Roja', royalguard: 'Guardia Real', bearskin: 'Gorro de Guardia Real', tiara: 'Tiara de la Reina', beanie: 'Gorro de Invierno', snowboard: 'Tabla de Snowboard', skis: 'Esquís', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  lion: 'León', jaguar: 'Jaguar', wolf: 'Lobo', arcticfox: 'Zorro Ártico', deer: 'Venado', hedgehog: 'Erizo', badger: 'Tejón', opossum: 'Zarigüeya', mouse: 'Ratón', baldeagle: 'Águila Muy Calva', pelican: 'Pelícano', puffin: 'Frailecillo', crow: 'Cuervo', yak: 'Yak Parlanchín', mole: 'Topo',
   skunk: 'Zorrillo', armadillo: 'Armadillo', pufferfish: 'Pez Globo', chameleon: 'Camaleón', woodpecker: 'Pájaro Carpintero', aardvark: 'Cerdo Hormiguero', alpaca: 'Alpaca', dodo: 'Dodo', kookaburra: 'Cucaburra', komodo: 'Dragón de Komodo', spider: 'Araña', scorpion: 'Escorpión', lobster: 'Langosta', orangutan: 'Orangután', gorilla: 'Gorila', toucan: 'Tucán', raccoon: 'Mapache', snowleopard: 'Leopardo de las Nieves', cheetah: 'Guepardo', lemur: 'Lémur', porcupine: 'Puercoespín', thimble: 'Dedal', iron: 'Plancha', battleship: 'Acorazado', racecar: 'Auto de Carreras', wheelbarrow: 'Carretilla', tophatpiece: 'Sombrero de Copa', boot: 'Bota', scottie: 'Terrier Escocés', gondola: 'Góndola', vespa: 'Vespa', gondoliere: 'Gondolero', cablecar: 'Tranvía de Cable', sealion: 'León Marino', chocolate: 'Cuadrito de Chocolate', paperdragon: 'Dragón de Papel',
   headphones: 'Audífonos', newsboy: 'Gorra Newsboy', trapper: 'Gorro de Trampero', fedora: 'Fedora', bowler: 'Bombín', porkpie: 'Sombrero Pork Pie', buckethat: 'Gorro de Pescador', beret: 'Boina', yarmulke: 'Kipá', hijab: 'Hiyab', keffiyeh: 'Kufiya', veil: 'Velo de Novia', conical: 'Sombrero Cónico', aviators: 'Lentes de Aviador', xray: 'Lentes de Rayos X', clogs: 'Zuecos', ballet: 'Zapatillas de Ballet', kimono: 'Kimono', dashiki: 'Dashiki', poncho: 'Poncho Mexicano', kilt: 'Falda Escocesa', diaper: 'Pañal', weddingdress: 'Vestido de Novia',
   mouseears: 'Orejas de Ratón', safari: 'Casco de Safari', fez: 'Fez', turban: 'Turbante', steampunk: 'Gafas Steampunk', clownhat: 'Sombrero de Payaso',
@@ -405,15 +406,15 @@ const Z = 2, U = 42, LW = U * Z, COLS = 17, MID = 8, HALF_U = U * COLS / 2, HALF
 const TOP = { grass: 3, road: 0, chase: 0, rail: 1, river: -3, crater: 3, rocket: 1, lava: -3, wall: 3, belt: 3, press: 3, trap: 3, exit: 3, backwall: 3 };
 const HOME = { // characters and gear that belong in a world hop a little faster there
   atlantic: ['thimble', 'iron', 'battleship', 'racecar', 'wheelbarrow', 'tophatpiece', 'boot', 'scottie'],
-  skimountain: ['grizzly', 'snowboarder', 'skier', 'yeti', 'snowleopard', 'snowboard', 'skis'],
-  winter: ['penguin', 'polarbear', 'snowman', 'reindeer', 'santa', 'elf', 'yeti', 'nutcracker', 'gingerbread', 'skates', 'skis', 'snowboard', 'santahat', 'santasuit'],
+  skimountain: ['wolf', 'yak', 'baldeagle', 'grizzly', 'snowboarder', 'skier', 'yeti', 'snowleopard', 'snowboard', 'skis'],
+  winter: ['arcticfox', 'puffin', 'penguin', 'polarbear', 'snowman', 'reindeer', 'santa', 'elf', 'yeti', 'nutcracker', 'gingerbread', 'skates', 'skis', 'snowboard', 'santahat', 'santasuit'],
   desert: ['camel', 'cowpoke', 'scorpion', 'vulture', 'armadillo', 'cowboy', 'sombrero'],
   space: ['alien', 'spaceman', 'robot', 'astronaut', 'jetpack'],
-  rainforest: ['monkey', 'parrot', 'sloth', 'toucan', 'frog', 'axolotl', 'chameleon', 'orangutan', 'gorilla', 'tiger', 'alligator', 'safari'],
-  savanna: ['zebra', 'hippo', 'buffalo', 'rhino', 'ostrich', 'baboon', 'vulture', 'gazelle', 'meerkat', 'warthog', 'hyena', 'cheetah', 'giraffe', 'elephant', 'safari'],
+  rainforest: ['jaguar', 'monkey', 'parrot', 'sloth', 'toucan', 'frog', 'axolotl', 'chameleon', 'orangutan', 'gorilla', 'tiger', 'alligator', 'safari'],
+  savanna: ['lion', 'zebra', 'hippo', 'buffalo', 'rhino', 'ostrich', 'baboon', 'vulture', 'gazelle', 'meerkat', 'warthog', 'hyena', 'cheetah', 'giraffe', 'elephant', 'safari'],
   venice: ['gondola', 'vespa', 'gondoliere', 'pizzachef', 'gondolier', 'carnival'],
   cannery: ['fish', 'crab', 'lobster', 'octopus'],
-  mansion: ['ghost', 'dracula', 'werewolf', 'mummy', 'frankenstein', 'lagoon', 'witchhat'],
+  mansion: ['crow', 'ghost', 'dracula', 'werewolf', 'mummy', 'frankenstein', 'lagoon', 'witchhat'],
   pyramid: ['mummy', 'camel', 'scorpion', 'pharaoh'],
   workshop: ['nutcracker', 'robot', 'elf', 'gifty', 'windup'],
   dinovalley: ['dino', 'trex', 'sabretooth'],
@@ -422,8 +423,8 @@ const HOME = { // characters and gear that belong in a world hop a little faster
   london: ['doubledecker', 'phonebox', 'royalguard', 'bearskin', 'tiara', 'bowler'],
   paris: ['minieiffel', 'mime', 'poodle', 'beret'],
   nyc: ['taxi', 'statuelady', 'policecar', 'liberty'],
-  meadow: ['chicken', 'pig', 'cow', 'sheep', 'duck', 'goat', 'bunny'],
-  sanfrancisco: ['cablecar', 'sealion', 'chocolate', 'paperdragon'],
+  meadow: ['chicken', 'pig', 'cow', 'sheep', 'duck', 'goat', 'bunny', 'deer', 'hedgehog', 'badger', 'mouse', 'mole', 'opossum'],
+  sanfrancisco: ['pelican', 'cablecar', 'sealion', 'chocolate', 'paperdragon'],
 };
 const homeFast = () => { const h = HOME[WID]; return !!h && (h.includes(save.skin) || Object.values(save.gear).some(g => g && h.includes(g))); };
 const HOP_MS = 165, JUMP = 20, EAGLE_MS = 10000, WARN_MS = 1700, AHEAD = 22, BEHIND = 13;
@@ -884,6 +885,183 @@ function Cheetah() { /* a cheetah: golden with black spots and black tear lines;
   for (const s of [-1, 1]) box(g, 0.8, 0.5, 4, K, s * 2.2, 17.2, 14.4, { ns: 1 });
   const tl = box(g, 2, 2, 13, C, 0, -12, 12); tl.rotation.x = -0.9; for (const k of [0, 1, 2]) box(g, 2.4, 2.4, 1.2, K, 0, -14 - k * 2.4, 13.4 + k * 1.7, { ns: 1 });
   return A(r, [0, 12, 19.5, 11, 10], [17, 17.6, 11], [11, 15, 11.4, 9.4], [-1, 11, 12, 20, 9], [-2, 15.5, 12, 1]);
+}
+function Lion() { /* a lion: tawny, with a huge dark mane framing his face and a black tuft on his tail; he roars */
+  const r = rigged(), g = r.userData.rig, C = 0xd8a858, C2 = 0xf4dcae, M = 0x9a5a22, M2 = 0x7a4216, K = 0x1d1d26;
+  legs4(r, C, 6, 4.5, 5, -5, C2);
+  box(g, 12, 20, 9, C, 0, -1, 11); box(g, 10, 14, 1, C2, 0, 0, 6.2, { ns: 1 });
+  box(g, 17, 7, 17, M, 0, 9.5, 16.5); box(g, 15, 3, 3, M2, 0, 9, 7.4); for (const s of [-1, 1]) box(g, 2, 7.4, 13, M2, s * 7.6, 9.5, 16, { ns: 1 }); /* the mane all round his face and down his chest */
+  box(g, 10, 8, 9, C, 0, 13.5, 16.5); box(g, 6, 3, 4, C2, 0, 18.4, 14); box(g, 2.6, 1, 1.6, 0x3a2a2a, 0, 20, 15.6, { ns: 1 }); box(g, 1, 0.6, 2, 0x3a2a2a, 0, 20, 13.8, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 3, 2, 3, C, s * 4.2, 11, 24.5); box(g, 1.6, 0.4, 1.6, M2, s * 4.2, 12.1, 24.5, { ns: 1 }); }
+  frontEyes(g, 2.6, 17.4, 18.4, 0.75); for (const s of [-1, 1]) box(g, 1, 0.6, 1, 0xc88a1a, s * 2.6, 17.8, 18.4, { ns: 1 });
+  const tl = box(g, 2, 2, 13, C, 0, -14, 11); tl.rotation.x = 0.9; const tf = box(g, 3.6, 3.6, 3.6, M2, 0, -19.4, 15.2); tf.rotation.x = 0.9; /* the tail rises from the rump, the black tuft on its end */
+  return A(r, [0, 12, 26, 14, 10], [17.5, 18.4, 11], [11, 15, 11.4, 9.4], [-1, 11, 12, 20, 9], [-2, 15.5, 12, 1]);
+}
+function Jaguar() { /* a jaguar: stocky and golden, covered in black rosettes with dots in their middles; it stalks */
+  const r = rigged(), g = r.userData.rig, C = 0xe0a440, C2 = 0xf8e4b8, K = 0x1d1d26;
+  bigCat(r, g, C, C2, K, [], 0xc8d040);
+  for (const [s, y, z] of [[-1, -7, 10], [1, -4, 12], [-1, 0, 13], [1, 3, 9], [-1, 5, 10], [1, -8, 9], [-1, -3, 8], [1, 0, 13.5]]) { box(g, 0.6, 3.2, 3.2, K, s * 6.1, y, z, { ns: 1 }); box(g, 0.7, 1.8, 1.8, 0xc8841e, s * 6.15, y, z, { ns: 1 }); box(g, 0.8, 0.7, 0.7, K, s * 6.2, y, z, { ns: 1 }); } /* rosettes: a dark ring, a darker gold middle, a dot */
+  for (const [x, y] of [[-3, -6], [3, -2], [-2.5, 2], [3, 5], [0, -9], [-3.5, -1.5]]) { box(g, 3.2, 3.2, 0.6, K, x, y, 15.6, { ns: 1 }); box(g, 1.8, 1.8, 0.7, 0xc8841e, x, y, 15.65, { ns: 1 }); }
+  for (const [x, y, z] of [[-2, 12, 19.6], [2, 13, 19.6], [0, 11, 19.6]]) box(g, 1.2, 1.2, 0.6, K, x, y, z, { ns: 1 });
+  const tl = box(g, 2.4, 2.4, 11, C, 0, -12, 11); tl.rotation.x = -1.1; for (const t of [0.5, 0.7, 0.9]) { const rg = box(g, 2.8, 2.8, 1.2, K, 0, -7.1 - 9.8 * t, 13.5 - 5 * t, { ns: 1 }); rg.rotation.x = -1.1; } /* rings on the tail itself */
+  return A(r, [0, 12, 19.5, 11, 10], [17, 17.6, 11], [11, 15, 11.4, 9.4], [-1, 11, 12, 20, 9], [-2, 15.5, 12, 1]);
+}
+function Wolf() { /* a grey wolf: long snout, pointed ears, pale cheeks and chest ruff, a bushy tail held low; it howls */
+  const r = rigged(), g = r.userData.rig, Gr = 0x8a8e96, Gr2 = 0x5a5e66, P = 0xdcdce0, K = 0x1d1d26;
+  legs4(r, Gr, 7, 4, 5, -6, Gr2);
+  box(g, 12, 18, 10, Gr, 0, -1, 12); box(g, 12.4, 10, 3, Gr2, 0, -3, 16.2, { ns: 1 }); box(g, 10, 3, 9, P, 0, 8, 12.5);
+  box(g, 9, 8, 8, Gr, 0, 11, 18); box(g, 9.4, 4, 3, P, 0, 12.5, 15.4, { ns: 1 });
+  box(g, 5, 6, 4, Gr, 0, 17.5, 16.4); box(g, 5.2, 6, 1.6, P, 0, 17.5, 14.6, { ns: 1 }); box(g, 2.2, 1, 1.6, K, 0, 20.6, 17.6, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 2.8, 2, 5, Gr, s * 3, 9.5, 24); box(g, 1.6, 0.4, 3, P, s * 3, 10.6, 23.6, { ns: 1 }); }
+  frontEyes(g, 2.4, 14.8, 19.4, 0.65); for (const s of [-1, 1]) box(g, 0.9, 0.6, 0.9, 0xe0a020, s * 2.4, 15.2, 19.4, { ns: 1 });
+  const tl = new THREE.Group(); tl.position.set(0, -10 * Z, 15 * Z); g.add(tl); r.userData.tail = tl;
+  const tb = box(tl, 4.4, 11, 4.4, Gr, 0, -5, -2); tb.rotation.x = 0.6; const tt = box(tl, 4.6, 3, 4.6, Gr2, 0, -9, -5.5); tt.rotation.x = 0.6;
+  return A(r, [0, 11, 22, 9, 8], [15, 19.4, 9], [10, 15, 10, 9.4], [-1, 12, 12, 18, 10], [-2, 17, 12, 1]);
+}
+function ArcticFox() { /* an arctic fox: snow-white, small rounded ears, a short muzzle and an enormous fluffy tail; it dives into snow */
+  const r = rigged(), g = r.userData.rig, Wt = 0xf4f6f8, Wt2 = 0xdfe6ee, K = 0x1d1d26;
+  legs4(r, Wt2, 4, 4, 4, -5, Wt);
+  box(g, 12, 16, 9, Wt, 0, -1, 8.5); box(g, 12.4, 16.4, 2, Wt2, 0, -1, 4.6, { ns: 1 });
+  box(g, 10, 9, 9, Wt, 0, 9.5, 14.5); box(g, 12, 3, 5, Wt, 0, 8.4, 12.6);                                   /* the thick cheek ruff */
+  box(g, 5, 3.6, 3.6, Wt, 0, 15.2, 12.6); box(g, 1.8, 0.8, 1.4, K, 0, 17.1, 13.6, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 3, 2, 3, Wt, s * 3.4, 8.5, 20.4); box(g, 1.8, 0.4, 1.8, Wt2, s * 3.4, 9.6, 20.2, { ns: 1 }); }
+  frontEyes(g, 2.5, 13.8, 16, 0.7);
+  const tl = new THREE.Group(); tl.position.set(0, -9 * Z, 10 * Z); g.add(tl); r.userData.tail = tl;
+  const tb = box(tl, 7, 12, 6.5, Wt, 0, -6, 0); tb.rotation.x = -0.25; const tt = box(tl, 5.4, 4, 5, Wt, 0, -13, 1.6); tt.rotation.x = -0.25; /* one big fluffy tail, held low */
+  return A(r, [0, 9.5, 19, 10, 9], [14, 16, 10], [9, 12, 10.4, 9.4], [-1, 8.5, 12, 16, 9], [-2, 13, 12, 1]);
+}
+function Deer() { /* a white-tailed buck: long legs, branching antlers, a white throat and a white flag of a tail; it grazes, then freezes, alert */
+  const r = rigged(), g = r.userData.rig, Br = 0xa8703e, Br2 = 0x8a5a2e, Wt = 0xf4f0e6, K = 0x1d1d26, An = 0xd8c8a0;
+  legs4(r, Br2, 11, 3.5, 6, -6, K);
+  box(g, 10, 18, 9, Br, 0, -1, 15); box(g, 8, 12, 1, Wt, 0, 0, 10.4, { ns: 1 });
+  const hd = new THREE.Group(); hd.position.set(0, 7 * Z, 18 * Z); g.add(hd); r.userData.head = hd;        /* the neck and head tip down to graze */
+  const nk = box(hd, 5, 5, 10, Br, 0, 1.5, 4); nk.rotation.x = -0.35; box(hd, 4.6, 1, 4, Wt, 0, 4.3, 3, { ns: 1 });
+  box(hd, 6, 7, 6, Br, 0, 4.5, 10); box(hd, 4, 3.6, 3.6, Br2, 0, 9, 8.6); box(hd, 2.4, 0.8, 1.6, K, 0, 10.9, 9.2, { ns: 1 }); box(hd, 4.2, 2, 1, Wt, 0, 8.6, 6.6, { ns: 1 });
+  frontEyes(hd, 2.2, 7.9, 11.4, 0.6);
+  for (const s of [-1, 1]) { const e = box(hd, 1, 2, 4, Br, s * 4, 3, 13.2); e.rotation.y = s * 0.6;                                   /* ears out to the sides */
+    box(hd, 1, 1, 5, An, s * 2, 3.5, 15.2); const bm = box(hd, 1, 1, 7, An, s * 3.6, 5.5, 18.5); bm.rotation.x = -0.9; bm.rotation.y = s * 0.3;  /* the main beam curving forward */
+    for (const [y, z, h] of [[4.2, 18.5, 4], [6.6, 20, 3.6], [8.6, 21, 3]]) box(hd, 0.8, 0.8, h, An, s * 3.8, y, z); }                       /* tines pointing up */
+  const tl = new THREE.Group(); tl.position.set(0, -10 * Z, 18 * Z); g.add(tl); r.userData.tail = tl;
+  box(tl, 3, 1.6, 4, Br, 0, -0.6, -1.6); box(tl, 2.6, 0.6, 3.6, Wt, 0, -1.6, -1.6, { ns: 1 });
+  return A(r, [0, 11.5, 31, 6, 8], [16, 29, 6], [8, 21, 5.4, 5.4], [-1, 15, 10, 18, 9], [-2, 19.5, 10, 1]);
+}
+function Hedgehog() { /* a hedgehog: a dome of cream-tipped brown spines, a pale pointed face and a shiny black nose; it curls into a ball */
+  const r = rigged(), g = r.userData.rig, Sp = 0x6a4a32, Tip = 0xe8dcc0, Tn = 0xd8b890, K = 0x1d1d26;
+  legs4(r, Tn, 2.2, 3.5, 3, -4, Tn);
+  box(g, 12, 14, 7, Sp, 0, -1, 6);
+  for (let x = -4.5; x <= 4.6; x += 3) for (let y = -6.5; y <= 4.6; y += 2.8) { const top = 9.5 - Math.abs(x) * 0.35 - Math.max(0, -y - 3) * 0.3; const sp = box(g, 1.6, 1.6, 3.4, (x * 7 + y * 3) % 2 ? Sp : 0x5a3a26, x, y, top); sp.rotation.x = -0.5; sp.rotation.y = x * 0.08; box(g, 1.2, 1.2, 0.8, Tip, x, y - 0.8, top + 1.6, { ns: 1 }); }
+  for (const s of [-1, 1]) for (let y = -5; y <= 4; y += 3) { const sp = box(g, 3.2, 1.4, 1.4, Sp, s * 6.6, y, 7); sp.rotation.z = s * 0.2; box(g, 0.8, 1, 1, Tip, s * 8.4, y, 7, { ns: 1 }); }
+  box(g, 8, 5, 5.6, Tn, 0, 7.5, 5); box(g, 3.6, 3, 3, Tn, 0, 11, 4.6); box(g, 1.8, 1, 1.6, K, 0, 12.8, 5, { ns: 1 });
+  for (const s of [-1, 1]) box(g, 1.6, 1, 1.4, Tn, s * 3, 7, 8.4);
+  frontEyes(g, 2, 9.9, 6.8, 0.55);
+  return A(r, [0, 0, 13, 10, 10], [10, 6.8, 8], [5, 7.5, 8.4, 6], [-1, 6, 12, 14, 7], [-2, 11.5, 10, 1]);
+}
+function Badger() { /* a badger: low, wide and grey, black legs, a white face with two black stripes running back through the eyes; it digs */
+  const r = rigged(), g = r.userData.rig, Gr = 0x9a9aa0, Gr2 = 0x7a7a82, Wt = 0xf4f4f0, K = 0x1d1d26;
+  legs4(r, K, 4, 5, 5, -5, K);
+  box(g, 14, 18, 8, Gr, 0, -1, 8); box(g, 14.4, 12, 2, Gr2, 0, -3, 11.2, { ns: 1 }); box(g, 12, 14, 1, K, 0, 0, 3.6, { ns: 1 });
+  box(g, 9, 8, 7, Wt, 0, 10, 9.5); box(g, 4, 4, 3.4, Wt, 0, 15.5, 8.4); box(g, 2.2, 1, 1.6, K, 0, 17.6, 9, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 2, 12.2, 1, K, s * 2.2, 11, 13.2, { ns: 1 }); box(g, 2, 1, 4, K, s * 2.2, 14.1, 11.2, { ns: 1 }); box(g, 1, 5, 4, K, s * 4.6, 10, 11, { ns: 1 }); /* the stripes over the eyes, back over the head */
+    box(g, 2.2, 1.4, 1.8, Wt, s * 4.2, 7, 13.6); }
+  for (const s of [-1, 1]) box(g, 0.8, 0.6, 0.8, 0xffffff, s * 2.2, 14.7, 12.4, { ns: 1 });
+  box(g, 4, 4, 2, Gr, 0, -10.6, 8);
+  return A(r, [0, 10, 13, 9, 8], [14, 12, 9], [6, 9.5, 10, 8], [-1, 8, 14, 18, 8], [-2, 12.2, 14, 1]);
+}
+function Opossum() { /* an opossum: scruffy grey-white fur, a white face, pink nose, black ears and a long bare pink tail; it plays dead */
+  const r = rigged(), g = r.userData.rig, Gr = 0xc8c8cc, Gr2 = 0x8a8a92, Wt = 0xf6f4f0, Pk = 0xf0a8b8, K = 0x1d1d26;
+  legs4(r, K, 4, 4, 5, -5, Pk);
+  box(g, 11, 16, 8, Gr, 0, -1, 8); for (const [x, y] of [[-3, -4], [2, -7], [0, 2], [3, 3]]) box(g, 2, 3, 0.6, Gr2, x, y, 12.2, { ns: 1 });
+  box(g, 7, 7, 6, Wt, 0, 9.5, 10); box(g, 3.6, 5, 3.4, Wt, 0, 14.5, 9); box(g, 2, 1, 1.6, Pk, 0, 17.4, 9.6, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 2.8, 1, 2.8, K, s * 2.8, 8.6, 14.4); box(g, 1.4, 0.6, 1.4, Pk, s * 2.8, 9.1, 14.2, { ns: 1 }); }
+  frontEyes(g, 1.9, 12.8, 11.4, 0.6);
+  const tl = box(g, 1.4, 12, 1.4, Pk, 0, -14.5, 6); tl.rotation.x = 0.15; box(g, 1.4, 1.4, 3, Pk, 0, -20.2, 7.6);
+  const tg = box(g, 1.2, 1.6, 0.4, 0xff7a98, 0.8, 17.2, 7.6, { ns: 1 }); tg.visible = false; r.userData.tongue = tg;
+  return A(r, [0, 9.5, 13, 7, 7], [13, 11.4, 7], [6, 10, 8, 7], [-1, 8, 11, 16, 8], [-2, 12, 11, 1]);
+}
+function Mouse() { /* a little grey mouse: big round pink-lined ears, whiskers, a long pink tail; it sits up to nibble cheese */
+  const r = rigged(), g = r.userData.rig, Gr = 0x9a9aa4, Pk = 0xf4a8b8, K = 0x1d1d26;
+  legs4(r, Pk, 2.5, 2.6, 3, -3, Pk);
+  box(g, 8, 11, 6, Gr, 0, -1, 5.5); box(g, 6, 8, 1, 0xd8d8e0, 0, 0, 2.6, { ns: 1 });
+  box(g, 6, 6, 5, Gr, 0, 6, 7.5); box(g, 3, 3, 2.8, Gr, 0, 9.6, 6.8); box(g, 1.4, 0.8, 1.2, Pk, 0, 11.4, 7.2, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 4, 1, 4, Gr, s * 3, 5, 12); box(g, 2.6, 0.5, 2.6, Pk, s * 3, 5.6, 12, { ns: 1 }); for (const z of [6.6, 7.4]) box(g, 4, 0.2, 0.2, 0xeeeeee, s * 3, 10, z, { ns: 1 }); }
+  frontEyes(g, 1.6, 8.8, 8.6, 0.5);
+  const tl = box(g, 0.8, 13, 0.8, Pk, 0, -12.6, 3.6); tl.rotation.x = 0.2;
+  const ch = new THREE.Group(); ch.visible = false; g.add(ch); r.userData.cheese = ch; ch.position.set(0, 11 * Z, 7 * Z);       /* the cheese it nibbles */
+  box(ch, 4, 2.4, 3, 0xffd23f, 0, 0, 0); box(ch, 1, 0.4, 1, 0xe8b830, -0.8, -1.2, 0.5, { ns: 1 }); box(ch, 0.8, 0.4, 0.8, 0xe8b830, 1.1, -1.2, -0.5, { ns: 1 });
+  return A(r, [0, 6, 10, 6, 6], [9, 8.6, 6], [4, 7, 6, 5], [-1, 5.5, 8, 11, 6], [-2, 8.5, 8, 1]);
+}
+function BaldEagle() { /* the Really Bald Eagle: a proud dark-brown eagle with a yellow hooked beak and a white tail, and a completely bald, shiny pink head */
+  const r = rigged(), g = r.userData.rig, Br = 0x4a3222, Y = 0xf0b820, Sk = 0xf4b8a0, Wt = 0xf6f4ee, K = 0x1d1d26;
+  leg(r, -2.6, 0, 4, Y, Y, 3.4, 4.4); leg(r, 2.6, 0, 4, Y, Y, 3.4, 4.4); for (const s of [-1, 1]) box(g, 3, 1, 1, K, s * 2.6, 3.8, 0.4, { ns: 1 });
+  box(g, 11, 11, 13, Br, 0, -1, 11); for (const s of [-1, 1]) wing(r, g, 1.6, 10, 12, Br, s * 6.2, -1.5, 11);
+  box(g, 9.6, 9.6, 2.4, Wt, 0, 0.5, 18.4); for (const [x, y] of [[-4.8, 3], [4.8, 3], [-3, 5], [3, 5.2], [0, 5.4]]) box(g, 1.4, 1.4, 2, Wt, x, y, 20, { ns: 1 }); /* a last ring of white feathers round his neck */
+  box(g, 8, 8, 7, Sk, 0, 1.5, 22.5); box(g, 2.6, 2.6, 0.5, 0xfff0e8, -1.6, 0.4, 26.2, { ns: 1 }); box(g, 1, 1, 0.5, 0xffffff, -2.2, -0.2, 26.3, { ns: 1 }); /* bald! with a shine on top */
+  box(g, 6.6, 1, 1.2, 0x8a5a3a, 0, 5.6, 24.6, { ns: 1 });                                                                              /* a stern brow */
+  box(g, 3.4, 4, 3, Y, 0, 7.4, 21.6); box(g, 3, 1.6, 2.4, Y, 0, 9.6, 20.4); box(g, 1, 0.5, 0.6, K, 0, 6.4, 22.6, { ns: 1 });
+  frontEyes(g, 2.4, 5.5, 23.4, 0.6); for (const s of [-1, 1]) box(g, 0.9, 0.6, 0.9, Y, s * 2.4, 5.8, 23.4, { ns: 1 });
+  const tl = box(g, 7, 7, 1.6, Wt, 0, -8.5, 6.5); tl.rotation.x = 0.55;
+  return A(r, [0, 1.5, 26, 8, 8], [5.5, 23.4, 8], [1, 19.6, 9.6, 9.6], [-1, 11, 11, 11, 13], [-7, 12, 11]);
+}
+function Pelican() { /* a brown pelican: grey-brown body, a white-and-yellow head, and the long beak with its big orange pouch; it scoops up fish */
+  const r = rigged(), g = r.userData.rig, Bd = 0x8a8478, Wt = 0xf4f2ea, Yh = 0xf0e0a0, Bk = 0xd8b060, Pu = 0xe88a4a, Or = 0x5a5a5a;
+  leg(r, -2.6, 0, 4, Or, Or, 3.6, 4.6); leg(r, 2.6, 0, 4, Or, Or, 3.6, 4.6);
+  box(g, 11, 14, 10, Bd, 0, -2, 10); box(g, 8, 1, 8, 0x6a6458, 0, 5, 10, { ns: 1 }); for (const s of [-1, 1]) wing(r, g, 1.6, 12, 8, 0x6a6458, s * 6, -3, 11);
+  box(g, 4, 4, 7, Wt, 0, 4, 17.5); box(g, 4.2, 1, 6, 0x7a4a2a, 0, 1.6, 17.5, { ns: 1 });
+  box(g, 6, 7, 6, Wt, 0, 5, 23); box(g, 6.2, 3, 2, Yh, 0, 4.5, 26, { ns: 1 });
+  sideEyes(g, 6, 6, 24, 0.6);
+  const bk = new THREE.Group(); bk.position.set(0, 8.5 * Z, 23 * Z); g.add(bk); r.userData.beak = bk;             /* the beak tips up to swallow */
+  box(bk, 2.6, 14, 1.4, Bk, 0, 7, 0.4); box(bk, 2.2, 2, 1.6, 0xc87830, 0, 14, -0.2);
+  const pu = new THREE.Group(); pu.position.set(0, 7 * Z, -0.6 * Z); bk.add(pu); r.userData.pouch = pu; box(pu, 2.4, 12, 2.6, Pu, 0, 0, -1.3);
+  const fs = box(pu, 1.6, 4, 1.6, 0x9ab8c8, 0, 1, -1.6, { ns: 1 }); fs.visible = false; r.userData.fish = fs;
+  const tl = box(g, 6, 4, 1.6, Bd, 0, -10, 8); tl.rotation.x = 0.4;
+  return A(r, [0, 5, 26.5, 6, 7], [8.5, 24, 6], [4, 20, 4.4, 4.4], [-2, 10, 11, 14, 10], [-9, 12, 10]);
+}
+function Puffin() { /* an Atlantic puffin: black back and collar, white face and belly, orange feet and the big striped triangle beak, often full of fish */
+  const r = rigged(), g = r.userData.rig, K = 0x1d1d26, Wt = 0xf6f6f2, Or = 0xff7a1a, Y = 0xffc83a, Gr = 0x8a9aa8;
+  leg(r, -2.4, 0, 3, Or, Or, 3.6, 4.4); leg(r, 2.4, 0, 3, Or, Or, 3.6, 4.4);
+  box(g, 10, 10, 12, K, 0, -1, 9); box(g, 8, 1, 9, Wt, 0, 4.1, 8.5, { ns: 1 }); for (const s of [-1, 1]) wing(r, g, 1.4, 8, 10, K, s * 5.5, -1, 9.5);
+  box(g, 8, 8, 7, K, 0, 1, 18.5); box(g, 8.4, 5, 4.4, Wt, 0, 2.5, 18.6); box(g, 8.6, 1.4, 1.4, K, 0, 4.2, 16, { ns: 1 });
+  box(g, 3, 4, 4.2, Or, 0, 6.8, 18.4); box(g, 3.2, 1.2, 4.4, Y, 0, 5.6, 18.4, { ns: 1 }); box(g, 3.2, 1, 4.6, Gr, 0, 4.9, 18.4, { ns: 1 }); box(g, 2.4, 1.4, 2.4, Or, 0, 9, 18.1);
+  for (const s of [-1, 1]) { box(g, 0.5, 1.6, 1.6, K, s * 4.3, 3.6, 19.8, { ns: 1 }); box(g, 0.6, 0.6, 0.6, 0xffffff, s * 4.35, 4, 20.2, { ns: 1 }); box(g, 0.5, 2, 0.6, 0x5a5a60, s * 4.3, 2.4, 20.6, { ns: 1 }); }
+  const fish = new THREE.Group(); fish.visible = false; g.add(fish); r.userData.fish = fish;                         /* a beakful of little silver fish */
+  for (const x of [-3.4, -2, 2, 3.4]) { const f = box(fish, 1, 1, 4, 0xc8d8e0, x, 8, 16.4); f.rotation.y = x * 0.08; }
+  return A(r, [0, 1, 22, 8, 8], [5, 20, 8], [1, 15, 9, 9], [-1, 9, 10, 10, 12], [-6, 11, 10]);
+}
+function Crow() { /* a crow: glossy black all over, a strong black beak, bright little eyes; it caws, and loves anything shiny */
+  const r = rigged(), g = r.userData.rig, K = 0x1d1d26, K2 = 0x2a2a3a, Bk = 0x6a6a74;
+  leg(r, -2, 0, 4, K, K, 2.6, 4); leg(r, 2, 0, 4, K, K, 2.6, 4);
+  box(g, 9, 13, 9, K, 0, -1, 10); box(g, 9.2, 8, 1, 0x3a3a5a, 0, -2, 14.6, { ns: 1 }); for (const s of [-1, 1]) wing(r, g, 1.4, 11, 7, K2, s * 5, -2, 10.5);
+  box(g, 7, 7, 7, K, 0, 6, 16); box(g, 7.2, 5, 1, 0x34345a, 0, 5, 19.8, { ns: 1 }); box(g, 3, 6, 2.8, Bk, 0, 12, 15.4); box(g, 2.4, 2, 1.8, Bk, 0, 15.5, 14.8); box(g, 3.2, 2, 0.8, 0x2a2a30, 0, 10, 17, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 0.5, 1.4, 1.4, 0xd8d8e0, s * 3.7, 7.6, 17.4, { ns: 1 }); box(g, 0.6, 0.7, 0.7, K, s * 3.75, 7.8, 17.4, { ns: 1 }); }
+  const tl = box(g, 6, 7, 1.6, K, 0, -10, 9); tl.rotation.x = 0.35;
+  const cn = new THREE.Group(); cn.visible = false; g.add(cn); r.userData.shiny = cn; cn.position.set(0, 13.6 * Z, 13.6 * Z);   /* the shiny coin it finds */
+  const co = upright(cyl(2.6, 0.8, 12), 0xffd23f, 0, 2.5, 0, cn); co.rotation.y = PI / 2;
+  return A(r, [0, 6, 19.5, 7, 7], [9.5, 17, 7], [4, 13, 8, 8], [-1, 10, 9, 13, 9], [-3, 14.5, 9, 1]);
+}
+function Yak() { /* Yakkity Yak: a big shaggy yak, long dark hair hanging almost to the ground, a shoulder hump and wide curved horns; he never stops talking */
+  const r = rigged(), g = r.userData.rig, H = 0x3a2a22, H2 = 0x2a1e18, Hn = 0xe8dcc0, M = 0x5a4a40, K = 0x1d1d26;
+  legs4(r, H2, 6, 4.5, 6, -6, K);
+  box(g, 14, 22, 11, H, 0, -1, 13); box(g, 10, 9, 5, H, 0, 5, 20.5);                                             /* the body and the shoulder hump */
+  for (let y = -10; y <= 8; y += 3) for (const s of [-1, 1]) box(g, 1.4, 2.8, 8 + ((y + 20) % 3), H2, s * 7.4, y, 8, { ns: 1 }); /* the long shaggy skirt of hair */
+  box(g, 14.2, 3, 7, H2, 0, -11.6, 9, { ns: 1 });
+  const hd = new THREE.Group(); hd.position.set(0, 11 * Z, 14 * Z); g.add(hd); r.userData.head = hd;
+  box(hd, 9, 8, 9, H, 0, 2, 0); box(hd, 6, 3, 4, M, 0, 6.8, -2.4); box(hd, 4, 0.5, 1, K, 0, 8.4, -2, { ns: 1 });
+  const jw = box(hd, 5.6, 3, 1.6, M, 0, 6.4, -5); r.userData.jaw = jw;                                          /* the jaw that flaps as he chatters */
+  box(hd, 8.4, 2, 3, H2, 0, 6.3, 3.6);                                                                            /* the forelock over his eyes */
+  frontEyes(hd, 2.5, 6, 1.6, 0.6);
+  for (const s of [-1, 1]) { box(hd, 4, 2, 2, Hn, s * 6, 1.5, 3.6); box(hd, 2, 2, 4, Hn, s * 7.6, 1.5, 6.2); box(hd, 1.4, 1.4, 2, Hn, s * 7, 1.5, 8.8); box(hd, 2, 1, 2, H, s * 5, 0, 2); }
+  const tl = box(g, 2, 2, 8, H, 0, -12.4, 11); tl.rotation.x = -0.3; box(g, 3, 3, 4, H2, 0, -13.6, 7);
+  return A(r, [0, 13, 23.5, 9, 8], [17, 15.6, 9], [10, 16, 11, 10], [-1, 13, 14, 22, 11], [-2, 23, 12, 1]);
+}
+function Mole() { /* a mole: velvety dark grey, huge pink shovel paws, a pink pointed snout, tiny hidden eyes and no ears; it digs */
+  const r = rigged(), g = r.userData.rig, F = 0x3a3a44, F2 = 0x4a4a56, Pk = 0xf4a8b8, K = 0x1d1d26;
+  const fl = leg(r, -6, 6, 3, F, null), fr = leg(r, 6, 6, 3, F, null); leg(r, -4, -5, 2.5, F, Pk, 2.6, 3); leg(r, 4, -5, 2.5, F, Pk, 2.6, 3);
+  for (const [l, s] of [[fl, -1], [fr, 1]]) { box(l, 5, 4, 1.4, Pk, s * 1.2, 0.8, -2.5); for (const x of [-1.6, 0, 1.6]) box(l, 0.8, 1.4, 0.8, 0xf8f0e8, s * 1.2 + x, 3.2, -2.8, { ns: 1 }); } /* big pink digging paws with claws */
+  box(g, 12, 16, 8, F, 0, -1, 6.5); box(g, 12.4, 8, 1, F2, 0, -3, 10.6, { ns: 1 });
+  box(g, 9, 6, 6, F, 0, 9, 6.6); box(g, 3, 4, 2.6, Pk, 0, 13.5, 6.4); box(g, 2, 1, 1.8, 0xff7a98, 0, 15.8, 6.8, { ns: 1 });
+  for (const s of [-1, 1]) box(g, 0.8, 0.5, 0.6, K, s * 2, 12.1, 8.4, { ns: 1 });
+  box(g, 1.6, 3, 1.6, Pk, 0, -10.6, 5);
+  return A(r, [0, 7, 10.5, 9, 8], [12, 8.4, 9], [5, 8, 10, 8], [-1, 6.5, 12, 16, 8], [-2, 10.5, 12, 1]);
 }
 function Lemur() { /* a ring-tailed lemur: big orange eyes and a striped tail held high; it sunbathes */
   const r = rigged(), g = r.userData.rig, Gr = 0x9a9aa2, Wt = 0xf0f0ea, K = 0x1d1d26;
@@ -2409,6 +2587,9 @@ const SKINS = [
   ['toucan', 'Toucan', 80, Toucan, 0xff9f1c], ['raccoon', 'Raccoon', 70, Raccoon, 0x8a8a92], ['snowleopard', 'Snow Leopard', 110, SnowLeopard, 0xdcdcd4], ['cheetah', 'Cheetah', 110, Cheetah, 0xe0b050], ['lemur', 'Lemur', 80, Lemur, 0x9a9aa2], ['porcupine', 'Porcupine', 70, Porcupine, 0x6a4a32],
   ['thimble', 'Thimble', 80, Thimble, 0xe84a8a], ['iron', 'Iron', 80, Iron, 0x3a86ff], ['battleship', 'Battleship', 90, Battleship, 0x7a8a9a], ['racecar', 'Racecar', 90, Racecar, 0xd62828], ['wheelbarrow', 'Wheelbarrow', 80, Wheelbarrow, 0x3ccf6e],
   ['tophatpiece', 'Top Hat', 80, TopHatPiece, 0x1d1d26], ['boot', 'Boot', 80, BootPiece, 0x8b5a2b], ['scottie', 'Scottish Terrier', 90, Scottie, 0x24242a],
+  ['lion', 'Lion', 110, Lion, 0xd8a858], ['jaguar', 'Jaguar', 110, Jaguar, 0xe0a440], ['wolf', 'Wolf', 100, Wolf, 0x8a8e96], ['arcticfox', 'Arctic Fox', 90, ArcticFox, 0xf4f6f8], ['deer', 'Deer', 90, Deer, 0xa8703e],
+  ['hedgehog', 'Hedgehog', 70, Hedgehog, 0x6a4a32], ['badger', 'Badger', 80, Badger, 0x9a9aa0], ['opossum', 'Opossum', 70, Opossum, 0xc8c8cc], ['mouse', 'Mouse', 60, Mouse, 0x9a9aa4], ['baldeagle', 'Really Bald Eagle', 100, BaldEagle, 0x4a3222],
+  ['pelican', 'Pelican', 90, Pelican, 0x8a8478], ['puffin', 'Puffin', 80, Puffin, 0x1d1d26], ['crow', 'Crow', 70, Crow, 0x1d1d26], ['yak', 'Yakkity Yak', 100, Yak, 0x3a2a22], ['mole', 'Mole', 70, Mole, 0x3a3a44],
   ['gondola', 'Gondola', 80, GondolaChar, 0x1d1d26], ['vespa', 'Vespa', 80, VespaChar, 0x8fd0c8], ['gondoliere', 'Gondolier', 80, Gondoliere, 0x1d3a8a],
   ['cablecar', 'Cable Car', 90, CableCarChar, 0x8a1f2b], ['sealion', 'Sea Lion', 80, SeaLionChar, 0x6a5040], ['chocolate', 'Chocolate Square', 70, ChocoSquare, 0x5a3220], ['paperdragon', 'Paper Dragon', 100, PaperDragon, 0xd62828],
   ['salamander', 'Salamander', 80, Salamander, 0x1d1d26], ['minieiffel', 'Mini Eiffel Tower', 120, MiniEiffel, 0x8a6a4a], ['mime', 'Mime', 90, Mime, 0xf6f6f6], ['leprechaun', 'Leprechaun', 120, Leprechaun, 0x2e8b3e], ['turkey', 'Turkey', 70, Turkey, 0x6b4226],
@@ -8013,6 +8194,8 @@ const MOVE = {
   alligator: 'slither', axolotl: 'slither', fish: 'flop', whale: 'flop',
   ghost: 'float', wizard: 'float', alien: 'float', spaceman: 'lowgrav',
   gummy: 'jiggle', pinata: 'sway', peacock: 'strut', snowman: 'glide', gifty: 'spin', piggybank: 'spin',
+  lion: 'plod', jaguar: 'pounce', wolf: 'gallop', arcticfox: 'pounce', deer: 'pronk', hedgehog: 'scurry', badger: 'scurry', opossum: 'scurry', mouse: 'scurry',
+  baldeagle: 'fly', pelican: 'waddle', puffin: 'waddle', yak: 'plod', mole: 'crawl', // the crow hops, like real crows do
 };
 const moveStyle = id => MOVE[id || save.skin] || 'hop';
 // t goes 0 -> 1 over one move. Returns the height (z) and how far along the ground the move is (p).
@@ -8838,6 +9021,13 @@ function voice(n) {
     peck: () => { for (let k = 0; k < 10; k++) T(1700, 0.025, { type: 'square', v: 0.05, when: k * 0.06 }); },
     hum: () => { T(196, 0.7, { type: 'sine', to: 220, v: 0.09 }); T(220, 0.6, { type: 'sine', to: 196, v: 0.08, when: 0.7 }); },
     hiss: () => T(3200, 0.5, { type: 'sawtooth', to: 2600, v: 0.025 }),
+    growl: () => { T(95, 0.5, { type: 'sawtooth', to: 80, v: 0.08 }); T(110, 0.35, { type: 'sawtooth', to: 90, v: 0.05, when: 0.1 }); },
+    yip: () => { T(900, 0.08, { type: 'square', to: 1300 }); T(950, 0.08, { type: 'square', to: 1400, when: 0.14 }); },
+    caw: () => { T(520, 0.22, { type: 'sawtooth', to: 380 }); T(500, 0.22, { type: 'sawtooth', to: 360, when: 0.32 }); },
+    grunt: () => { T(130, 0.14, { type: 'square', to: 100 }); T(120, 0.12, { type: 'square', to: 95, when: 0.2 }); },
+    snuffle: () => { for (let k = 0; k < 4; k++) T(1800 + k * 120, 0.05, { type: 'sawtooth', to: 1500, v: 0.03, when: k * 0.09 }); },
+    screech: () => T(1700, 0.45, { type: 'sawtooth', to: 1100, v: 0.05 }),
+    yakyak: () => { for (let k = 0; k < 7; k++) T(220 + (k % 3) * 60, 0.08, { type: 'square', to: 190 + (k % 2) * 40, v: 0.06, when: k * 0.11 }); },
     thump: () => { for (let k = 0; k < 6; k++) T(90, 0.1, { type: 'sine', to: 60, v: 0.14, when: k * 0.16 }); },
     vroom: () => { T(90, 0.35, { type: 'sawtooth', to: 220, v: 0.07 }); T(220, 0.4, { type: 'sawtooth', to: 120, v: 0.06, when: 0.35 }); },
     clop: () => { T(420, 0.05, { type: 'square', to: 300, v: 0.07 }); T(360, 0.05, { type: 'square', to: 260, v: 0.06, when: 0.09 }); },
@@ -9016,6 +9206,21 @@ const TRAITS = {
   raccoon: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.5 * s; c.rig.position.z = 3 * s * Z; if (L[0] && L[1]) { L[0].rotation.x = (1.3 + Math.sin(c.t * 0.05) * 0.3) * s; L[1].rotation.x = (1.3 - Math.sin(c.t * 0.05) * 0.3) * s; } if (Math.random() < 0.25) puff(c, 0, 14, 12, 0x7ac8f0, 1, 0.08, 0.08, 500, 0.7); }, { say: 'squeak', sym: ['SCRUB SCRUB!', '#6a6a72'], dur: 1700 }), // sits up and washes its hands
   snowleopard: TR(c => { const tl = c.ud.tail, s = Math.sin(c.k * PI); if (tl) { tl.rotation.z = 1.6 * s; tl.rotation.x = 0.3 * s; } ACT.squat(c, 0.12); if (Math.random() < 0.25) puff(c, (Math.random() - 0.5) * 30, (Math.random() - 0.5) * 20, 34, 0xffffff, 1, 0.02, -0.04, 1400, 0.9); }, { say: 'meow', sym: ['PURRR...', '#8a8a92'], dur: 1900 }), // curls its huge tail around itself as snow falls
   cheetah: TR(c => { const s = Math.sin(c.k * PI); c.ud.legs.forEach((l, i) => { l.rotation.x = (i < 2 ? -1 : 1) * Math.sin(c.t * 0.07) * 0.9 * s; }); c.rig.rotation.x = Math.sin(c.t * 0.07) * 0.1 * s; if (Math.random() < 0.4) puff(c, (Math.random() - 0.5) * 8, -12, 2, 0xc8a878, 1, 0.1, 0.06, 500, 1.2); }, { say: 'whoosh', sym: ['ZOOM!', '#e0b050'], dur: 1300 }), // sprints on the spot in a cloud of dust
+  lion: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6); c.rig.rotation.x = 0.28 * s; c.rig.rotation.y = Math.sin(c.t * 0.05) * 0.1 * s; }, { say: 'roar', sym: ['ROAR!', '#c87a1a'], dur: 1600 }), // lifts his head and roars, mane shaking
+  jaguar: TR(c => { const k = c.k; if (k < 0.7) { const s = Math.min(1, Math.sin(k / 0.7 * PI) * 2); c.rig.scale.z = 1 - 0.28 * s; c.rig.scale.y = 1 + 0.08 * s; c.rig.rotation.x = -0.12 * s; c.rig.rotation.z = Math.sin(c.t * 0.03) * 0.08 * s; } else { const q = (k - 0.7) / 0.3; c.rig.position.z = Math.sin(q * PI) * 9 * Z; c.rig.rotation.x = 0.3 * Math.sin(q * PI); } }, { say: 'growl', dur: 2000 }), // crouches low and stalks, then springs
+  wolf: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.5), L = c.ud.legs; c.rig.rotation.x = 0.7 * s; c.rig.position.z = 2 * s * Z; if (L[2] && L[3]) L[2].rotation.x = L[3].rotation.x = -0.7 * s; if (c.ud.tail) c.ud.tail.rotation.x = 0.4 * s; }, { say: 'howl', sym: ['AWOOO!', '#8a8e96'], dur: 2200 }), // sits back and howls at the sky
+  arcticfox: TR(c => { const k = c.k, up = Math.sin(Math.min(1, k / 0.6) * PI); c.rig.position.z = (k < 0.6 ? up * 16 : -Math.sin((k - 0.6) / 0.4 * PI) * 4) * Z; c.rig.rotation.x = k < 0.6 ? -1.2 * Math.max(0, (k - 0.25) / 0.35) : -1.2 * (1 - (k - 0.6) / 0.4); if (k > 0.55 && k < 0.7 && Math.random() < 0.7) puff(c, (Math.random() - 0.5) * 12, 14, 2, 0xffffff, 1, 0.25, 0.3, 900, 2); }, { say: 'yip', dur: 1700 }), // leaps and dives nose-first into the snow, mousing
+  deer: TR(c => { const hd = c.ud.head, tl = c.ud.tail, k = c.k; if (hd) hd.rotation.x = k < 0.5 ? -1.1 * Math.sin(Math.min(1, k / 0.5) * PI / 2) * (1 - Math.max(0, (k - 0.4) / 0.1)) : 0.15 * Math.sin((k - 0.5) / 0.5 * PI); if (tl) tl.rotation.x = k > 0.5 ? -1.6 * Math.sin((k - 0.5) / 0.5 * PI) : 0; }, { sym: ['!', '#ffffff'], dur: 2400 }), // grazes, then freezes, head up, tail flagged white
+  hedgehog: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.8); c.rig.rotation.x = -0.9 * s; c.rig.scale.set(1 - 0.08 * s, 1 - 0.25 * s, 1 + 0.15 * s); c.rig.position.y = 3 * s * Z; }, { say: 'snuffle', dur: 1800 }), // tucks its face in and curls into a spiky ball
+  badger: TR(c => { const L = c.ud.legs, s = Math.min(1, Math.sin(c.k * PI) * 2); c.rig.rotation.x = -0.25 * s; if (L[0] && L[1]) { L[0].rotation.x = Math.sin(c.t * 0.03) * 1.1 * s; L[1].rotation.x = -Math.sin(c.t * 0.03) * 1.1 * s; } if (Math.random() < 0.45 * s) puff(c, (Math.random() - 0.5) * 8, -12, 3, 0x7a5a3a, 1, 0.12, 0.25, 800, 1.4); }, { say: 'grunt', dur: 1800 }), // digs hard, dirt flying out behind
+  opossum: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.4), a = s * PI; c.rig.rotation.y = a; c.rig.position.z = (1 - Math.cos(a)) / 2 * 15 * Z; c.ud.legs.forEach(l => { l.rotation.x = 0; }); if (c.ud.tongue) c.ud.tongue.visible = s > 0.9; }, { say: 'hiss', sym: ['PLAYING DEAD', '#8a8a92'], dur: 2600 }), // rolls onto its back, legs up, tongue out: playing dead
+  mouse: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.8), L = c.ud.legs; c.rig.rotation.x = 0.75 * s; c.rig.position.z = 2 * s * Z; if (L[0] && L[1]) L[0].rotation.x = L[1].rotation.x = 1.4 * s; const ch = c.ud.cheese; if (ch) { ch.visible = s > 0.4; ch.position.z = (7 + Math.abs(Math.sin(c.t * 0.03)) * 0.6) * Z; } }, { say: 'squeak', dur: 1800 }), // sits up on its haunches and nibbles a bit of cheese
+  baldeagle: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6); c.ud.wings.forEach((w, i) => { w.rotation.y = (i % 2 ? 1 : -1) * 1.3 * s; }); c.rig.rotation.x = 0.15 * s; c.rig.position.z = 1.5 * s * Z; }, { say: 'screech', sym: ['SHINY!', '#ffd23f'], dur: 1800 }), // spreads his wings wide, proud, his bald head gleaming
+  pelican: TR(c => { const bk = c.ud.beak, pu = c.ud.pouch, fs = c.ud.fish, k = c.k; if (bk) bk.rotation.x = k < 0.35 ? -0.5 * Math.sin(k / 0.35 * PI) : 0.9 * Math.sin((k - 0.35) / 0.65 * PI); if (pu) pu.scale.z = k > 0.2 && k < 0.8 ? 1.8 : 1; if (fs) fs.visible = k > 0.25 && k < 0.7; c.rig.rotation.x = k < 0.35 ? -0.35 * Math.sin(k / 0.35 * PI) : 0; }, { sym: ['GULP!', '#e88a4a'], dur: 2000 }), // dips to scoop a fish into its pouch, then tips its beak up and gulps
+  puffin: TR(c => { ACT.flap(c); c.rig.rotation.y = Math.sin(c.k * PI * 4) * 0.15; if (c.ud.fish) c.ud.fish.visible = c.k > 0.1 && c.k < 0.9; }, { say: 'growl', dur: 1800 }), // flaps and shows off a beakful of fish
+  crow: TR(c => { const k = c.k; ACT.peck(c, 0.5, 3); if (c.ud.shiny) c.ud.shiny.visible = k > 0.5; if (k > 0.5) c.rig.rotation.x = 0.2 * Math.sin((k - 0.5) / 0.5 * PI); }, { say: 'caw', sym: ['SHINY!', '#ffd23f'], dur: 1800 }), // pecks about, then finds something shiny
+  yak: TR(c => { const jw = c.ud.jaw, hd = c.ud.head; if (jw) jw.position.z = (-5 - Math.abs(Math.sin(c.t * 0.03)) * 1.4 * Math.sin(c.k * PI)) * Z; if (hd) hd.rotation.z = Math.sin(c.t * 0.01) * 0.15 * Math.sin(c.k * PI); }, { say: 'yakyak', sym: ['YAK YAK YAK!', '#e8dcc0'], dur: 2000 }), // never stops talking
+  mole: TR(c => { const k = c.k, d = k < 0.4 ? Math.sin(k / 0.4 * PI / 2) : k < 0.65 ? 1 : 1 - Math.sin((k - 0.65) / 0.35 * PI / 2); c.rig.position.z = -11 * d * Z; c.rig.rotation.x = -0.4 * Math.sin(Math.min(1, k / 0.4) * PI); if (k < 0.55 && Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 10, 2, 0x6a4a32, 1, 0.15, 0.3, 900, 1.6); }, { say: 'snuffle', dur: 2200 }), // digs down into the ground in a shower of dirt, then pops back up
   lemur: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.85 * s; c.rig.position.z = 5 * s * Z; if (L[0] && L[1]) { L[0].rotation.y = 1.3 * s; L[1].rotation.y = -1.3 * s; } }, { say: 'chirp', sym: ['AHH, SUN!', '#ffb000'], dur: 2000 }), // sits up with its arms out to sunbathe
   porcupine: TR(c => { const q = c.ud.quills, s = Math.min(1, Math.sin(c.k * PI) * 1.6); if (q) { q.scale.set(1 + 0.15 * s, 1 + 0.15 * s, 1 + 0.35 * s); q.children.forEach(m => { m.rotation.x = m.userData.rx * (1 - s); }); } ACT.shake(c, 0.15, 0.08); }, { say: 'snort', sym: ['BACK OFF!', '#6a4a32'], dur: 1500 }), // its quills stand on end
   thimble: TR(c => { const nd = c.ud.needle, q = Math.abs(Math.sin(c.k * PI * 3)), hit = q < 0.12; if (nd) { nd.visible = c.k > 0.04 && c.k < 0.96; nd.position.z = (21.5 + 14 * q) * Z; } c.rig.scale.set(1 + (hit ? 0.06 : 0), 1 + (hit ? 0.06 : 0), 1 - (hit ? 0.1 : 0)); if (hit && Math.random() < 0.5) puff(c, 0, 0, 21, 0xfff4a0, 2, 0.15, 0.1, 300, 0.6); }, { say: 'clack', sym: ['TINK TINK!', '#e84a8a'], dur: 1800 }), // a needle jabs down and bounces off its dimpled top
