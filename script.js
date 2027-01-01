@@ -8389,7 +8389,9 @@ const WORLD_WHY_ES = {
   rainforest: { car: ['¡PLAF!', 'Te atropelló un jeep'], truck: ['¡PLAF!', 'Te aplastó una camioneta 4x4'], train: ['¡CHUU CHUU!', 'Te arrolló el tren de la selva'], swept: ['¡FIUU!', 'La canoa te llevó lejos'] },
   space: { car: ['¡PLAF!', 'Te atropelló un buggy lunar'], truck: ['¡PLAF!', 'Te aplastó un rover lunar'], train: ['¡ZUUM!', 'Te golpeó un transbordador espacial'], eagle: ['¡ABDUCIDO!', '¡Muy lento! Un OVNI te llevó'] },
 };
-const SPLAT_KINDS = new Set(['ratp', 'poste', 'boule', 'skier', 'boarder', 'snowmobile', 'bear', 'groomer', 'cab', 'mail', 'guards', 'trike', 'ankylo', 'raptors', 'bumper', 'tram', 'jellycar', 'caketruck', 'pile', 'taxi', 'citybus', 'icecream', 'bike', 'pedicab', 'carriage', 'apple', 'safari', 'overland', 'stampede', 'vespa', 'tourists', 'boulder', 'mummywalk', 'scarab', 'swarm', 'fire', 'car', 'truck', 'bus', 'forklift', 'agv', 'canned', 'ghost', 'teacart', 'rug', 'axe', 'note', 'batbite', 'pumpkin', 'soldier', 'elf', 'rccar', 'toytruck', 'hammer', 'ball']);
+const SPLAT_KINDS = new Set(['ratp', 'poste', 'boule', 'skier', 'boarder', 'snowmobile', 'bear', 'groomer', 'cab', 'mail', 'guards', 'trike', 'ankylo', 'raptors', 'bumper', 'tram', 'jellycar', 'caketruck', 'pile', 'taxi', 'citybus', 'icecream', 'bike', 'pedicab', 'carriage', 'apple', 'safari', 'overland', 'stampede', 'vespa', 'tourists', 'boulder', 'mummywalk', 'scarab', 'swarm', 'fire', 'car', 'truck', 'bus', 'forklift', 'agv', 'canned', 'ghost', 'teacart', 'rug', 'axe', 'note', 'batbite', 'pumpkin', 'soldier', 'elf', 'rccar', 'toytruck', 'hammer', 'ball',
+  'cablecar', 'chair', 'jitney', 'trolley', 'cash', 'fish', 'raven']); // every vehicle or thrown thing that runs you over or hits you must be here, or you get no splat
+const FLING_KINDS = new Set(['train', 'subway', 'sleigh', 'police', 'muni']); // these knock you flying instead
 const why = k => isEs() ? ((WORLD_WHY_ES[WID] && WORLD_WHY_ES[WID][k]) || WHY_ES[k] || WHY_ES.car) : ((W.why && W.why[k]) || WHY[k] || WHY.car);
 function die(kind, o = {}) {
   if (state !== 'play') return;
@@ -8400,10 +8402,10 @@ function die(kind, o = {}) {
   P.hop = null; queued = null; setDanger(false); $('trainBanner').classList.remove('on');
   stopMusic(); persist();
   const col = skinById(save.skin).col;
-  if (SPLAT_KINDS.has(kind) || kind === 'train' || kind === 'subway' || kind === 'sleigh' || kind === 'police' || kind === 'stamp') {
+  if (SPLAT_KINDS.has(kind) || FLING_KINDS.has(kind) || kind === 'stamp') {
     sfx('splat'); vib([40, 30, 100]);
     for (let i = 0; i < 16; i++) particle(P.x, P.y, P.z + 20, i % 3 ? col : 0xff5d7a, 0.35, 0.5, 900, 0.7);
-    if (kind === 'train' || kind === 'subway' || kind === 'sleigh' || kind === 'police') { death.vx = o.dir * 1.2; death.vz = 0.9; sfx(kind === 'police' ? 'siren' : 'horn'); }
+    if (FLING_KINDS.has(kind)) { death.vx = o.dir * 1.2; death.vz = 0.9; sfx(kind === 'police' ? 'siren' : 'horn'); }
   } else if (kind === 'void' || kind === 'grate') {
     sfx('bump'); vib([30, 30, 80]);
     for (let i = 0; i < 14; i++) particle(P.x, P.y, P.z + 2, i % 2 ? 0xd0b67c : 0xb39a5a, 0.25, 0.25, 600, 0.7);
@@ -8433,7 +8435,7 @@ function updateDeath(dt) {
   } else if (SPLAT_KINDS.has(d.kind)) {
     rig.scale.z = Math.max(0.12, 1 - d.t / 70); rig.scale.x = rig.scale.y = Math.min(1.4, 1 + d.t / 160);
     P.z = lanes[P.lane].top * Z + 0.5;
-  } else if (d.kind === 'train' || d.kind === 'subway' || d.kind === 'sleigh' || d.kind === 'police') {
+  } else if (FLING_KINDS.has(d.kind)) {
     P.x += d.vx * dt; P.z += d.vz * dt; d.vz -= 0.0018 * dt; P.mesh.rotation.x += 0.02 * dt; P.mesh.rotation.y += 0.013 * dt;
   } else if (d.kind === 'void' || d.kind === 'grate') { // drops straight down the pit, fast
     P.z -= (0.35 + d.t * 0.004) * dt; P.mesh.visible = d.t < 380;
@@ -9104,7 +9106,7 @@ function runTrait(root, ud, t, moving, local) {
 }
 function traitDie(kind) { // special ends when a vehicle hits you
   if (save.skin === 'hyena') voice('laugh'); // the hyena laughs when you go
-  const id = save.skin, hit = SPLAT_KINDS.has(kind) || ['car', 'truck', 'train', 'subway', 'police', 'sleigh', 'bus', 'schoolbus'].includes(kind);
+  const id = save.skin, hit = SPLAT_KINDS.has(kind) || FLING_KINDS.has(kind) || ['bus', 'schoolbus'].includes(kind);
   if (!hit || !P.mesh) return;
   const p = P.mesh.position, burst = (cols, n, spd = 0.35, up = 0.5, size = 1.2) => { for (let i = 0; i < n; i++) particle(p.x, p.y, p.z + 14 * Z, cols[Math.floor(Math.random() * cols.length)], spd, up, 1400, size); };
   if (id === 'pinata') { burst(CANDY, 60); voice('squeak'); P.mesh.visible = false; }                                         // explodes into candy
