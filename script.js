@@ -206,6 +206,8 @@ const ES_NAMES = {
   liberty: 'Corona de la Libertad', gradrobe: 'Toga de Graduación', santasuit: 'Traje de Santa', lederhosen: 'Lederhosen',
   meadow: 'Pradera', winter: 'Invierno Mágico', desert: 'Desierto', space: 'Espacio Exterior',
   rainforest: 'Selva Tropical', dinovalley: 'Valle de los Dinosaurios', skimountain: 'Montaña de Esquí', london: 'Londres', paris: 'París', atlantic: 'Atlantic City', sanfrancisco: 'San Francisco', midway: 'Carnaval', candy: 'Reino de los Dulces', octopus: 'Pulpo', trex: 'Bebé T-Rex', cowpoke: 'Vaquero', mariachi: 'Mariachi', junior: 'Junior', bubi: 'Bubi', charro: 'Sombrero de Charro', parrot: 'Loro', poodle: 'Caniche Francés', horseknight: 'Caballero a Caballo', seaturtle: 'Tortuga Marina', narwhal: 'Narval', sloth: 'Perezoso', bee: 'Abeja', mermaid: 'Sirena', flowercrown: 'Corona de Flores', stargl: 'Lentes de Estrella', tutu: 'Tutú', notetrail: 'Rastro de Notas', hearttrail: 'Rastro de Corazones', startrail: 'Rastro de Estrellas', petaltrail: 'Rastro de Pétalos', cannery: 'Enlatadora Crossy', mansion: 'Mansión Embrujada', workshop: 'Taller de Juguetes', savanna: 'Sabana Africana', venice: 'Venecia', pyramid: 'Pirámide del Faraón', nyc: 'Escape de Nueva York', balloondog: 'Perro de Globo', taxi: 'Taxi', snowboarder: 'J-Mac', skier: 'Esquiador', emu: 'Emú', sabretooth: 'Tigre Dientes de Sable', longrooster: 'Gallo Cuellilargo', platypus: 'Ornitorrinco', friedchicken: 'Pollo Frito', roastturkey: 'Pavo Asado', skates: 'Patines de Hielo', heels: 'Tacones Altos', chucks: 'Chuck Taylor', rainboots: 'Botas de Lluvia', grizzly: 'Oso', salamander: 'Salamandra', minieiffel: 'Mini Torre Eiffel', mime: 'Mimo', doubledecker: 'Autobús de Dos Pisos', phonebox: 'Cabina Roja', royalguard: 'Guardia Real', bearskin: 'Gorro de Guardia Real', tiara: 'Tiara de la Reina', beanie: 'Gorro de Invierno', snowboard: 'Tabla de Snowboard', skis: 'Esquís', statuelady: 'Dama Estatua', pizzachef: 'Chef Pizzero', warthog: 'Jabalí Verrugoso', flamingo: 'Flamenco', hyena: 'Hiena', camel: 'Camello', reindeer: 'Reno', popcorn: 'Cubeta de Palomitas', jellyfish: 'Medusa', hamster: 'Hámster en su Bola', goldengoose: 'Ganso Dorado', piratehat: 'Sombrero Pirata', knight: 'Casco de Caballero', witchhat: 'Sombrero de Bruja', hardhat: 'Casco de Obra', bunnyears: 'Orejas de Conejo', icecream: 'Sombrero de Helado', snorkel: 'Esnórquel', glasses3d: 'Lentes 3D', monocle: 'Monóculo', heromask: 'Antifaz de Héroe', lifejacket: 'Chaleco Salvavidas', footprints: 'Rastro de Huellas', rainbowtrail: 'Rastro de Arcoíris', bubbletrail: 'Rastro de Burbujas', confettitrail: 'Rastro de Confeti', kiwi: 'Kiwi', policecar: 'Patrulla', moneytrail: 'Rastro de Dinero', alligator: 'Caimán', yeti: 'Yeti', tiger: 'Tigre', elephant: 'Elefante', axolotl: 'Ajolote', whale: 'Ballena', moose: 'Alce',
+  computer: 'Computadora Retro', blacksheep: 'Oveja Negra', phasechicken: 'Pollo Interdimensional', rattlesnake: 'Serpiente de Cascabel', goblin: 'Duende Verde', cyclops: 'Cíclope', hobbit: 'Hobbit', invisibleman: 'Hombre Invisible', centaur: 'Centauro', pineapple: 'Piña', minotaur: 'Minotauro', beachball: 'Pelota de Playa', newt: 'Tritón', echidna: 'Equidna', wombat: 'Wómbat', dingo: 'Dingo', cockatoo: 'Cacatúa', matryoshka: 'Matrioskas',
+  nightvision: 'Gafas de Visión Nocturna', pacifier: 'Chupón',
   lion: 'León', jaguar: 'Jaguar', wolf: 'Lobo', arcticfox: 'Zorro Ártico', deer: 'Venado', hedgehog: 'Erizo', badger: 'Tejón', opossum: 'Zarigüeya', mouse: 'Ratón', baldeagle: 'Águila Muy Calva', pelican: 'Pelícano', puffin: 'Frailecillo', crow: 'Cuervo', yak: 'Yak Parlanchín', mole: 'Topo',
   skunk: 'Zorrillo', armadillo: 'Armadillo', pufferfish: 'Pez Globo', chameleon: 'Camaleón', woodpecker: 'Pájaro Carpintero', aardvark: 'Cerdo Hormiguero', alpaca: 'Alpaca', dodo: 'Dodo', kookaburra: 'Cucaburra', komodo: 'Dragón de Komodo', spider: 'Araña', scorpion: 'Escorpión', lobster: 'Langosta', orangutan: 'Orangután', gorilla: 'Gorila', toucan: 'Tucán', raccoon: 'Mapache', snowleopard: 'Leopardo de las Nieves', cheetah: 'Guepardo', lemur: 'Lémur', porcupine: 'Puercoespín', thimble: 'Dedal', iron: 'Plancha', battleship: 'Acorazado', racecar: 'Auto de Carreras', wheelbarrow: 'Carretilla', tophatpiece: 'Sombrero de Copa', boot: 'Bota', scottie: 'Terrier Escocés', gondola: 'Góndola', vespa: 'Vespa', gondoliere: 'Gondolero', cablecar: 'Tranvía de Cable', sealion: 'León Marino', chocolate: 'Cuadrito de Chocolate', paperdragon: 'Dragón de Papel',
   headphones: 'Audífonos', newsboy: 'Gorra Newsboy', trapper: 'Gorro de Trampero', fedora: 'Fedora', bowler: 'Bombín', porkpie: 'Sombrero Pork Pie', buckethat: 'Gorro de Pescador', beret: 'Boina', yarmulke: 'Kipá', hijab: 'Hiyab', keffiyeh: 'Kufiya', veil: 'Velo de Novia', conical: 'Sombrero Cónico', aviators: 'Lentes de Aviador', xray: 'Lentes de Rayos X', clogs: 'Zuecos', ballet: 'Zapatillas de Ballet', kimono: 'Kimono', dashiki: 'Dashiki', poncho: 'Poncho Mexicano', kilt: 'Falda Escocesa', diaper: 'Pañal', weddingdress: 'Vestido de Novia',
@@ -405,25 +407,25 @@ function startMidi() {
 const Z = 2, U = 42, LW = U * Z, COLS = 17, MID = 8, HALF_U = U * COLS / 2, HALF = HALF_U * Z;
 const TOP = { grass: 3, road: 0, chase: 0, rail: 1, river: -3, crater: 3, rocket: 1, lava: -3, wall: 3, belt: 3, press: 3, trap: 3, exit: 3, backwall: 3 };
 const HOME = { // characters and gear that belong in a world hop a little faster there
-  atlantic: ['thimble', 'iron', 'battleship', 'racecar', 'wheelbarrow', 'tophatpiece', 'boot', 'scottie'],
+  atlantic: ['beachball', 'thimble', 'iron', 'battleship', 'racecar', 'wheelbarrow', 'tophatpiece', 'boot', 'scottie'],
   skimountain: ['wolf', 'yak', 'baldeagle', 'grizzly', 'snowboarder', 'skier', 'yeti', 'snowleopard', 'snowboard', 'skis'],
   winter: ['arcticfox', 'puffin', 'penguin', 'polarbear', 'snowman', 'reindeer', 'santa', 'elf', 'yeti', 'nutcracker', 'gingerbread', 'skates', 'skis', 'snowboard', 'santahat', 'santasuit'],
-  desert: ['camel', 'cowpoke', 'scorpion', 'vulture', 'armadillo', 'cowboy', 'sombrero'],
-  space: ['alien', 'spaceman', 'robot', 'astronaut', 'jetpack'],
-  rainforest: ['jaguar', 'monkey', 'parrot', 'sloth', 'toucan', 'frog', 'axolotl', 'chameleon', 'orangutan', 'gorilla', 'tiger', 'alligator', 'safari'],
+  desert: ['rattlesnake', 'camel', 'cowpoke', 'scorpion', 'vulture', 'armadillo', 'cowboy', 'sombrero'],
+  space: ['phasechicken', 'alien', 'spaceman', 'robot', 'astronaut', 'jetpack'],
+  rainforest: ['pineapple', 'cockatoo', 'jaguar', 'monkey', 'parrot', 'sloth', 'toucan', 'frog', 'axolotl', 'chameleon', 'orangutan', 'gorilla', 'tiger', 'alligator', 'safari'],
   savanna: ['lion', 'zebra', 'hippo', 'buffalo', 'rhino', 'ostrich', 'baboon', 'vulture', 'gazelle', 'meerkat', 'warthog', 'hyena', 'cheetah', 'giraffe', 'elephant', 'safari'],
   venice: ['gondola', 'vespa', 'gondoliere', 'pizzachef', 'gondolier', 'carnival'],
   cannery: ['fish', 'crab', 'lobster', 'octopus'],
-  mansion: ['crow', 'ghost', 'dracula', 'werewolf', 'mummy', 'frankenstein', 'lagoon', 'witchhat'],
-  pyramid: ['mummy', 'camel', 'scorpion', 'pharaoh'],
-  workshop: ['nutcracker', 'robot', 'elf', 'gifty', 'windup'],
+  mansion: ['invisibleman', 'goblin', 'crow', 'ghost', 'dracula', 'werewolf', 'mummy', 'frankenstein', 'lagoon', 'witchhat'],
+  pyramid: ['cyclops', 'minotaur', 'centaur', 'mummy', 'camel', 'scorpion', 'pharaoh'],
+  workshop: ['matryoshka', 'computer', 'nutcracker', 'robot', 'elf', 'gifty', 'windup'],
   dinovalley: ['dino', 'trex', 'sabretooth'],
   midway: ['clown', 'balloondog', 'popcorn', 'clownhat', 'clownnose'],
   candy: ['gummy', 'gingerbread', 'pinata'],
   london: ['doubledecker', 'phonebox', 'royalguard', 'bearskin', 'tiara', 'bowler'],
   paris: ['minieiffel', 'mime', 'poodle', 'beret'],
   nyc: ['taxi', 'statuelady', 'policecar', 'liberty'],
-  meadow: ['chicken', 'pig', 'cow', 'sheep', 'duck', 'goat', 'bunny', 'deer', 'hedgehog', 'badger', 'mouse', 'mole', 'opossum'],
+  meadow: ['chicken', 'pig', 'cow', 'sheep', 'blacksheep', 'newt', 'duck', 'goat', 'bunny', 'deer', 'hedgehog', 'badger', 'mouse', 'mole', 'opossum'],
   sanfrancisco: ['pelican', 'cablecar', 'sealion', 'chocolate', 'paperdragon'],
 };
 const homeFast = () => { const h = HOME[WID]; return !!h && (h.includes(save.skin) || Object.values(save.gear).some(g => g && h.includes(g))); };
@@ -1063,6 +1065,217 @@ function Mole() { /* a mole: velvety dark grey, huge pink shovel paws, a pink po
   box(g, 1.6, 3, 1.6, Pk, 0, -10.6, 5);
   return A(r, [0, 7, 10.5, 9, 8], [12, 8.4, 9], [5, 8, 10, 8], [-1, 6.5, 12, 16, 8], [-2, 10.5, 12, 1]);
 }
+function RetroComputer() { /* a chunky retro all-in-one computer: a rounded two-tone case, a smiling face on its glowing screen, a little keyboard in front; it boots up */
+  const r = rigged(), g = r.userData.rig, C = 0x3ab8c8, C2 = 0xe8f4f4, K = 0x1d1d26, Sc = 0x123a2a;
+  box(g, 18, 16, 3, C2, 0, -1, 1.5); box(g, 20, 17, 18, C, 0, -1, 12); box(g, 18, 14, 4, C, 0, -3, 22.5); box(g, 21, 1, 2, C2, 0, 7.6, 3.5, { ns: 1 });
+  box(g, 15, 1, 12, C2, 0, 7.6, 13, { ns: 1 });
+  const sc = box(g, 13, 1, 10, Sc, 0, 8.2, 13, { ns: 1, m: { emissive: 0x0a3a1a } }); r.userData.screen = sc;                       /* the glowing screen */
+  const face = new THREE.Group(); g.add(face); r.userData.face = face;
+  for (const s of [-1, 1]) box(face, 2, 0.4, 2.4, 0x6aff9a, s * 3, 8.8, 15.5, { ns: 1, m: { emissive: 0x3aff6a } });
+  box(face, 6, 0.4, 1, 0x6aff9a, 0, 8.8, 10.6, { ns: 1, m: { emissive: 0x3aff6a } }); for (const s of [-1, 1]) box(face, 1, 0.4, 1, 0x6aff9a, s * 3.5, 8.8, 11.6, { ns: 1, m: { emissive: 0x3aff6a } });
+  const bar = box(g, 0.1, 0.4, 1.4, 0x6aff9a, -5.5, 8.8, 9, { ns: 1, m: { emissive: 0x3aff6a } }); bar.visible = false; r.userData.bar = bar; /* a loading bar for booting */
+  box(g, 3, 0.6, 0.8, 0xff7a3a, 6, 8.2, 4.6, { ns: 1, m: { emissive: 0xaa3a10 } });                                                    /* the power light */
+  box(g, 16, 7, 1.6, C2, 0, 12, 0.8); for (let x = -6; x <= 6; x += 2) for (const y of [10, 12, 14]) box(g, 1.4, 1.4, 0.6, 0xb8c8c8, x, y, 1.8, { ns: 1 });
+  return A(r, [0, -2, 24.5, 18, 14], [8.8, 15.5, 13], [0, 3, 21, 17], [-1, 12, 20, 17, 18], [-10, 14, 14]);
+}
+function BlackSheep() { /* the black sheep of the family: dark woolly fleece, a black face and legs, a little grumpy */
+  const r = rigged(), g = r.userData.rig, W = 0x2e2a2c, W2 = 0x3e3a3c, K = 0x161416;
+  legs4(r, K, 5, 4.5, 4, -5, K);
+  box(g, 15, 19, 11, W, 0, -1, 10.5);
+  for (const [x, y] of [[-4, -6], [4, -6], [-4, 2], [4, 2], [0, -2]]) box(g, 7, 7, 3, W2, x, y, 17);
+  box(g, 8, 8, 8, K, 0, 11, 16); box(g, 9, 5, 3, W2, 0, 10, 20.5);
+  for (const k of [-1, 1]) box(g, 4, 2, 1.6, K, k * 5.5, 10, 18);
+  whiteEyes(g, 2, 15, 17, 0.8); for (const k of [-1, 1]) { const b = box(g, 2.6, 0.6, 0.6, 0x5a5a5a, k * 2, 15.1, 18.4, { ns: 1 }); b.rotation.y = k * 0.35; }  /* a grumpy brow */
+  box(g, 4, 3, 4, W2, 0, -11.5, 14);
+  return A(r, [0, 11, 22, 9, 8], [15, 17, 8], [11, 13, 8.4, 8.4], [-1, 10.5, 15, 19, 11], [-2, 18.5, 12, 1]);
+}
+function PhaseChicken() { /* a chicken caught between dimensions: every so often it glitches, flickering out and splitting into ghostly cyan and magenta copies */
+  const r = Chicken(), g = r.userData.rig, ghosts = [];
+  for (const col of [0x3af0ff, 0xff3af0]) { const gh = g.clone(true); gh.visible = false; r.add(gh); ghosts.push(gh);                  /* two ghostly copies from the other dimensions */
+    const gm = new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.45, depthWrite: false }); gh.traverse(o => { if (o.isMesh) { o.material = gm; o.castShadow = false; } }); }
+  r.userData.tick = t => { const k = t % 2600, on = k < 420;                                                                             /* a short glitch every couple of seconds */
+    if (!on) { if (!g.visible || ghosts[0].visible) { g.visible = true; ghosts.forEach(h => { h.visible = false; }); } return; }
+    const f = Math.floor(t / 45) % 4; g.visible = f !== 1 && f !== 3;
+    ghosts.forEach((h, i) => { h.visible = f !== 2; h.position.set((i ? 1 : -1) * (2 + Math.random() * 3) * Z, (Math.random() - 0.5) * 2 * Z, g.position.z); h.rotation.copy(g.rotation); h.scale.copy(g.scale); }); };
+  return r;
+}
+function Rattlesnake() { /* a western diamondback rattlesnake: tan with dark diamonds down its back, a flat wedge head, and the rattle on its raised tail */
+  const r = rigged(), g = r.userData.rig, C = 0xc8a870, D = 0x5a4026, Bl = 0xe8dcc0, K = 0x1d1d26;
+  const path = []; for (let k = 0; k <= 16; k++) { const a = k / 16; path.push([Math.sin(a * PI * 2.2) * 6 * (1 - a * 0.3), 8 - a * 22]); }
+  path.forEach(([x, y], k) => { const w = 5.2 - k * 0.15; box(g, w, 3, 3.6, C, x, y, 1.9); box(g, w * 0.5, 1.6, 0.6, (k % 2) ? D : Bl, x, y, 3.9, { ns: 1 }); });           /* the body winding along the ground, diamonds on its back */
+  const nk = box(g, 4, 3, 7, C, 0, 9, 5); nk.rotation.x = -0.3;
+  const hd = new THREE.Group(); hd.position.set(0, 11 * Z, 9 * Z); g.add(hd); r.userData.head = hd;
+  box(hd, 6, 7, 3.4, C, 0, 1.5, 0); box(hd, 4, 2, 2.6, C, 0, 5.4, -0.3); box(hd, 6.2, 3, 0.6, D, 0, 0.5, 1.8, { ns: 1 });
+  for (const s of [-1, 1]) { box(hd, 0.6, 1.4, 1.2, 0xe0c040, s * 3.1, 3, 0.6, { ns: 1 }); box(hd, 0.7, 0.5, 1, K, s * 3.15, 3.2, 0.6, { ns: 1 }); }
+  const tg = new THREE.Group(); tg.position.set(0, 6.6 * Z, -0.8 * Z); hd.add(tg); tg.visible = false; r.userData.tongue = tg; box(tg, 0.5, 3, 0.4, 0xd62838, 0, 1.2, 0, { ns: 1 }); for (const s of [-1, 1]) box(tg, 0.4, 1.4, 0.4, 0xd62838, s * 0.5, 3, 0, { ns: 1 });
+  const [tx, ty] = path[16]; const tl = new THREE.Group(); tl.position.set(tx * Z, ty * Z, 3 * Z); g.add(tl); r.userData.rattle = tl;        /* the rattle, held up */
+  for (let k = 0; k < 4; k++) box(tl, 2.6 - k * 0.3, 1.6, 2.2 - k * 0.2, k % 2 ? 0xd8c8a0 : 0xb8a880, 0, -0.6, 1 + k * 1.8);
+  return A(r, [0, 12.5, 11, 6, 7], [14, 9.6, 6], [0, 7, 5, 4], [0, 2, 8, 20, 4], [-4, 4, 6, 1]);
+}
+function Goblin() { /* a goblin: small, green, long pointed ears, a big hooked nose, a toothy grin, a ragged brown tunic; it cackles and rubs its hands */
+  const r = rigged(), g = r.userData.rig, Sk = 0x7ab83a, Sk2 = 0x5a9a2a, Tu = 0x7a5a3a, K = 0x1d1d26;
+  leg(r, -2.6, 0, 4, Sk2, Sk2, 3, 4.6); leg(r, 2.6, 0, 4, Sk2, Sk2, 3, 4.6);
+  box(g, 11, 8, 9, Tu, 0, 0, 8.5); for (const x of [-4, -1, 2, 4.4]) box(g, 2, 8.2, 2, Tu, x, 0, 3.4);                              /* the ragged hem */
+  box(g, 12, 8.4, 1.4, 0x3a2a1a, 0, 0, 11, { ns: 1 });
+  const arms = []; for (const s of [-1, 1]) { const a = new THREE.Group(); a.position.set(s * 6.5 * Z, 0, 12 * Z); g.add(a); arms.push(a); box(a, 2.6, 2.6, 8, Sk, 0, 0, -4); box(a, 3, 3, 2.4, Sk2, 0, 0.4, -8.6); }
+  r.userData.arms = arms;
+  box(g, 10, 9, 8, Sk, 0, 1, 17); box(g, 2.6, 4, 2.6, Sk2, 0, 6.5, 17); box(g, 2, 1.6, 2, Sk2, 0, 8, 15.6);                           /* head, long hooked nose */
+  box(g, 6, 0.6, 1.6, 0x3a1a1a, 0, 5.6, 14, { ns: 1 }); for (const x of [-2, 0, 2]) box(g, 1, 0.7, 1, 0xf4f0d0, x, 5.7, 14.4, { ns: 1 }); /* a toothy grin */
+  for (const s of [-1, 1]) { const e = box(g, 6, 2, 2.6, Sk, s * 7.5, 0, 18.4); e.rotation.y = s * 0.35; box(g, 2.6, 1, 1.2, 0xc8d870, s * 9, 0.6, 19.4, { ns: 1 }); }
+  for (const s of [-1, 1]) { box(g, 2.2, 0.6, 2, 0xffd23f, s * 2.6, 5.6, 18.6, { ns: 1, m: { emissive: 0x554400 } }); box(g, 1, 0.7, 1.6, K, s * 2.6, 5.8, 18.6, { ns: 1 }); }
+  return A(r, [0, 1, 21, 10, 9], [5.6, 18.6, 10], [0, 13, 11.4, 8.4], [0, 8.5, 11, 8, 9], [-4.5, 9, 10]);
+}
+function Cyclops() { /* a cyclops: a big one-eyed giant in an animal-hide tunic, carrying a wooden club; it blinks its one huge eye */
+  const r = rigged(), g = r.userData.rig, Sk = 0xd8a880, Sk2 = 0xc08a60, Hd = 0x9a7a4a, K = 0x1d1d26;
+  leg(r, -3.4, 0, 7, Sk, 0x7a5a3a, 4, 5.4); leg(r, 3.4, 0, 7, Sk, 0x7a5a3a, 4, 5.4);
+  box(g, 14, 10, 12, Hd, 0, 0, 12.5); for (const [x, y] of [[-3, 5.1], [3, 5.1], [0, -5.1]]) box(g, 3, 0.4, 3, 0x6a4a2a, x, y, 13, { ns: 1 });  /* hide tunic with spots */
+  box(g, 7, 10.4, 12.4, Sk, 4, 0, 14); box(g, 14.4, 10.4, 1.6, 0x5a3a1a, 0, 0, 8.6, { ns: 1 });                                          /* one bare shoulder, a belt */
+  for (const s of [-1, 1]) box(g, 3.6, 3.6, 10, Sk, s * 8.8, 0, 13);
+  const cl = new THREE.Group(); cl.position.set(8.8 * Z, 1 * Z, 8 * Z); g.add(cl); r.userData.club = cl;                                 /* the club in his hand */
+  const c1 = box(cl, 2, 2, 8, 0x8a5a2a, 0, 3, 2); c1.rotation.x = -0.9; const c2 = box(cl, 4, 4, 6, 0x7a4a1a, 0, 7, 5.5); c2.rotation.x = -0.9;
+  box(g, 12, 11, 11, Sk, 0, 0, 24); box(g, 12.4, 11.4, 2.4, 0x5a3a1a, 0, 0, 30);                                                           /* the head, shaggy hair */
+  const eye = new THREE.Group(); eye.position.set(0, 5.6 * Z, 25.6 * Z); g.add(eye); r.userData.eye = eye;
+  box(eye, 6, 0.6, 5, 0xffffff, 0, 0, 0, { ns: 1 }); box(eye, 3, 0.7, 3, 0x3a7ad8, 0, 0.1, 0, { ns: 1 }); box(eye, 1.6, 0.8, 1.6, K, 0, 0.2, 0, { ns: 1 }); box(eye, 0.7, 0.9, 0.7, 0xffffff, 0.6, 0.25, 0.6, { ns: 1 });
+  const lid = box(g, 6.4, 0.9, 5.4, Sk2, 0, 5.8, 25.6, { ns: 1 }); lid.visible = false; r.userData.lid = lid;
+  box(g, 7, 0.6, 1.2, 0x5a3a1a, 0, 5.7, 28.8, { ns: 1 }); box(g, 2.4, 2, 2, Sk2, 0, 6.4, 22.6); box(g, 5, 0.6, 1, 0x7a3a2a, 0, 5.7, 20.4, { ns: 1 });
+  return A(r, [0, 0, 31, 12, 11], [5.6, 25.6, 12], [0, 18.6, 14.4, 10.4], [0, 12.5, 14, 10, 12], [-5.5, 13, 12]);
+}
+function Hobbit() { /* a little halfling: curly brown hair, pointed ears, a green waistcoat over a yellow shirt, and big bare hairy feet; it stops for second breakfast */
+  const r = rigged(), g = r.userData.rig, Sk = 0xf2c8a0, Hr = 0x6a4222, K = 0x1d1d26;
+  for (const s of [-1, 1]) { leg(r, s * 2.6, 0, 4, 0x7a6a4a, null); box(g, 4, 6.4, 2, Sk, s * 2.6, 1.6, 1); for (const x of [-1, 0, 1]) box(g, 1, 3, 0.8, Hr, s * 2.6 + x, 1.4, 2.3, { ns: 1 }); } /* big bare feet with hairy tops */
+  box(g, 11, 8, 9, 0xf0d060, 0, 0, 9.5); box(g, 11.4, 8.4, 6, 0x2e7a3a, 0, 0, 10.6); box(g, 3, 8.6, 6, 0xf0d060, 0, 0, 10.6, { ns: 1 });  /* a green waistcoat over a yellow shirt */
+  for (const z of [9, 11, 13]) box(g, 0.8, 0.5, 0.8, 0xd8b030, 1.8, 4.4, z, { ns: 1 });
+  const arms = []; for (const s of [-1, 1]) { const a = new THREE.Group(); a.position.set(s * 6.2 * Z, 0, 13 * Z); g.add(a); arms.push(a); box(a, 2.4, 2.6, 7, 0xf0d060, 0, 0, -3.5); box(a, 2.4, 2.6, 2, Sk, 0, 0, -7.6); }
+  r.userData.arms = arms;
+  const food = new THREE.Group(); food.visible = false; arms[1].add(food); r.userData.food = food;                                       /* a sandwich for second breakfast */
+  box(food, 4, 3, 0.8, 0xe8c888, 0, 1.6, -8.6); box(food, 4.2, 3.2, 0.5, 0x6ac83a, 0, 1.6, -8); box(food, 4, 3, 0.8, 0xe8c888, 0, 1.6, -7.4);
+  box(g, 9, 8, 8, Sk, 0, 0.5, 18); for (const [x, y, z] of [[-3.6, -1, 22.5], [0, -1.5, 23], [3.6, -1, 22.5], [-4.6, 1.5, 21], [4.6, 1.5, 21], [-2, 2.6, 22.6], [2, 2.6, 22.6], [0, -3.6, 20], [-4.6, -2.6, 19], [4.6, -2.6, 19]]) box(g, 2.6, 2.6, 2.6, Hr, x, y, z); /* curly hair */
+  for (const s of [-1, 1]) { const e = box(g, 1.4, 2, 3, Sk, s * 5, 0.5, 19.6); e.rotation.y = s * -0.3; }
+  frontEyes(g, 2, 4.6, 18.8, 0.6); box(g, 1.6, 1.4, 1.4, 0xe8a880, 0, 4.9, 17.4); box(g, 3, 0.5, 0.6, 0x9a4a3a, 0, 4.6, 15.8, { ns: 1 });
+  return A(r, [0, 0.5, 24, 9, 8], [4.6, 18.8, 9], [0, 14, 11.4, 8.4], [0, 9.5, 11, 8, 9], [-4.5, 10, 10]);
+}
+function InvisibleMan() { /* the Invisible Man: you only see what he wears. Without gear there is just a faint shimmer in the air and his shadow on the ground */
+  const r = rigged(), g = r.userData.rig, gh = { m: { transparent: true, opacity: 0.08, depthWrite: false } };
+  const sh = m => { m.castShadow = true; return m; };
+  for (const s of [-1, 1]) { const l = leg(r, s * 2.8, 0, 8, 0xdde8f0, null); l.traverse(o => { if (o.isMesh) { o.material = mat(0xdde8f0, gh.m); o.castShadow = true; } }); }
+  sh(box(g, 12, 8, 12, 0xdde8f0, 0, 0, 14, gh)); for (const s of [-1, 1]) sh(box(g, 3, 3, 11, 0xdde8f0, s * 7.6, 0, 14, gh));
+  sh(box(g, 4, 4, 2, 0xdde8f0, 0, 0, 21, gh)); sh(box(g, 9, 9, 9, 0xdde8f0, 0, 0, 26.5, gh));
+  return A(r, [0, 0, 31, 9, 9], [4.6, 27.5, 9], [0, 21.5, 12.4, 8.4], [0, 14, 12, 8, 12], [-4.5, 15, 11]);
+}
+function Centaur() { /* a centaur: a horse's body and legs with a man's torso, arms and head; he carries a bow and rears up */
+  const r = rigged(), g = r.userData.rig, Hb = 0x8a5a32, Hb2 = 0x6a4222, Sk = 0xe8b890, Hr = 0x3a2a1a, K = 0x1d1d26;
+  legs4(r, Hb, 9, 3.6, 5, -6, K);
+  box(g, 11, 20, 9, Hb, 0, -2, 13); const tl = box(g, 3, 3, 10, Hr, 0, -13, 12); tl.rotation.x = 0.5;
+  box(g, 10, 7, 11, Sk, 0, 7, 20.5); box(g, 10.4, 7.4, 3, 0x2e6a9a, 0, 7, 16.6); const st = box(g, 2, 7.6, 12, 0x7a5a3a, 0, 7, 21); st.rotation.y = 0.6; /* torso, a sash, the quiver strap */
+  for (const s of [-1, 1]) box(g, 3, 3, 10, Sk, s * 6.5, 7, 20);
+  const bw = new THREE.Group(); bw.position.set(-6.5 * Z, 9 * Z, 16 * Z); g.add(bw);                                                      /* his bow */
+  box(bw, 0.8, 0.8, 14, 0x7a4a1a, 0, 1.2, 0); box(bw, 0.3, 0.3, 14, 0xeeeeee, 0, -0.4, 0, { ns: 1 });
+  box(g, 8, 8, 8, Sk, 0, 8, 30); box(g, 8.4, 8.4, 3, Hr, 0, 7, 34); box(g, 8.4, 3, 6, Hr, 0, 4.4, 31.4);
+  frontEyes(g, 2.2, 12.2, 30.6, 0.6); box(g, 1.6, 1.2, 1.6, 0xd8a070, 0, 12.5, 29.4); box(g, 5, 1, 2, Hr, 0, 12.2, 27.2, { ns: 1 });
+  box(g, 3, 3, 7, 0x7a5a3a, 3, 3, 24); for (const x of [2.2, 3, 3.8]) box(g, 0.5, 0.5, 3, 0xd62828, x, 3, 29, { ns: 1 });                 /* the quiver of arrows */
+  return A(r, [0, 8, 35.5, 8, 8], [12.2, 30.6, 8], [8, 25.5, 10.4, 7.4], [-2, 13, 11, 20, 9], [-4, 19, 10, 1]);
+}
+function Pineapple() { /* a pineapple: a golden diamond-patterned body, a tall spiky green crown, a happy face and little legs; it dances a hula */
+  const r = rigged(), g = r.userData.rig, Y = 0xe8b838, Y2 = 0xc8902a, Gr = 0x3a9a3a, Gr2 = 0x2a7a2a, K = 0x1d1d26;
+  leg(r, -2.6, 0, 2.5, Gr2, Gr2, 2.6, 3.4); leg(r, 2.6, 0, 2.5, Gr2, Gr2, 2.6, 3.4);
+  box(g, 11, 11, 14, Y, 0, 0, 10); box(g, 9, 9, 2, Y, 0, 0, 17.6);
+  for (let z = 4.5; z <= 16; z += 2.8) for (let x = -4; x <= 4.1; x += 2.6) { const o = (Math.round(z / 2.8) % 2) * 1.3; for (const f of [[0, 5.6], [0, -5.6]]) box(g, 1.2, 0.5, 1.2, Y2, x + o, f[1], z, { ns: 1 }); for (const sx of [-1, 1]) box(g, 0.5, 1.2, 1.2, Y2, sx * 5.6, x + o, z, { ns: 1 }); } /* the diamond pattern */
+  const cr = new THREE.Group(); cr.position.set(0, 0, 18.5 * Z); g.add(cr); r.userData.crown = cr;
+  for (let k = 0; k < 8; k++) { const a = k / 8 * PI * 2, lf = box(cr, 1.6, 1.6, 9 - (k % 2) * 2, k % 2 ? Gr2 : Gr, Math.cos(a) * 2, Math.sin(a) * 2, 4); lf.rotation.x = -Math.sin(a) * 0.5; lf.rotation.y = Math.cos(a) * 0.5; }
+  box(cr, 2, 2, 11, Gr, 0, 0, 5.5);
+  whiteEyes(g, 2.4, 5.8, 12.5, 0.8); box(g, 3.6, 0.5, 1, 0x7a3a1a, 0, 5.7, 9.2, { ns: 1 }); for (const s of [-1, 1]) box(g, 1, 0.5, 1, 0x7a3a1a, s * 2, 5.7, 10, { ns: 1 });
+  return A(r, [0, 0, 29, 8, 8], [5.8, 12.5, 11], [0, 7, 11.4, 11.4], [0, 10, 11, 11, 14], [-5.5, 10, 11]);
+}
+function Minotaur() { /* a minotaur: a bull's head with long curved horns and a nose ring on a big muscular man's body; it paws the ground and snorts */
+  const r = rigged(), g = r.userData.rig, Br = 0x6a4230, Br2 = 0x4a2e20, Sk = 0xb8805a, Hn = 0xe8dcc0, K = 0x1d1d26;
+  leg(r, -3.4, 0, 7, Br2, K, 4, 5); leg(r, 3.4, 0, 7, Br2, K, 4, 5);
+  box(g, 11, 9, 5, 0x7a1a1a, 0, 0, 9.5); box(g, 11.4, 9.4, 1.2, 0xd8b030, 0, 0, 12, { ns: 1 });                                            /* a kilt and a gold belt */
+  box(g, 14, 10, 11, Sk, 0, 0, 17.5); box(g, 5, 0.5, 4, 0xa0704a, -3, 5.1, 19, { ns: 1 }); box(g, 5, 0.5, 4, 0xa0704a, 3, 5.1, 19, { ns: 1 }); /* a muscled chest */
+  for (const s of [-1, 1]) { box(g, 4.4, 4.4, 11, Sk, s * 9.2, 0, 17); box(g, 4.8, 4.8, 2, 0xd8b030, s * 9.2, 0, 14, { ns: 1 }); }
+  const hd = new THREE.Group(); hd.position.set(0, 2 * Z, 23 * Z); g.add(hd); r.userData.head = hd;
+  box(hd, 10, 10, 9, Br, 0, 0, 4.5); box(hd, 7, 5, 5, Br2, 0, 6.5, 2.6); box(hd, 7.4, 1, 1.4, K, 0, 9, 3.4, { ns: 1 });
+  const rg = upright(new THREE.TorusGeometry(1.6 * Z, 0.35 * Z, 6, 12), 0xd8b030, 0, 9.3, 1.2, hd); rg.rotation.x = 0;                        /* the nose ring */
+  frontEyes(hd, 2.8, 5.1, 6, 0.7); for (const s of [-1, 1]) box(hd, 1, 0.6, 1, 0xd82020, s * 2.8, 5.4, 6, { ns: 1 });
+  for (const s of [-1, 1]) { box(hd, 4, 2, 2, Br, s * 6.5, 0, 7.4); box(hd, 4, 2.4, 2.4, Hn, s * 9, 0, 8); box(hd, 2, 2, 4, Hn, s * 11, 0, 10.6); box(hd, 1.4, 1.4, 2.4, Hn, s * 11, 1, 13.4); }
+  return A(r, [0, 2, 33, 10, 10], [7.1, 29, 10], [0, 23, 14.4, 10.4], [0, 16, 14, 10, 13], [-5.5, 18, 13]);
+}
+function BeachBallChar() { /* a bouncing beach ball: red, white, yellow, blue and green panels with white caps; it bounces */
+  const r = rigged(), g = r.userData.rig, R = 9, cols = [0xe83a3a, 0xffffff, 0xffd23f, 0x3a86ff, 0xffffff, 0x3ccf6e];
+  const ball = new THREE.Group(); ball.position.z = R * Z; g.add(ball); r.userData.ball = ball;
+  cols.forEach((c, k) => { const m = new THREE.Mesh(new THREE.SphereGeometry(R * Z, 4, 10, k * PI / 3, PI / 3, 0.35, PI - 0.7), mat(c)); m.rotation.x = PI / 2; m.castShadow = true; ball.add(m); });
+  for (const s of [-1, 1]) { const cp = new THREE.Mesh(new THREE.SphereGeometry(R * Z, 12, 3, 0, PI * 2, s > 0 ? 0 : PI - 0.36, 0.36), mat(0xf4f4f4)); cp.rotation.x = PI / 2; ball.add(cp); }
+  return A(r, [0, 0, 18, 10, 10], [8.5, 13, 10], [0, 9, 16, 16], [0, 9, 18, 18, 18], [-8, 9, 12]);
+}
+function Newt() { /* a newt: a slim orange red eft with little dark-ringed red spots, four splayed legs and a flattened tail; it flicks out its tongue */
+  const r = rigged(), g = r.userData.rig, C = 0xe8702a, C2 = 0xf4a040, K = 0x1d1d26;
+  for (const [x, y] of [[-5, 4], [5, 4], [-5, -4], [5, -4]]) { const l = box(g, 4, 1.6, 1.4, C, x, y, 1.2); l.rotation.z = (x > 0 ? 1 : -1) * (y > 0 ? 0.5 : -0.5); box(g, 2, 2, 0.6, C2, x * 1.35, y + (y > 0 ? 1 : -1), 0.4, { ns: 1 }); }
+  box(g, 6, 12, 3.4, C, 0, 0, 2.6); box(g, 5, 10, 0.5, C2, 0, 0, 0.8, { ns: 1 });
+  for (const [x, y] of [[-1.6, 3], [1.6, 0], [-1.6, -3], [1.6, -5]]) { box(g, 1.2, 1.2, 0.5, K, x, y, 4.4, { ns: 1 }); box(g, 0.7, 0.7, 0.6, 0xd82020, x, y, 4.5, { ns: 1 }); }
+  box(g, 5, 5, 3, C, 0, 8, 2.8); box(g, 3.6, 2, 2.2, C, 0, 11, 2.4);
+  for (const s of [-1, 1]) { box(g, 1.4, 1.4, 1.4, 0x2a2a1a, s * 2.4, 9, 4.4); box(g, 0.5, 0.5, 0.5, 0xffffff, s * 2.6, 9.4, 4.9, { ns: 1 }); }
+  const tl = box(g, 2.6, 12, 2.6, C, 0, -11.5, 2.2); tl.rotation.z = 0.15; const tt = box(g, 1.6, 4, 2, C, 1, -18.6, 2); tt.rotation.z = 0.3;
+  const tg = box(g, 0.6, 4, 0.4, 0xff6a8a, 0, 13.6, 2.2, { ns: 1 }); tg.visible = false; r.userData.tongue = tg;
+  return A(r, [0, 8, 4.5, 5, 5], [11, 4, 5], [0, 5, 6, 5], [0, 2.6, 6, 12, 3.4], [-2, 4.4, 5, 1]);
+}
+function Echidna() { /* an echidna: a dome of cream spines over brown fur, a long thin snout and a long sticky tongue; it snuffles for ants */
+  const r = rigged(), g = r.userData.rig, F = 0x4a3222, Sp = 0xf0e8d0, Sp2 = 0x2a1e16, K = 0x1d1d26;
+  legs4(r, F, 2.2, 3.5, 3, -4, F);
+  box(g, 12, 14, 7, F, 0, -1, 6);
+  for (let x = -4.5; x <= 4.6; x += 3) for (let y = -6.5; y <= 4.6; y += 2.8) { const top = 9.6 - Math.abs(x) * 0.35 - Math.max(0, -y - 3) * 0.3; const sp = box(g, 1.2, 1.2, 4, Sp, x, y, top); sp.rotation.x = -0.35; sp.rotation.y = x * 0.08; box(g, 1.2, 1.2, 1, Sp2, x, y - 0.6, top + 2, { ns: 1 }); }
+  box(g, 7, 5, 5, F, 0, 7, 5.6); box(g, 1.8, 7, 1.8, 0x2a1e16, 0, 12.5, 4.6); frontEyes(g, 2.2, 9.6, 7, 0.5);
+  const tg = box(g, 0.5, 6, 0.4, 0xff7a9a, 0, 18, 4.2, { ns: 1 }); tg.visible = false; r.userData.tongue = tg;
+  return A(r, [0, 0, 13, 10, 10], [9.6, 7, 7], [5, 7.5, 8.4, 6], [-1, 6, 12, 14, 7], [-2, 11.5, 10, 1]);
+}
+function Wombat() { /* a wombat: stocky and round, thick brown fur, small ears and a broad nose; famous for leaving little cube-shaped droppings */
+  const r = rigged(), g = r.userData.rig, F = 0x8a6a4a, F2 = 0x6a4e36, K = 0x1d1d26;
+  legs4(r, F2, 3, 5, 5, -5, F2);
+  box(g, 15, 18, 11, F, 0, -1, 9); box(g, 15.4, 12, 2, F2, 0, -3, 14.2, { ns: 1 });
+  box(g, 11, 8, 9, F, 0, 10, 10); box(g, 6, 2, 4, 0x3a2a22, 0, 14.6, 9.6); for (const s of [-1, 1]) box(g, 2.6, 1.4, 2.6, F2, s * 4, 8, 15.4);
+  frontEyes(g, 2.8, 14, 12.6, 0.6);
+  const cube = box(g, 3, 3, 3, 0x5a3a22, 0, -12.5, 1.5); cube.visible = false; r.userData.cube = cube;                                  /* the cube */
+  return A(r, [0, 10, 14.5, 11, 8], [14, 12.6, 11], [6, 10.5, 12, 9], [-1, 9, 15, 18, 11], [-2, 15.2, 14, 1]);
+}
+function Dingo() { /* a dingo: a lean ginger wild dog with white feet, chest and tail tip, upright ears; it sits and lets out a yodelling howl */
+  const r = rigged(), g = r.userData.rig, C = 0xd8902e, Wt = 0xf4eee0, K = 0x1d1d26;
+  legs4(r, C, 7, 3.6, 5, -6, Wt);
+  box(g, 10, 17, 8, C, 0, -1, 12); box(g, 8, 3, 7, Wt, 0, 7.6, 12);
+  box(g, 8, 7, 7, C, 0, 10, 17.5); box(g, 4.4, 5, 3.6, C, 0, 15.6, 16.2); box(g, 4.6, 5, 1.4, Wt, 0, 15.6, 14.6, { ns: 1 }); box(g, 2, 1, 1.4, K, 0, 18.4, 17.2, { ns: 1 });
+  for (const s of [-1, 1]) { box(g, 2.6, 1.6, 4.6, C, s * 2.8, 9, 23); box(g, 1.4, 0.4, 3, Wt, s * 2.8, 9.9, 22.6, { ns: 1 }); }
+  frontEyes(g, 2.2, 13.6, 18.8, 0.6);
+  const tl = new THREE.Group(); tl.position.set(0, -9.5 * Z, 14 * Z); g.add(tl); r.userData.tail = tl; const tb = box(tl, 3, 9, 3, C, 0, -4, 1.5); tb.rotation.x = -0.4; box(tl, 3.2, 2.4, 3.2, Wt, 0, -8.4, 3.2);
+  return A(r, [0, 10, 21, 8, 7], [13.6, 18.8, 8], [9, 14, 9, 8.4], [-1, 12, 10, 17, 8], [-2, 16, 10, 1]);
+}
+function Cockatoo() { /* a sulphur-crested cockatoo: white all over, with a yellow crest that fans up when it dances */
+  const r = rigged(), g = r.userData.rig, Wt = 0xf8f8f4, Y = 0xffd23f, K = 0x1d1d26, Bk = 0x3a3a44;
+  leg(r, -2.2, 0, 3, 0x7a7a82, 0x7a7a82, 2.6, 3.6); leg(r, 2.2, 0, 3, 0x7a7a82, 0x7a7a82, 2.6, 3.6);
+  box(g, 10, 10, 12, Wt, 0, -1, 9.5); for (const s of [-1, 1]) wing(r, g, 1.4, 9, 10, 0xeeeee8, s * 5.6, -1.5, 10); box(g, 8, 8, 1, 0xfff4c0, 0, -6, 4.5, { ns: 1 });
+  const tl = box(g, 6, 6, 1.4, Wt, 0, -7.5, 5); tl.rotation.x = 0.7;
+  box(g, 8, 8, 8, Wt, 0, 1.5, 19); box(g, 3, 3, 3.4, Bk, 0, 6, 18.2); box(g, 2.4, 1.4, 2.4, Bk, 0, 7.6, 17);
+  for (const s of [-1, 1]) { box(g, 0.5, 2, 2, 0xdfe8f0, s * 4.1, 3, 19.6, { ns: 1 }); box(g, 0.6, 1, 1, K, s * 4.15, 3.2, 19.8, { ns: 1 }); }
+  const cr = new THREE.Group(); cr.position.set(0, -1 * Z, 22.5 * Z); g.add(cr); r.userData.crest = cr;                                   /* the crest */
+  for (let k = 0; k < 5; k++) { const f = box(cr, 1.4, 1.4, 6 - Math.abs(k - 2) * 0.6, Y, 0, 0, 3); f.position.y = (1 - k) * 1.1 * Z; f.rotation.x = -1.2 + k * 0.08; f.userData.base = f.rotation.x; }
+  return A(r, [0, 1.5, 23, 8, 8], [5.5, 20, 8], [0.5, 15, 10, 10], [-1, 9.5, 10, 10, 12], [-6, 11, 10]);
+}
+function Matryoshka() { /* matryoshka nesting dolls: every hop she opens and a smaller doll steps out, smaller and smaller, then they all come back together */
+  const r = rigged(), g = r.userData.rig, R = 0xd62828, R2 = 0xa81818, Y = 0xffd23f, Sk = 0xf6dcc0, K = 0x1d1d26;
+  const doll = (p, op) => { const o = op ? { m: { transparent: true, opacity: 1, name: 'mshell' } } : undefined, bot = new THREE.Group(), top = new THREE.Group(); p.add(bot); p.add(top);
+    box(bot, 14, 14, 12, R, 0, 0, 6, o); box(bot, 14.4, 14.4, 1.6, Y, 0, 0, 11, o); box(bot, 8, 0.6, 8, 0xfff4e0, 0, 7.1, 6, o);          /* the bottom half, apron */
+    for (const [x, z, c] of [[-1.8, 7, 0xe84a8a], [1.8, 7, 0xe84a8a], [0, 4, 0x3a86ff], [0, 8.6, 0x3ccf6e]]) box(bot, 2.2, 0.8, 2.2, c, x, 7.3, z, o);
+    top.position.z = 12 * Z; box(top, 13, 13, 8, R, 0, 0, 4, o); box(top, 10, 10, 4, R2, 0, 0, 10, o); box(top, 8, 0.6, 7, Sk, 0, 6.6, 4, o);  /* the top half: headscarf and face */
+    for (const s of [-1, 1]) { box(top, 1, 0.6, 1.4, K, s * 1.8, 7, 5, o); box(top, 1.4, 0.6, 1, 0xf08a9a, s * 2.8, 7, 2.8, o); } box(top, 1.8, 0.6, 0.8, R, 0, 7, 2, o);
+    box(top, 6, 1, 1.6, Y, 0, 6.8, 7.6, o); return { bot, top }; };
+  doll(g, false);
+  const shell = new THREE.Group(); shell.visible = false; r.add(shell); const sp = doll(shell, true); r.userData.shell = { g: shell, ...sp };
+  const S = [1, 0.8, 0.64, 0.5]; r.userData.stage = 0; r.userData.hopT = -1e9;
+  r.userData.onHop = () => { const ud = r.userData, s = ud.stage, n = (s + 1) % S.length; ud.hopT = performance.now(); ud.from = S[s]; ud.stage = n; g.scale.setScalar(S[n]); ud.closing = n === 0; }; /* each hop: the next smaller doll, or all back together */
+  r.userData.tick = () => { const ud = r.userData, e = (performance.now() - ud.hopT) / 600, sh = ud.shell; if (state === 'dying') return; if (e > 1 || e < 0) { if (sh.g.visible) sh.g.visible = false; g.scale.setScalar(S[ud.stage]); return; } /* keeps the size of the doll you're on */
+    sh.g.visible = true; sh.g.scale.setScalar(ud.closing ? 0.5 + 0.5 * Math.min(1, e * 1.6) : ud.from);
+    const o = ud.closing ? Math.min(1, e * 3) * (1 - Math.max(0, e - 0.7) / 0.3) : 1 - e, lift = ud.closing ? (1 - Math.min(1, e * 1.6)) * 14 : Math.min(1, e * 2) * 14;
+    sh.top.position.set(ud.closing ? 0 : e * 8 * Z, 0, (12 + lift) * Z); sh.top.rotation.y = ud.closing ? 0 : -e * 0.8;
+    sh.g.traverse(m => { if (m.isMesh) m.material.opacity = ud.closing ? 0 : Math.max(0, o); });
+    if (ud.closing) { g.scale.setScalar(0.5 + 0.5 * Math.min(1, e * 1.6)); } };
+  return A(r, [0, 0, 26, 10, 10], [7, 17, 8], [0, 12, 14.4, 14.4], [0, 6, 14, 14, 12], [-7, 8, 12]);
+}
 function Lemur() { /* a ring-tailed lemur: big orange eyes and a striped tail held high; it sunbathes */
   const r = rigged(), g = r.userData.rig, Gr = 0x9a9aa2, Wt = 0xf0f0ea, K = 0x1d1d26;
   legs4(r, Gr, 6, 3.5, 4, -4, K);
@@ -1394,7 +1607,7 @@ function Beaver() {
   box(g, 11, 10, 9, 0x8b5a2b, 0, 1, 19.5);
   box(g, 6, 3, 4, 0xc8a27a, 0, 7.2, 18.5);
   box(g, 2.4, 1, 1.6, 0x2a1a10, 0, 8.8, 20, { ns: 1 });
-  box(g, 3, 0.6, 2.4, 0xffffff, 0, 8.8, 16, { ns: 1 });
+  for (const k of [-1, 1]) box(g, 2.2, 1, 4.6, 0xfff8e0, k * 1.2, 8.9, 15.2); box(g, 0.3, 1.1, 4.6, 0xc8b890, 0, 9, 15.2, { ns: 1 });            /* two big buck teeth */
   for (const k of [-1, 1]) box(g, 3, 2, 2.5, 0x6b4423, k * 4.5, 0, 24.5);
   frontEyes(g, 3, 6, 21.5, 0.8);
   const t = box(g, 10, 14, 2, 0x4a3020, 0, -12, 3); t.rotation.x = 0.15;
@@ -1883,6 +2096,9 @@ function Leprechaun() {
   box(g, 10.4, 3, 6, 0xe8701a, 0, 4.5, 18.5); box(g, 6, 2, 3, 0xe8701a, 0, 5, 15);
   box(g, 2, 1, 1.6, 0xe8967a, 0, 5.5, 21.6);
   frontEyes(g, 2.2, 5, 22.8, 0.75);
+  const pot = new THREE.Group(); pot.position.set(9.5 * Z, 3 * Z, 0); g.add(pot);                                                       /* his pot of gold, beside him */
+  box(pot, 7, 7, 5, 0x24242a, 0, 0, 3); box(pot, 8, 8, 1.4, 0x34343a, 0, 0, 5.8); for (const s of [-1, 1]) box(pot, 1, 1, 1.6, 0x24242a, s * 2.6, s * 2.6, 0.6);
+  for (const [x, y, z] of [[0, 0, 7], [-1.8, 1, 6.8], [1.8, -1, 6.8], [1, 1.8, 7.4], [-1, -1.6, 7.4], [0, 0, 8.2]]) { const co = upright(cyl(1.4, 0.6, 10), 0xffd23f, x, y, z, pot, { m: { emissive: 0x553a00 } }); co.rotation.x = PI / 2 + (x - y) * 0.2; }
   hatBox(r, 13, 13, 1, 0x1e6b2e, 0, 0, 25.5); hatBox(r, 9, 9, 7, 0x2e8b3e, 0, 0, 29.5); hatBox(r, 9.4, 9.4, 1.6, 0x1d1d26, 0, 0, 27); hatBox(r, 3, 0.5, 2, 0xffd23f, 0, 4.8, 27, { ns: 1 });
   return A(r, [0, 0, 25, 10, 10], [5, 22.8, 10], [0, 16, 13.4, 11.4], [0, 10.5, 13, 11, 11], [-5.5, 11, 10]);
 }
@@ -1949,11 +2165,13 @@ function Dog() {
 function Owl() {
   const r = rigged(), g = r.userData.rig;
   leg(r, -2.5, 1, 3, 0xf0a030, 0xf0a030, 3, 4); leg(r, 2.5, 1, 3, 0xf0a030, 0xf0a030, 3, 4);
-  box(g, 14, 13, 16, 0x8b5a2b, 0, 0, 11);
+  box(g, 14, 13, 9, 0x8b5a2b, 0, 0, 7.5);
   box(g, 10, 0.5, 7, 0xe8c79a, 0, 6.6, 7.5, { ns: 1 });
-  box(g, 12, 0.6, 7, 0xf2dfc0, 0, 6.7, 15, { ns: 1 });
-  for (const k of [-1, 1]) { box(g, 4.4, 0.5, 4.4, 0xffd23f, k * 3, 7, 15.5, { ns: 1 }); box(g, 2.4, 0.6, 2.4, 0x1d1d26, k * 3, 7.2, 15.5, { ns: 1 }); box(g, 0.8, 0.7, 0.8, 0xffffff, k * 3 + 0.6, 7.3, 16.2, { ns: 1 }); box(g, 3, 2, 4, 0x6b4423, k * 5, 0, 21); }
-  box(g, 2, 2, 3, 0xf0a030, 0, 7.5, 12.5);
+  const hd = new THREE.Group(); hd.position.z = 12 * Z; g.add(hd); g.userData.owlHead = hd;                                              /* the head, on its own so it can turn all the way round */
+  box(hd, 14, 13, 7.6, 0x8b5a2b, 0, 0, 3.8);
+  box(hd, 12, 0.6, 6.4, 0xf2dfc0, 0, 6.7, 3.2, { ns: 1 });
+  for (const k of [-1, 1]) { box(hd, 4.4, 0.5, 4.4, 0xffd23f, k * 3, 7, 3.5, { ns: 1 }); box(hd, 2.4, 0.6, 2.4, 0x1d1d26, k * 3, 7.2, 3.5, { ns: 1 }); box(hd, 0.8, 0.7, 0.8, 0xffffff, k * 3 + 0.6, 7.3, 4.2, { ns: 1 }); box(hd, 3, 2, 4, 0x6b4423, k * 5, 0, 9); }
+  box(hd, 2, 2, 3, 0xf0a030, 0, 7.5, 0.5);
   wing(r, g, 2, 9, 10, 0x6b4423, -8, 0, 11); wing(r, g, 2, 9, 10, 0x6b4423, 8, 0, 11);
   return A(r, [0, 0, 19, 14, 13], [7, 15.5, 13], [0, 10, 14.4, 13.4], [0, 11, 14, 13, 16], [-6.5, 11, 11]);
 }
@@ -2590,6 +2808,10 @@ const SKINS = [
   ['lion', 'Lion', 110, Lion, 0xd8a858], ['jaguar', 'Jaguar', 110, Jaguar, 0xe0a440], ['wolf', 'Wolf', 100, Wolf, 0x8a8e96], ['arcticfox', 'Arctic Fox', 90, ArcticFox, 0xf4f6f8], ['deer', 'Deer', 90, Deer, 0xa8703e],
   ['hedgehog', 'Hedgehog', 70, Hedgehog, 0x6a4a32], ['badger', 'Badger', 80, Badger, 0x9a9aa0], ['opossum', 'Opossum', 70, Opossum, 0xc8c8cc], ['mouse', 'Mouse', 60, Mouse, 0x9a9aa4], ['baldeagle', 'Really Bald Eagle', 100, BaldEagle, 0x4a3222],
   ['pelican', 'Pelican', 90, Pelican, 0x8a8478], ['puffin', 'Puffin', 80, Puffin, 0x1d1d26], ['crow', 'Crow', 70, Crow, 0x1d1d26], ['yak', 'Yakkity Yak', 100, Yak, 0x3a2a22], ['mole', 'Mole', 70, Mole, 0x3a3a44],
+  ['computer', 'Retro Computer', 100, RetroComputer, 0x3ab8c8], ['blacksheep', 'Black Sheep', 70, BlackSheep, 0x2e2a2c], ['phasechicken', 'Phasing Chicken', 110, PhaseChicken, 0xff3af0], ['rattlesnake', 'Rattlesnake', 90, Rattlesnake, 0xc8a870],
+  ['goblin', 'Goblin', 90, Goblin, 0x7ab83a], ['cyclops', 'Cyclops', 110, Cyclops, 0xd8a880], ['hobbit', 'Hobbit', 90, Hobbit, 0x2e7a3a], ['invisibleman', 'Invisible Man', 120, InvisibleMan, 0xdde8f0], ['centaur', 'Centaur', 120, Centaur, 0x8a5a32],
+  ['pineapple', 'Pineapple', 70, Pineapple, 0xe8b838], ['minotaur', 'Minotaur', 120, Minotaur, 0x6a4230], ['beachball', 'Bouncing Beach Ball', 70, BeachBallChar, 0xe83a3a], ['newt', 'Newt', 60, Newt, 0xe8702a], ['echidna', 'Echidna', 80, Echidna, 0x4a3222],
+  ['wombat', 'Wombat', 80, Wombat, 0x8a6a4a], ['dingo', 'Dingo', 90, Dingo, 0xd8902e], ['cockatoo', 'Cockatoo', 90, Cockatoo, 0xf8f8f4], ['matryoshka', 'Matryoshka Dolls', 110, Matryoshka, 0xd62828],
   ['gondola', 'Gondola', 80, GondolaChar, 0x1d1d26], ['vespa', 'Vespa', 80, VespaChar, 0x8fd0c8], ['gondoliere', 'Gondolier', 80, Gondoliere, 0x1d3a8a],
   ['cablecar', 'Cable Car', 90, CableCarChar, 0x8a1f2b], ['sealion', 'Sea Lion', 80, SeaLionChar, 0x6a5040], ['chocolate', 'Chocolate Square', 70, ChocoSquare, 0x5a3220], ['paperdragon', 'Paper Dragon', 100, PaperDragon, 0xd62828],
   ['salamander', 'Salamander', 80, Salamander, 0x1d1d26], ['minieiffel', 'Mini Eiffel Tower', 120, MiniEiffel, 0x8a6a4a], ['mime', 'Mime', 90, Mime, 0xf6f6f6], ['leprechaun', 'Leprechaun', 120, Leprechaun, 0x2e8b3e], ['turkey', 'Turkey', 70, Turkey, 0x6b4226],
@@ -2770,6 +2992,10 @@ const GEAR = [
   ['aviators', 'Aviator Glasses', 'face', 40, (g, [yf, z, w]) => { const Gd = 0xd4af37, L = { m: { shininess: 140, specular: 0xffffff } }; /* gold-framed aviators with teardrop lenses */
     for (const k of [-1, 1]) { box(g, w * 0.38, 0.6, 2.6, 0x2a4a3a, k * w * 0.24, yf + 0.5, z + 0.3, Object.assign({ ns: 1 }, L)); box(g, w * 0.3, 0.6, 1.6, 0x2a4a3a, k * w * 0.27, yf + 0.5, z - 1.4, Object.assign({ ns: 1 }, L)); box(g, w * 0.4, 0.7, 0.4, Gd, k * w * 0.24, yf + 0.55, z + 1.7, { ns: 1 }); box(g, 0.5, 6, 0.6, Gd, k * (w / 2 + 0.4), yf - 2.5, z + 1.2, { ns: 1 }); }
     box(g, w * 0.16, 0.6, 0.4, Gd, 0, yf + 0.55, z + 1.7, { ns: 1 }); box(g, w * 0.12, 0.6, 0.4, Gd, 0, yf + 0.55, z + 0.6, { ns: 1 }); }],
+  ['nightvision', 'Night Vision Goggles', 'face', 60, (g, [yf, z, w]) => { box(g, w * 0.72, 2, 3, 0x2a2a30, 0, yf + 0.8, z, { ns: 1 }); box(g, 2, 2, 3.6, 0x2a2a30, 0, yf + 0.6, z + 3, { ns: 1 }); for (const k of [-1, 1]) box(g, 0.6, w * 0.95, 1.4, 0x1d1d22, k * (w / 2 + 0.3), yf - w * 0.47, z, { ns: 1 }); /* the mount, and thin straps round the sides of the head */
+    for (const k of [-1, 1]) { const t = new THREE.Mesh(cyl(w * 0.13, 4, 10), mat(0x34343c)); t.position.set(k * w * 0.22 * Z, (yf + 2.4) * Z, z * Z); g.add(t); box(g, w * 0.22, 0.5, w * 0.22, 0x6aff6a, k * w * 0.22, yf + 4.5, z, { ns: 1, m: { emissive: 0x3aff3a } }); } }],
+  ['pacifier', 'Pacifier', 'face', 20, (g, [yf, z, w]) => { box(g, w * 0.44, 0.8, 2.8, 0x8fd0ff, 0, yf + 0.8, z - 3.8, { ns: 1 }); box(g, 1.8, 1, 1.8, 0x5ab0f0, 0, yf + 1.6, z - 3.8, { ns: 1 });
+    upright(new THREE.TorusGeometry(1.3 * Z, 0.3 * Z, 6, 14), 0xffffff, 0, yf + 2.2, z - 5, g, { ns: 1 }); }],
   ['xray', 'X-Ray Specs', 'face', 60, (g, [yf, z, w], r) => { /* novelty X-ray specs: wear them and you show up as an X-ray */
     const keep = m => { m.userData.keepLook = true; return m; };
     for (const k of [-1, 1]) { keep(box(g, w * 0.4, 0.5, 3.6, 0xf4f4f4, k * w * 0.24, yf + 0.4, z, { ns: 1 })); for (const [sz, c] of [[0.3, 0xd62828], [0.2, 0xf4f4f4], [0.1, 0x1d1d26]]) keep(box(g, w * sz, 0.6, w * sz, c, k * w * 0.24, yf + 0.5 + (0.3 - sz), z, { ns: 1 })); keep(box(g, 0.6, 6, 0.8, 0xf4f4f4, k * (w / 2 + 0.4), yf - 2.5, z + 1, { ns: 1 })); }
@@ -8195,6 +8421,7 @@ const MOVE = {
   ghost: 'float', wizard: 'float', alien: 'float', spaceman: 'lowgrav',
   gummy: 'jiggle', pinata: 'sway', peacock: 'strut', snowman: 'glide', gifty: 'spin', piggybank: 'spin',
   lion: 'plod', jaguar: 'pounce', wolf: 'gallop', arcticfox: 'pounce', deer: 'pronk', hedgehog: 'scurry', badger: 'scurry', opossum: 'scurry', mouse: 'scurry',
+  rattlesnake: 'slither', goblin: 'scurry', cyclops: 'stomp', centaur: 'gallop', pineapple: 'sway', minotaur: 'stomp', beachball: 'bounce', newt: 'crawl', echidna: 'scurry', wombat: 'plod', dingo: 'gallop', matryoshka: 'sway',
   baldeagle: 'fly', pelican: 'waddle', puffin: 'waddle', yak: 'plod', mole: 'crawl', // the crow hops, like real crows do
 };
 const moveStyle = id => MOVE[id || save.skin] || 'hop';
@@ -8361,6 +8588,7 @@ function tryMove(dir) {
   P.faceT = FACE[dir];
   const toBr = lanes[tl].bridges && lanes[tl].bridges.has(colOf(tx)) && Math.abs(tx - colX(colOf(tx))) < LW * 0.4;
   P.hop = { t0: gt, fx: P.x, fy: P.y, fz: P.z, tx, ty: tl * LW, tz: (lanes[tl].top + (toBr ? BR_TOP : lanes[tl].stand || 0)) * Z, fl: P.lane, tl, tcol, dir, style: moveStyle(), dur: HOP_MS * (!MPG && homeFast() ? 0.86 : 1) };
+  if (P.mesh.userData.onHop) P.mesh.userData.onHop(); // characters that change with every hop (the nesting dolls)
   if (P.hop.style === 'crawl') slime(P.x, P.y, tx, tl * LW, Math.min(P.z, P.hop.tz));
   if (save.gear.trail === 'moneytrail') coinTrail(P.x, P.y, tx, tl * LW, Math.min(P.z, P.hop.tz));
   else if (save.gear.trail) trailFx(save.gear.trail, P.x, P.y, tx, tl * LW, Math.min(P.z, P.hop.tz));
@@ -8961,6 +9189,7 @@ function animExtras(ud, t) {
   for (const p of ud.twist || []) p.rotation.y = t * 0.004;
   for (const f of ud.flame) f.scale.set(1, 1, 0.7 + Math.abs(Math.sin(t * 0.03)) * 0.7);
   if (ud.float) ud.rig.position.z = (3 + Math.sin(t * 0.005) * 1.2) * Z;
+  if (ud.tick) ud.tick(t); // characters that animate all the time (the phasing chicken, the nesting dolls)
   if (ud.siren) { const go = P.mesh && P.mesh.userData === ud && (P.hop || t - P.landT < 450), f = Math.floor(t / 120) % 2; ud.siren[0].emissive.setHex(go && f ? 0xff2020 : 0); ud.siren[1].emissive.setHex(go && !f ? 0x2060ff : 0); }
 }
 
@@ -9021,6 +9250,7 @@ function voice(n) {
     peck: () => { for (let k = 0; k < 10; k++) T(1700, 0.025, { type: 'square', v: 0.05, when: k * 0.06 }); },
     hum: () => { T(196, 0.7, { type: 'sine', to: 220, v: 0.09 }); T(220, 0.6, { type: 'sine', to: 196, v: 0.08, when: 0.7 }); },
     hiss: () => T(3200, 0.5, { type: 'sawtooth', to: 2600, v: 0.025 }),
+    rattle: () => { for (let k = 0; k < 14; k++) T(2400 + (k % 2) * 400, 0.04, { type: 'square', v: 0.03, when: k * 0.05 }); },
     growl: () => { T(95, 0.5, { type: 'sawtooth', to: 80, v: 0.08 }); T(110, 0.35, { type: 'sawtooth', to: 90, v: 0.05, when: 0.1 }); },
     yip: () => { T(900, 0.08, { type: 'square', to: 1300 }); T(950, 0.08, { type: 'square', to: 1400, when: 0.14 }); },
     caw: () => { T(520, 0.22, { type: 'sawtooth', to: 380 }); T(500, 0.22, { type: 'sawtooth', to: 360, when: 0.32 }); },
@@ -9126,7 +9356,7 @@ const TRAITS = {
   panda: TR(c => { ACT.roll(c); if (Math.random() < 0.2) puff(c, 0, 8, 10, 0x3ccf6e, 1, 0.1, 0.12, 500, 0.6); }, { dur: 1500 }), // rolls and munches bamboo
   cat: TR(c => ACT.tall(c, 0.12), { say: 'meow', sym: ['♥', '#ff5d9e'] }),
   dog: TR(c => ACT.shake(c, 0.2, 0.12), { say: 'woof', sym: ['♥', '#ff5d9e'] }),                                         // wags all over
-  owl: TR(c => { c.rig.rotation.z = Math.sin(c.k * PI) * PI; }, { say: 'hoot', dur: 1600 }),                             // turns all the way round
+  owl: TR(c => { const hd = c.rig.userData.owlHead, e = c.k < 0.15 ? 0 : c.k > 0.85 ? 1 : (c.k - 0.15) / 0.7; if (hd) hd.rotation.z = (1 - Math.cos(e * PI)) / 2 * PI * 2; }, { say: 'hoot', dur: 2200 }), // turns its head all the way round, a full 360 degrees
   koala: TR(c => ACT.squat(c, 0.12), { sym: ['Z', '#9ad0ff'], dur: 2200 }),                                            // dozes off
   unicorn: TR(c => { ACT.rear(c, 0.45); if (Math.random() < 0.5) puff(c, 0, 0, 30, [0xff5d9e, 0xffd23f, 0x3ccf6e, 0x3a86ff, 0xb08bff][Math.floor(Math.random() * 5)], 1, 0.15, 0.2, 800, 0.6); }, { say: 'neigh' }), // rainbow sparkles
   dragon: TR(c => { if (c.k > 0.2 && c.k < 0.8) { const [fx, fy] = c.fwd(); const p = c.at(0, 14, 22); for (let i = 0; i < 2; i++) particle(p.x, p.y, p.z, Math.random() < 0.5 ? 0xff7a00 : 0xffd23f, 0.08, 0.05, 450, 1.2); } ACT.rear(c, 0.15); }, { say: 'roar' }), // breathes fire
@@ -9206,6 +9436,24 @@ const TRAITS = {
   raccoon: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.5 * s; c.rig.position.z = 3 * s * Z; if (L[0] && L[1]) { L[0].rotation.x = (1.3 + Math.sin(c.t * 0.05) * 0.3) * s; L[1].rotation.x = (1.3 - Math.sin(c.t * 0.05) * 0.3) * s; } if (Math.random() < 0.25) puff(c, 0, 14, 12, 0x7ac8f0, 1, 0.08, 0.08, 500, 0.7); }, { say: 'squeak', sym: ['SCRUB SCRUB!', '#6a6a72'], dur: 1700 }), // sits up and washes its hands
   snowleopard: TR(c => { const tl = c.ud.tail, s = Math.sin(c.k * PI); if (tl) { tl.rotation.z = 1.6 * s; tl.rotation.x = 0.3 * s; } ACT.squat(c, 0.12); if (Math.random() < 0.25) puff(c, (Math.random() - 0.5) * 30, (Math.random() - 0.5) * 20, 34, 0xffffff, 1, 0.02, -0.04, 1400, 0.9); }, { say: 'meow', sym: ['PURRR...', '#8a8a92'], dur: 1900 }), // curls its huge tail around itself as snow falls
   cheetah: TR(c => { const s = Math.sin(c.k * PI); c.ud.legs.forEach((l, i) => { l.rotation.x = (i < 2 ? -1 : 1) * Math.sin(c.t * 0.07) * 0.9 * s; }); c.rig.rotation.x = Math.sin(c.t * 0.07) * 0.1 * s; if (Math.random() < 0.4) puff(c, (Math.random() - 0.5) * 8, -12, 2, 0xc8a878, 1, 0.1, 0.06, 500, 1.2); }, { say: 'whoosh', sym: ['ZOOM!', '#e0b050'], dur: 1300 }), // sprints on the spot in a cloud of dust
+  computer: TR(c => { const k = c.k, f = c.ud.face, b = c.ud.bar; if (f) f.visible = k < 0.1 || k > 0.85; if (b) { b.visible = k >= 0.1 && k <= 0.85; const sc = 1 + Math.min(1, (k - 0.1) / 0.7) * 109; b.scale.x = sc; b.position.x = (-5.5 + 0.05 * sc) * Z; } }, { say: 'beep', sym: ['LOADING...', '#6aff9a'], dur: 2400 }), // reboots: the face goes, a loading bar fills, the face comes back
+  blacksheep: TR(c => ACT.graze(c), { say: 'baa', sym: ['BAAH!', '#5a5a5a'] }),
+  phasechicken: TR(c => { const s = Math.sin(c.k * PI) > 0.2; c.rig.position.x = s ? ((Math.floor(c.t / 180) % 3) - 1) * 6 * Z : 0; }, { say: 'zap', sym: ['BZZT!', '#3af0ff'], dur: 1600 }), // blinks from spot to spot
+  rattlesnake: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 2); if (c.ud.rattle) { c.ud.rattle.rotation.y = Math.sin(c.t * 0.12) * 0.5 * s; c.ud.rattle.position.z = (3 + 4 * s) * Z; } if (c.ud.head) c.ud.head.position.z = (9 + 3 * s) * Z; if (c.ud.tongue) c.ud.tongue.visible = s > 0.5 && Math.floor(c.t / 150) % 2 === 0; }, { say: 'rattle', sym: ['RATTLE!', '#c8a870'], dur: 2000 }), // raises its head, flicks its tongue and shakes its rattle
+  goblin: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 2), a = c.ud.arms; if (a) { a[0].rotation.y = 0.5 * s + Math.sin(c.t * 0.04) * 0.2 * s; a[1].rotation.y = -0.5 * s - Math.sin(c.t * 0.04) * 0.2 * s; a.forEach(x => { x.rotation.x = -0.8 * s; }); } c.rig.rotation.x = 0.1 * Math.sin(c.t * 0.02) * s; }, { say: 'laugh', sym: ['HEH HEH HEH', '#7ab83a'], dur: 2000 }), // rubs its hands and cackles
+  cyclops: TR(c => { const k = c.k; if (c.ud.lid) c.ud.lid.visible = (k > 0.2 && k < 0.28) || (k > 0.4 && k < 0.48); if (c.ud.club) c.ud.club.rotation.x = k > 0.55 ? -1.4 * Math.sin((k - 0.55) / 0.45 * PI) : 0; }, { say: 'boom', dur: 2200 }), // blinks his one big eye, then swings his club
+  hobbit: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.8), a = c.ud.arms, f = c.ud.food; if (a) a[1].rotation.x = -1.9 * s; if (f) f.visible = s > 0.3; }, { say: 'yum', sym: ['2ND BREAKFAST', '#2e7a3a'], dur: 2200 }), // stops for second breakfast
+  invisibleman: TR(c => ACT.hop(c, 4), { say: 'whistle', sym: ['WHO, ME?', '#8ab0d0'] }),
+  centaur: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.45 * s; c.rig.position.z = 1 * s * Z; if (L[0] && L[1]) L[0].rotation.x = L[1].rotation.x = -1.2 * s; }, { say: 'neigh', dur: 1800 }), // rears up on his hind legs
+  pineapple: TR(c => { ACT.sway(c); if (c.ud.crown) c.ud.crown.rotation.z = Math.sin(c.t * 0.02) * 0.5; }, { say: 'hum', sym: ['♪', '#3a9a3a'] }), // dances a hula, crown swishing
+  minotaur: TR(c => { const L = c.ud.legs, s = Math.min(1, Math.sin(c.k * PI) * 2); if (L[1]) L[1].rotation.x = Math.sin(c.t * 0.025) * 0.9 * s; if (c.ud.head) c.ud.head.rotation.x = -0.3 * s; if (Math.random() < 0.2 * s) puff(c, 0, 12, 26, 0xdddddd, 1, 0.15, 0.1, 500, 1); }, { say: 'snort', dur: 2000 }), // lowers his horns, paws the ground and snorts
+  beachball: TR(c => { const k = c.k; c.rig.position.z = Math.abs(Math.sin(k * PI * 3)) * 10 * (1 - k * 0.5) * Z; if (c.ud.ball) c.ud.ball.rotation.y = k * PI * 4; }, { say: 'thump', dur: 1800 }), // bounces up and down, spinning
+  newt: TR(c => { if (c.ud.tongue) c.ud.tongue.visible = Math.floor(c.t / 160) % 3 === 0 && Math.sin(c.k * PI) > 0.3; c.rig.rotation.z = Math.sin(c.t * 0.015) * 0.15; }, { dur: 1600 }), // looks about, flicking its tongue
+  echidna: TR(c => { ACT.peck(c, 0.3, 4); if (c.ud.tongue) c.ud.tongue.visible = Math.sin(c.t * 0.03) > 0.3; }, { say: 'snuffle', dur: 1800 }), // snuffles for ants with its long tongue
+  wombat: TR(c => { const k = c.k; c.rig.position.z = k < 0.3 ? Math.sin(k / 0.3 * PI) * 2 * Z : 0; if (c.ud.cube) c.ud.cube.visible = k > 0.3 && k < 0.97; }, { sym: ['CUBE!', '#8a6a4a'], dur: 2200 }), // leaves one of its famous cube-shaped droppings
+  dingo: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.5), L = c.ud.legs; c.rig.rotation.x = 0.6 * s; c.rig.position.z = 2 * s * Z; if (L[2] && L[3]) L[2].rotation.x = L[3].rotation.x = -0.6 * s; }, { say: 'howl', sym: ['AROOO!', '#d8902e'], dur: 2000 }), // sits and yodels a howl
+  cockatoo: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 2), cr = c.ud.crest; if (cr) cr.children.forEach((f, i) => { f.rotation.x = f.userData.base + 1.1 * s; }); c.rig.rotation.x = Math.sin(c.t * 0.03) * 0.25 * s; }, { say: 'screech', dur: 2000 }), // fans up its yellow crest and head-bangs to the beat
+  matryoshka: TR(c => { ACT.sway(c); }, { say: 'ding', dur: 1400 }), // wobbles like a roly-poly
   lion: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6); c.rig.rotation.x = 0.28 * s; c.rig.rotation.y = Math.sin(c.t * 0.05) * 0.1 * s; }, { say: 'roar', sym: ['ROAR!', '#c87a1a'], dur: 1600 }), // lifts his head and roars, mane shaking
   jaguar: TR(c => { const k = c.k; if (k < 0.7) { const s = Math.min(1, Math.sin(k / 0.7 * PI) * 2); c.rig.scale.z = 1 - 0.28 * s; c.rig.scale.y = 1 + 0.08 * s; c.rig.rotation.x = -0.12 * s; c.rig.rotation.z = Math.sin(c.t * 0.03) * 0.08 * s; } else { const q = (k - 0.7) / 0.3; c.rig.position.z = Math.sin(q * PI) * 9 * Z; c.rig.rotation.x = 0.3 * Math.sin(q * PI); } }, { say: 'growl', dur: 2000 }), // crouches low and stalks, then springs
   wolf: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.5), L = c.ud.legs; c.rig.rotation.x = 0.7 * s; c.rig.position.z = 2 * s * Z; if (L[2] && L[3]) L[2].rotation.x = L[3].rotation.x = -0.7 * s; if (c.ud.tail) c.ud.tail.rotation.x = 0.4 * s; }, { say: 'howl', sym: ['AWOOO!', '#8a8e96'], dur: 2200 }), // sits back and howls at the sky
@@ -9218,7 +9466,7 @@ const TRAITS = {
   baldeagle: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6); c.ud.wings.forEach((w, i) => { w.rotation.y = (i % 2 ? 1 : -1) * 1.3 * s; }); c.rig.rotation.x = 0.15 * s; c.rig.position.z = 1.5 * s * Z; }, { say: 'screech', sym: ['SHINY!', '#ffd23f'], dur: 1800 }), // spreads his wings wide, proud, his bald head gleaming
   pelican: TR(c => { const bk = c.ud.beak, pu = c.ud.pouch, fs = c.ud.fish, k = c.k; if (bk) bk.rotation.x = k < 0.35 ? -0.5 * Math.sin(k / 0.35 * PI) : 0.9 * Math.sin((k - 0.35) / 0.65 * PI); if (pu) pu.scale.z = k > 0.2 && k < 0.8 ? 1.8 : 1; if (fs) fs.visible = k > 0.25 && k < 0.7; c.rig.rotation.x = k < 0.35 ? -0.35 * Math.sin(k / 0.35 * PI) : 0; }, { sym: ['GULP!', '#e88a4a'], dur: 2000 }), // dips to scoop a fish into its pouch, then tips its beak up and gulps
   puffin: TR(c => { ACT.flap(c); c.rig.rotation.y = Math.sin(c.k * PI * 4) * 0.15; if (c.ud.fish) c.ud.fish.visible = c.k > 0.1 && c.k < 0.9; }, { say: 'growl', dur: 1800 }), // flaps and shows off a beakful of fish
-  crow: TR(c => { const k = c.k; ACT.peck(c, 0.5, 3); if (c.ud.shiny) c.ud.shiny.visible = k > 0.5; if (k > 0.5) c.rig.rotation.x = 0.2 * Math.sin((k - 0.5) / 0.5 * PI); }, { say: 'caw', sym: ['SHINY!', '#ffd23f'], dur: 1800 }), // pecks about, then finds something shiny
+  crow: TR(c => { const k = c.k; ACT.peck(c, 0.5, 3); if (c.ud.shiny) c.ud.shiny.visible = k > 0.5 && k < 0.97; if (k > 0.5) c.rig.rotation.x = 0.2 * Math.sin((k - 0.5) / 0.5 * PI); }, { say: 'caw', sym: ['SHINY!', '#ffd23f'], dur: 1800 }), // pecks about, then finds something shiny
   yak: TR(c => { const jw = c.ud.jaw, hd = c.ud.head; if (jw) jw.position.z = (-5 - Math.abs(Math.sin(c.t * 0.03)) * 1.4 * Math.sin(c.k * PI)) * Z; if (hd) hd.rotation.z = Math.sin(c.t * 0.01) * 0.15 * Math.sin(c.k * PI); }, { say: 'yakyak', sym: ['YAK YAK YAK!', '#e8dcc0'], dur: 2000 }), // never stops talking
   mole: TR(c => { const k = c.k, d = k < 0.4 ? Math.sin(k / 0.4 * PI / 2) : k < 0.65 ? 1 : 1 - Math.sin((k - 0.65) / 0.35 * PI / 2); c.rig.position.z = -11 * d * Z; c.rig.rotation.x = -0.4 * Math.sin(Math.min(1, k / 0.4) * PI); if (k < 0.55 && Math.random() < 0.5) puff(c, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 10, 2, 0x6a4a32, 1, 0.15, 0.3, 900, 1.6); }, { say: 'snuffle', dur: 2200 }), // digs down into the ground in a shower of dirt, then pops back up
   lemur: TR(c => { const s = Math.min(1, Math.sin(c.k * PI) * 1.6), L = c.ud.legs; c.rig.rotation.x = 0.85 * s; c.rig.position.z = 5 * s * Z; if (L[0] && L[1]) { L[0].rotation.y = 1.3 * s; L[1].rotation.y = -1.3 * s; } }, { say: 'chirp', sym: ['AHH, SUN!', '#ffb000'], dur: 2000 }), // sits up with its arms out to sunbathe
@@ -10364,7 +10612,7 @@ function mazePath(l0, c0) { // breadth-first search over rows and columns, boxes
 if (TEST) { // test mode: unlock every character, piece of gear and world
   save.owned = SKINS.map(x => x.id); save.gearOwned = GEAR.map(x => x.id); save.worlds = WORLDS.map(x => x.id);
   save.coins = Math.max(save.coins, 9999); save.gift = ''; persist();
-  window.__hop = { vtStuck: () => VT.cars.filter(v => v.userData.cur < 0.01).map(v => { const u = v.userData, q = u.path, seg = u.s < q.L1 ? 'in' : u.s < q.L1 + q.A ? 'turn1' : u.s < q.L1 + q.A + q.L2 ? 'lane' : u.s < q.L1 + 2 * q.A + q.L2 ? 'turn2' : 'out'; return [colOf(q.xl), seg, Math.round(v.position.x / Z), Math.round(v.position.y / LW * 10) / 10, u.blk ? colOf(u.blk.userData.path.xl) : -1]; }), vtGap: () => { let m = 1e9, w = null; const seg = v => { const u = v.userData, q = u.path; return [colOf(q.xl), u.s < q.L1 ? 'in' : u.s < q.L1 + q.A ? 't1' : u.s < q.L1 + q.A + q.L2 ? 'lane' : u.s < q.L1 + 2 * q.A + q.L2 ? 't2' : 'out', Math.round(v.position.x / Z), Math.round(v.position.y / Z), Math.round(u.h * 100) / 100, Math.round(u.cur * 1000)]; };
+  window.__hop = { udKeys: () => [Object.keys(P.mesh.userData).join(','), !!P.mesh.userData.rig, P.mesh.userData.id], vtStuck: () => VT.cars.filter(v => v.userData.cur < 0.01).map(v => { const u = v.userData, q = u.path, seg = u.s < q.L1 ? 'in' : u.s < q.L1 + q.A ? 'turn1' : u.s < q.L1 + q.A + q.L2 ? 'lane' : u.s < q.L1 + 2 * q.A + q.L2 ? 'turn2' : 'out'; return [colOf(q.xl), seg, Math.round(v.position.x / Z), Math.round(v.position.y / LW * 10) / 10, u.blk ? colOf(u.blk.userData.path.xl) : -1]; }), vtGap: () => { let m = 1e9, w = null; const seg = v => { const u = v.userData, q = u.path; return [colOf(q.xl), u.s < q.L1 ? 'in' : u.s < q.L1 + q.A ? 't1' : u.s < q.L1 + q.A + q.L2 ? 'lane' : u.s < q.L1 + 2 * q.A + q.L2 ? 't2' : 'out', Math.round(v.position.x / Z), Math.round(v.position.y / Z), Math.round(u.h * 100) / 100, Math.round(u.cur * 1000)]; };
     for (const a of VT.cars) for (const b of VT.cars) if (a !== b) { const ua = a.userData, c = Math.cos(ua.h), sn = Math.sin(ua.h), dx = b.position.x - a.position.x, dy = b.position.y - a.position.y, fx = Math.abs(dx * c + dy * sn), fy = Math.abs(-dx * sn + dy * c); const d = Math.max(fx - (ua.len + b.userData.len) / 2, fy - 12 * Z); if (d < m) { m = d; w = [seg(a), seg(b)]; } } return [VT.cars.length, Math.round(m / Z), w]; }, rivDirs: (i, j) => lanes.slice(i, j + 1).map(L => L && L.type === 'river' ? L.dir : 0), sizes: () => SKINS.map(k => { const r = buildCharacter(k.id, []); r.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(r); return [k.id, Math.round((b.max.y - b.min.y) / Z), Math.round((b.max.x - b.min.x) / Z)]; }), acting: () => P.mesh.userData.tAct != null, lanes: () => lanes.slice(0, 30).map(L => [L.type, ...(L.type === 'road' || L.type === 'river' ? L.items.map(v => Math.round(v.position.x)) : []), L.train ? (L.active ? Math.round(L.train.position.x) : L.warn ? 'w' : '-') : '', ...(L.pads ? L.pads.map(p => (p.phase || 'p')[0]) : [])]), gt: () => gt, state: () => state, rv: () => [...RIV.values()].map(R => ({ nick: R.nick, lane: R.lane, x: Math.round(R.x), st: R.st, sc: R.sc })), stand: () => standings().map(e => [e.nick, e.place, e.sc, e.st]), paid: () => MPG && MPG.paid, me: () => ({ lane: P.lane, x: Math.round(P.x), score }), out: () => MPG && MPG.result, move: d => tryMove(d), shadowBox: () => { const c = sun.shadow.camera; return [c.left, c.right, c.bottom, c.top].map(Math.round); }, camlog: () => new Promise(res => { const out = []; const f = () => { out.push([Math.round(performance.now()), +camT.y.toFixed(1), +P.y.toFixed(1), +camera.position.y.toFixed(1), Math.round(gt)]); if (out.length < 40) requestAnimationFrame(f); else res(out); }; tryMove('up'); requestAnimationFrame(f); }), showcase3: () => { const g = new THREE.Group(); const a = PressUnit(), b = PressUnit(), c = HammerUnit(), d = HammerUnit(); a.userData.pose(1); b.userData.pose(0); c.userData.pose(1); d.userData.pose(0); a.position.set(colX(MID - 3), 3 * LW, TOP.grass * Z); b.position.set(colX(MID + 2), 3 * LW, TOP.grass * Z); c.position.set(colX(MID - 3), 5 * LW, TOP.grass * Z); d.position.set(colX(MID + 2), 5 * LW, TOP.grass * Z); g.add(a, b, c, d); scene.add(g); camT.y = 3.5 * LW; return 1; }, hang: () => { const b = new THREE.Box3().setFromObject(eagle); return { hang: grabHang(), ez: eagle.position.z, min: b.min.z, max: b.max.z, sx: eagle.scale.x, kids: eagle.children.length }; }, grab: () => { save.god = false; die('eagle'); return 1; }, zdebug: () => { for (let r = 0; r < 40; r++) { const m = THEME.mansion.wall(); fixZ(m); m.updateMatrixWorld(true); const it = []; m.traverse(o => { if (o.isMesh) { o.geometry.computeBoundingBox(); it.push([o.material.color.getHexString(), o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld)]); } }); const n = fixZPass(m); if (n) return { n, parts: it.map(([c, b]) => c + ' ' + ['x','y','z'].map(a => b.min[a].toFixed(1) + '..' + b.max[a].toFixed(1)).join(' ')) }; } return 'clean'; }, zcheck: () => { const out = {}; for (const [id, T] of Object.entries(THEME)) for (const k of ['car', 'truck', 'train', 'floater', 'roller', 'wall', 'police']) { const f = T[k]; if (typeof f !== 'function') continue; let first = 0, again = 0; for (let r = 0; r < 12; r++) { const m = f(); if (!m || !m.isObject3D) continue; first += fixZ(m); again += fixZ(m); } out[id + '.' + k] = first + ' -> ' + again; } return out; }, showcase2: () => { const g = new THREE.Group(); const a = SleighTrain(), b = Elf({ row: true }), c = MansionWall(), d = MansionWall(), e = MansionWall(); a.position.set(-40 * Z, 3 * LW, TOP.road * Z); b.position.set(-60 * Z, 4.5 * LW, TOP.road * Z); [c, d, e].forEach((w, i) => w.position.set(colX(MID + 2 + i), 6 * LW, TOP.grass * Z)); g.add(a, b, c, d, e); scene.add(g); camT.y = 4.5 * LW; return 1; },
     solve: () => { // test: walk the whole Cannery maze on paper (boxes only) and find the way to the EXIT
       if (!SPD || !SPD.exit) return null;
