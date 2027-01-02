@@ -1327,12 +1327,12 @@ function Wolverine() { /* a wolverine: stocky and powerful, dark brown fur with 
   const tl = box(g, 5, 7, 5, D, 0, -12, 9); tl.rotation.x = 0.5;
   return A(r, [0, 10, 15, 10, 8], [16, 12.6, 10], [6, 11, 11, 9], [-1, 9, 13, 18, 9], [-2, 13.5, 13, 1]);
 }
-function Ibis() { /* a scarlet ibis: brilliant red all over, black wing tips, long red legs and a long down-curved beak; it probes the ground */
-  const r = rigged(), g = r.userData.rig, R = 0xe8322a, R2 = 0xc8221a, K = 0x1d1d26;
+function Ibis() { /* an American white ibis: white plumage, black wingtips, bare red-orange face, and a bright red-orange down-curved bill and legs; it probes the ground */
+  const r = rigged(), g = r.userData.rig, R = 0xf6f6f2, R2 = 0xe8503a, K = 0x1d1d26;
   leg(r, -2, 0, 9, R2, R2, 1.6, 4); leg(r, 2, 0, 9, R2, R2, 1.6, 4);
   box(g, 9, 13, 8, R, 0, -1, 14); for (const s of [-1, 1]) { wing(r, g, 1.4, 11, 6, R, s * 5, -2, 14.5); box(g, 1.6, 3, 2, K, s * 5, -8, 13, { ns: 1 }); }
   const nk = box(g, 3, 3, 8, R, 0, 4.5, 20.5); nk.rotation.x = -0.35; box(g, 5, 6, 5, R, 0, 6.5, 25.5);
-  for (const [y, z, a] of [[10, 25, 0.2], [13.4, 24, 0.5], [16, 22, 0.9]]) { const b = box(g, 1.4, 4, 1.4, 0xc83a2a, 0, y, z); b.rotation.x = -a; }       /* the long down-curved beak */
+  box(g, 5.2, 2, 2.6, 0xe8503a, 0, 8.6, 25.2); for (const [y, z, a] of [[10, 25, 0.2], [13.4, 24, 0.5], [16, 22, 0.9]]) { const b = box(g, 1.4, 4, 1.4, 0xe86a40, 0, y, z); b.rotation.x = -a; } box(g, 1.2, 1.4, 1.2, 0x3a2a2a, 0, 17.4, 20.6, { ns: 1 }); /* bare red face, the long down-curved bill with its dark tip */
   for (const s of [-1, 1]) { box(g, 0.5, 1.2, 1.2, 0xffffff, s * 2.6, 7.6, 26.4, { ns: 1 }); box(g, 0.6, 0.6, 0.6, K, s * 2.65, 7.8, 26.4, { ns: 1 }); }
   const tl = box(g, 6, 5, 1.6, R, 0, -8.5, 13); tl.rotation.x = 0.4;
   return A(r, [0, 6.5, 28, 5, 6], [9.5, 26.4, 5], [4, 21, 4, 4], [-1, 14, 9, 13, 8], [-7, 17, 9]);
@@ -3015,7 +3015,7 @@ const SKINS = [
   ['pineapple', 'Pineapple', 70, Pineapple, 0xe8b838], ['minotaur', 'Minotaur', 120, Minotaur, 0x6a4230], ['beachball', 'Bouncing Beach Ball', 70, BeachBallChar, 0xe83a3a], ['newt', 'Newt', 60, Newt, 0xe8702a], ['echidna', 'Echidna', 80, Echidna, 0x4a3222],
   ['wombat', 'Wombat', 80, Wombat, 0x8a6a4a], ['dingo', 'Dingo', 90, Dingo, 0xd8902e], ['cockatoo', 'Cockatoo', 90, Cockatoo, 0xf8f8f4], ['matryoshka', 'Matryoshka Dolls', 110, Matryoshka, 0xd62828],
   ['skeleton', 'Dancing Skeleton', 100, DancingSkeleton, 0xf4f0e4], ['witch', 'Witch', 100, Witch, 0x7a3ab8], ['macaw', 'Macaw', 90, Macaw, 0x1e7ad8], ['marmoset', 'Marmoset', 70, Marmoset, 0x8a8278], ['lemming', 'Lemming', 60, Lemming, 0xc8904a],
-  ['wolverine', 'Wolverine', 90, Wolverine, 0x3a2a20], ['ibis', 'Ibis', 80, Ibis, 0xe8322a], ['walrus', 'Walrus', 100, Walrus, 0xb88a72], ['stegosaurus', 'Stegosaurus', 110, StegoChar, 0x6a9a4a], ['triceratops', 'Triceratops', 110, TriceraChar, 0xc8823a],
+  ['wolverine', 'Wolverine', 90, Wolverine, 0x3a2a20], ['ibis', 'Ibis', 80, Ibis, 0xf6f6f2], ['walrus', 'Walrus', 100, Walrus, 0xb88a72], ['stegosaurus', 'Stegosaurus', 110, StegoChar, 0x6a9a4a], ['triceratops', 'Triceratops', 110, TriceraChar, 0xc8823a],
   ['archaeopteryx', 'Archaeopteryx', 100, Archaeopteryx, 0x2a3a4a], ['shrew', 'Shrew', 60, Shrew, 0x6a5a4e], ['crocodile', 'Crocodile', 100, Crocodile, 0x7a7a3a], ['moonrover', 'Moon Rover', 110, MoonRoverChar, 0xc8ccd4], ['ufo', 'UFO', 120, UfoChar, 0xb8c0cc],
   ['rocket', 'Rocket', 110, RocketChar, 0xe63946], ['seahorse', 'Seahorse', 80, Seahorse, 0xf0a030],
   ['gondola', 'Gondola', 80, GondolaChar, 0x1d1d26], ['vespa', 'Vespa', 80, VespaChar, 0x8fd0c8], ['gondoliere', 'Gondolier', 80, Gondoliere, 0x1d3a8a],
